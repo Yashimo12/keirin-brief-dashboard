@@ -1,0 +1,1444 @@
+{
+ "date": "2026-12-01",
+ "venues": [
+  {
+   "venue": "豊橋",
+   "slot": "モーニング",
+   "grade": "F2",
+   "day": "2日目",
+   "firstPost": "8:50",
+   "recommended": [
+    {
+     "race": "6R",
+     "label": "ガールズ予選2 ★堅い",
+     "note": "得点トップ小林莉子が昨日も機能した中心レース。ただし軸には恵まれ-2.0が付く点は割り引く"
+    },
+    {
+     "race": "1R",
+     "label": "チャレンジ一般 ★おすすめ",
+     "note": "ラインが突出。番手・3番手の佐野・河合に隠れ好調フラグ（各+3.5）の後押し"
+    },
+    {
+     "race": "5R",
+     "label": "チャレンジ準決勝 ★堅い",
+     "note": "ラインが80.8と突出。軸の柳沼は昨日の勝ち上がり"
+    },
+    {
+     "race": "4R",
+     "label": "チャレンジ準決勝 ★堅い",
+     "note": "地元・鴨下佳朋が軸。ただし鴨下は恵まれ-6.0（本日最大）と着順の裏付けは弱い"
+    }
+   ],
+   "races": [
+    {
+     "no": 1,
+     "name": "チャレンジ一般",
+     "postTime": "8:50",
+     "mark": "★おすすめ",
+     "flagged": [
+      {
+       "car": 1,
+       "name": "浜田翔平",
+       "type": "kakure",
+       "value": 3
+      },
+      {
+       "car": 2,
+       "name": "佐野多喜男",
+       "type": "kakure",
+       "value": 3.5
+      },
+      {
+       "car": 3,
+       "name": "河合康晴",
+       "type": "kakure",
+       "value": 3.5
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "チャレンジ一般",
+     "postTime": "9:10",
+     "mark": "★おすすめ",
+     "flagged": [
+      {
+       "car": 1,
+       "name": "今村俊雄",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 2,
+       "name": "嶋貫高大",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 3,
+       "name": "川西亮介",
+       "type": "kakure",
+       "value": 4
+      },
+      {
+       "car": 6,
+       "name": "高瀬卓",
+       "type": "kakure",
+       "value": 5
+      },
+      {
+       "car": 7,
+       "name": "岡嵜浩一",
+       "type": "kakure",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "チャレンジ準決勝",
+     "postTime": "9:30",
+     "mark": "注目",
+     "flagged": []
+    },
+    {
+     "no": 4,
+     "name": "チャレンジ準決勝",
+     "postTime": "9:50",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 7,
+       "name": "白井一機",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "name": "チャレンジ準決勝",
+     "postTime": "10:10",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 3,
+       "name": "吉田勇気",
+       "type": "kakure",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "name": "ガールズ予選２",
+     "postTime": "10:30",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 2,
+       "name": "山本知佳",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 4,
+       "name": "今西瑠花",
+       "type": "kakure",
+       "value": 4
+      },
+      {
+       "car": 7,
+       "name": "藤巻絵里佳",
+       "type": "kakure",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "name": "ガールズ予選２",
+     "postTime": "10:50",
+     "mark": "★堅い",
+     "flagged": []
+    }
+   ]
+  },
+  {
+   "venue": "立川",
+   "slot": "モーニング",
+   "grade": "F2",
+   "day": "初日",
+   "firstPost": "9:00",
+   "recommended": [
+    {
+     "race": "1R",
+     "label": "ガールズ予選1 ★堅い",
+     "note": "得点トップ尾方真生。初日の軸として最も素直"
+    },
+    {
+     "race": "7R",
+     "label": "チャレンジ予選 ★堅い",
+     "note": "福田海響は得点80.93でこの日トップ級"
+    },
+    {
+     "race": "2R",
+     "label": "ガールズ予選1 ★おすすめ",
+     "note": "得点トップ中村美那、地元の中村由香里が相手"
+    },
+    {
+     "race": "6R",
+     "label": "チャレンジ予選 ★堅い",
+     "note": "得点トップ西原裕太郎が軸"
+    }
+   ],
+   "races": [
+    {
+     "no": 1,
+     "name": "ガールズ予選１",
+     "postTime": "9:00",
+     "mark": "★堅い",
+     "flagged": []
+    },
+    {
+     "no": 2,
+     "name": "ガールズ予選１",
+     "postTime": "9:20",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 3,
+     "name": "チャレンジ予選",
+     "postTime": "9:40",
+     "mark": "注目",
+     "flagged": []
+    },
+    {
+     "no": 4,
+     "name": "チャレンジ予選",
+     "postTime": "10:00",
+     "mark": "★堅い",
+     "flagged": []
+    },
+    {
+     "no": 5,
+     "name": "チャレンジ予選",
+     "postTime": "10:20",
+     "mark": "★堅い",
+     "flagged": []
+    },
+    {
+     "no": 6,
+     "name": "チャレンジ予選",
+     "postTime": "10:40",
+     "mark": "★堅い",
+     "flagged": []
+    },
+    {
+     "no": 7,
+     "name": "チャレンジ予選",
+     "postTime": "11:00",
+     "mark": "★堅い",
+     "flagged": []
+    }
+   ]
+  },
+  {
+   "venue": "小田原",
+   "slot": "デイ",
+   "grade": "F1",
+   "day": "初日",
+   "firstPost": "11:05",
+   "recommended": [
+    {
+     "race": "6R",
+     "label": "S級予選 ★おすすめ／AI自信度★3",
+     "note": "南潤のラインが突出。前場所・別府F1初日特選1着の近況"
+    },
+    {
+     "race": "11R",
+     "label": "S級予選 ★おすすめ／AI自信度★3",
+     "note": "ラインが83.5と突出、得点トップは東"
+    },
+    {
+     "race": "10R",
+     "label": "S級予選 ★堅い",
+     "note": "地元・神奈川の菅原大也が軸"
+    },
+    {
+     "race": "12R",
+     "label": "S級初日特選 ★おすすめだがAI★0",
+     "note": "顔ぶれは最上位（小林泰正112.00）だがAI★0のため見送り寄りに格下げ。買うなら本線を絞って薄く"
+    }
+   ],
+   "races": [
+    {
+     "no": 1,
+     "name": "Ａ級予選",
+     "postTime": "11:05",
+     "mark": "注目",
+     "flagged": []
+    },
+    {
+     "no": 2,
+     "name": "Ａ級予選",
+     "postTime": "11:29",
+     "mark": "注目",
+     "flagged": []
+    },
+    {
+     "no": 3,
+     "name": "Ａ級予選",
+     "postTime": "11:53",
+     "mark": "割れている",
+     "flagged": []
+    },
+    {
+     "no": 4,
+     "name": "Ａ級予選",
+     "postTime": "12:18",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 5,
+     "name": "Ａ級初日特選",
+     "postTime": "12:44",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 6,
+     "name": "Ｓ級予選",
+     "postTime": "13:10",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 7,
+     "name": "Ｓ級予選",
+     "postTime": "13:36",
+     "mark": "割れている",
+     "flagged": []
+    },
+    {
+     "no": 8,
+     "name": "Ｓ級予選",
+     "postTime": "14:02",
+     "mark": "注目",
+     "flagged": []
+    },
+    {
+     "no": 9,
+     "name": "Ｓ級予選",
+     "postTime": "14:28",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 10,
+     "name": "Ｓ級予選",
+     "postTime": "14:55",
+     "mark": "★堅い",
+     "flagged": []
+    },
+    {
+     "no": 11,
+     "name": "Ｓ級予選",
+     "postTime": "15:23",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 12,
+     "name": "Ｓ級初特選",
+     "postTime": "15:52",
+     "mark": "★おすすめ",
+     "flagged": []
+    }
+   ]
+  },
+  {
+   "venue": "玉野",
+   "slot": "デイ",
+   "grade": "F1",
+   "day": "最終日",
+   "firstPost": "11:17",
+   "recommended": [
+    {
+     "race": "12R",
+     "label": "S級決勝 ★おすすめだがAI★0",
+     "note": "本命場の決勝で種別方針では最優先。ただし岩本俊介は恵まれ-3.5、決勝の主要どころ全員が恵まれ側なので本線中心に絞る"
+    },
+    {
+     "race": "9R",
+     "label": "S級特選 ★堅い",
+     "note": "フラグの後押しが本日最も厚いレース（大森慶一+5.5が本線の相手そのもの）"
+    },
+    {
+     "race": "11R",
+     "label": "A級決勝 ★おすすめ",
+     "note": "勝ち上がり同士の川村・竹内のラインが軸"
+    },
+    {
+     "race": "10R",
+     "label": "S級特選 ★堅い",
+     "note": "得点トップ松谷秀幸。横山・山本に隠れ好調+2.5"
+    },
+    {
+     "race": "8R",
+     "label": "S級特選 ★おすすめ",
+     "note": "東口善朋が軸。香川雄介+3.0も相手候補。ただし東口は今朝分で恵まれ-3.5に反転"
+    }
+   ],
+   "races": [
+    {
+     "no": 1,
+     "name": "Ａ級一般",
+     "postTime": "11:17",
+     "mark": "割れている",
+     "flagged": [
+      {
+       "car": 1,
+       "name": "吉成貴博",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 3,
+       "name": "廣川泰昭",
+       "type": "kakure",
+       "value": 6
+      },
+      {
+       "car": 6,
+       "name": "高田真幸",
+       "type": "kakure",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "Ａ級一般",
+     "postTime": "11:41",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 3,
+       "name": "星島太",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 4,
+       "name": "板崎佑矢",
+       "type": "kakure",
+       "value": 3
+      },
+      {
+       "car": 6,
+       "name": "鈴木孝征",
+       "type": "kakure",
+       "value": 3.5
+      },
+      {
+       "car": 7,
+       "name": "國村洋",
+       "type": "kakure",
+       "value": 5
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "Ａ級特選",
+     "postTime": "12:05",
+     "mark": "注目",
+     "flagged": [
+      {
+       "car": 1,
+       "name": "岡部芳幸",
+       "type": "kakure",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "Ａ級特選",
+     "postTime": "12:31",
+     "mark": "★おすすめ",
+     "flagged": [
+      {
+       "car": 1,
+       "name": "吉永好宏",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 3,
+       "name": "松澤敬輔",
+       "type": "kakure",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "name": "Ｓ級一般",
+     "postTime": "12:57",
+     "mark": "注目",
+     "flagged": [
+      {
+       "car": 4,
+       "name": "岩本和也",
+       "type": "kakure",
+       "value": 5.5
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "name": "Ｓ級一般",
+     "postTime": "13:23",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 7,
+     "name": "Ｓ級一般",
+     "postTime": "13:49",
+     "mark": "注目",
+     "flagged": [
+      {
+       "car": 2,
+       "name": "田中陽平",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 7,
+       "name": "佐川翔吾",
+       "type": "kakure",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "no": 8,
+     "name": "Ｓ級特選",
+     "postTime": "14:15",
+     "mark": "★おすすめ",
+     "flagged": [
+      {
+       "car": 1,
+       "name": "山形一気",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 4,
+       "name": "香川雄介",
+       "type": "kakure",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "no": 9,
+     "name": "Ｓ級特選",
+     "postTime": "14:41",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 2,
+       "name": "高津晃治",
+       "type": "kakure",
+       "value": 5
+      },
+      {
+       "car": 6,
+       "name": "野崎将史",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 7,
+       "name": "大森慶一",
+       "type": "kakure",
+       "value": 5.5
+      }
+     ]
+    },
+    {
+     "no": 10,
+     "name": "Ｓ級特選",
+     "postTime": "15:09",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 1,
+       "name": "横山尚則",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 5,
+       "name": "山本直",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ]
+    },
+    {
+     "no": 11,
+     "name": "Ａ級決勝",
+     "postTime": "15:37",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 12,
+     "name": "Ｓ級決勝",
+     "postTime": "16:15",
+     "mark": "★おすすめ",
+     "flagged": []
+    }
+   ]
+  },
+  {
+   "venue": "四日市",
+   "slot": "ナイター",
+   "grade": "F1",
+   "day": "初日",
+   "firstPost": "15:45",
+   "recommended": [
+    {
+     "race": "11R",
+     "label": "S級予選 ★堅い",
+     "note": "地元・皿屋豊が前場所絶好調で本紙◎"
+    },
+    {
+     "race": "6R",
+     "label": "S級予選 ★堅い",
+     "note": "吉本卓仁が軸。前々場所は当地で準決勝1着"
+    },
+    {
+     "race": "9R・10R",
+     "label": "S級予選 ★堅い",
+     "note": "9Rは飯野、10Rは芦澤が軸"
+    },
+    {
+     "race": "12R",
+     "label": "S級初日特選 「割れている」",
+     "note": "全員108点台後半〜111点台で得点差が小さく見送り寄り。買うなら山田・鈴木・四国ラインの本線に絞る"
+    }
+   ],
+   "races": [
+    {
+     "no": 1,
+     "name": "Ａ級予選",
+     "postTime": "15:45",
+     "mark": "注目",
+     "flagged": []
+    },
+    {
+     "no": 2,
+     "name": "Ａ級予選",
+     "postTime": "16:08",
+     "mark": "注目",
+     "flagged": []
+    },
+    {
+     "no": 3,
+     "name": "Ａ級予選",
+     "postTime": "16:32",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 4,
+     "name": "Ａ級予選",
+     "postTime": "16:56",
+     "mark": "★堅い",
+     "flagged": []
+    },
+    {
+     "no": 5,
+     "name": "Ａ級初日特選",
+     "postTime": "17:20",
+     "mark": "割れている",
+     "flagged": []
+    },
+    {
+     "no": 6,
+     "name": "Ｓ級予選",
+     "postTime": "17:44",
+     "mark": "★堅い",
+     "flagged": []
+    },
+    {
+     "no": 7,
+     "name": "Ｓ級予選",
+     "postTime": "18:08",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 8,
+     "name": "Ｓ級予選",
+     "postTime": "18:33",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 9,
+     "name": "Ｓ級予選",
+     "postTime": "18:59",
+     "mark": "★堅い",
+     "flagged": []
+    },
+    {
+     "no": 10,
+     "name": "Ｓ級予選",
+     "postTime": "19:25",
+     "mark": "★堅い",
+     "flagged": []
+    },
+    {
+     "no": 11,
+     "name": "Ｓ級予選",
+     "postTime": "19:51",
+     "mark": "★堅い",
+     "flagged": []
+    },
+    {
+     "no": 12,
+     "name": "Ｓ級初特選",
+     "postTime": "20:17",
+     "mark": "割れている",
+     "flagged": []
+    }
+   ]
+  },
+  {
+   "venue": "奈良",
+   "slot": "ナイター",
+   "grade": "F1",
+   "day": "最終日",
+   "firstPost": "15:58",
+   "recommended": [
+    {
+     "race": "9R",
+     "label": "S級特選 ★おすすめ",
+     "note": "軸の山崎芳仁が隠れ好調+3.0で、奈良で最もフラグと本線が一致するレース"
+    },
+    {
+     "race": "12R",
+     "label": "S級決勝 ★おすすめ",
+     "note": "地元・三谷竜生のラインで見る。ただし決勝のフラグは全員が恵まれ側で後押しゼロ。厚くは入らない"
+    },
+    {
+     "race": "8R",
+     "label": "S級特選 ★堅い",
+     "note": "河端朋之の軸に隠れ好調の番手・相手が揃う"
+    },
+    {
+     "race": "10R",
+     "label": "S級特選 ★堅い",
+     "note": "本線内に内藤秀久+2.0"
+    },
+    {
+     "race": "5R",
+     "label": "S級一般 ★堅い",
+     "note": "軸の佐藤和也が隠れ好調+2.5を継続"
+    }
+   ],
+   "races": [
+    {
+     "no": 1,
+     "name": "Ａ級一般",
+     "postTime": "15:58",
+     "mark": "注目",
+     "flagged": []
+    },
+    {
+     "no": 2,
+     "name": "Ａ級一般",
+     "postTime": "16:21",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 6,
+       "name": "中岡海",
+       "type": "kakure",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "Ａ級特選",
+     "postTime": "16:44",
+     "mark": "注目",
+     "flagged": [
+      {
+       "car": 1,
+       "name": "須藤誠",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 6,
+       "name": "隅直幸",
+       "type": "kakure",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "Ａ級特選",
+     "postTime": "17:08",
+     "mark": "注目",
+     "flagged": [
+      {
+       "car": 2,
+       "name": "井上雄三",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 4,
+       "name": "志水祐彦",
+       "type": "kakure",
+       "value": 4
+      },
+      {
+       "car": 7,
+       "name": "大庭正紀",
+       "type": "kakure",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "name": "Ｓ級一般",
+     "postTime": "17:32",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 3,
+       "name": "中村昌弘",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 4,
+       "name": "佐藤和也",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "name": "Ｓ級一般",
+     "postTime": "17:56",
+     "mark": "注目",
+     "flagged": [
+      {
+       "car": 2,
+       "name": "大洞翔平",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 4,
+       "name": "伊藤裕貴",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 6,
+       "name": "山口貴嗣",
+       "type": "kakure",
+       "value": 3.5
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "name": "Ｓ級一般",
+     "postTime": "18:20",
+     "mark": "注目",
+     "flagged": [
+      {
+       "car": 2,
+       "name": "島川将貴",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 4,
+       "name": "中川勝貴",
+       "type": "kakure",
+       "value": 3
+      },
+      {
+       "car": 6,
+       "name": "水谷良和",
+       "type": "kakure",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "no": 8,
+     "name": "Ｓ級特選",
+     "postTime": "18:46",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 1,
+       "name": "田尾駿介",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 7,
+       "name": "藤井栄二",
+       "type": "kakure",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "no": 9,
+     "name": "Ｓ級特選",
+     "postTime": "19:12",
+     "mark": "★おすすめ",
+     "flagged": [
+      {
+       "car": 2,
+       "name": "西田雅志",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 3,
+       "name": "山崎芳仁",
+       "type": "kakure",
+       "value": 3
+      },
+      {
+       "car": 7,
+       "name": "山崎将幸",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ]
+    },
+    {
+     "no": 10,
+     "name": "Ｓ級特選",
+     "postTime": "19:38",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 1,
+       "name": "佐山寛明",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 5,
+       "name": "内藤秀久",
+       "type": "kakure",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "no": 11,
+     "name": "Ａ級決勝",
+     "postTime": "20:04",
+     "mark": "注目",
+     "flagged": []
+    },
+    {
+     "no": 12,
+     "name": "Ｓ級決勝",
+     "postTime": "20:30",
+     "mark": "★おすすめ",
+     "flagged": []
+    }
+   ]
+  },
+  {
+   "venue": "岐阜",
+   "slot": "ミッドナイト",
+   "grade": "F2",
+   "day": "2日目",
+   "firstPost": "20:41",
+   "recommended": [
+    {
+     "race": "1R",
+     "label": "A級一般 ★堅い",
+     "note": "巴直也が隠れ好調+5.0。前夜の中心候補がフラグで裏付け"
+    },
+    {
+     "race": "5R",
+     "label": "A級準決勝 ★おすすめ",
+     "note": "得点トップ三宅裕武。ただし勝ち上がり側は恵まれが並ぶ点に注意"
+    },
+    {
+     "race": "7R",
+     "label": "A級準決勝 注目",
+     "note": "地元・吉村和之が隠れ好調+4.0"
+    },
+    {
+     "race": "3R",
+     "label": "A級選抜",
+     "note": "隠れ好調が4名集中するレース"
+    }
+   ],
+   "races": [
+    {
+     "no": 1,
+     "name": "Ａ級一般",
+     "postTime": "20:41",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 2,
+       "name": "巴直也",
+       "type": "kakure",
+       "value": 5
+      },
+      {
+       "car": 6,
+       "name": "坂田学",
+       "type": "kakure",
+       "value": 4.5
+      },
+      {
+       "car": 7,
+       "name": "井上将志",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "Ａ級一般",
+     "postTime": "21:05",
+     "mark": "★おすすめ",
+     "flagged": [
+      {
+       "car": 6,
+       "name": "福森慎太郎",
+       "type": "kakure",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "Ａ級選抜",
+     "postTime": "21:29",
+     "mark": "注目",
+     "flagged": [
+      {
+       "car": 3,
+       "name": "江連和洋",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 5,
+       "name": "有賀高士",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 6,
+       "name": "佐野恭太",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 7,
+       "name": "堀僚介",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "Ａ級選抜",
+     "postTime": "21:53",
+     "mark": "注目",
+     "flagged": [
+      {
+       "car": 3,
+       "name": "中澤央治",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 5,
+       "name": "鎌田聡",
+       "type": "kakure",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "name": "Ａ級準決勝",
+     "postTime": "22:18",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 6,
+     "name": "Ａ級準決勝",
+     "postTime": "22:45",
+     "mark": "★おすすめ",
+     "flagged": []
+    },
+    {
+     "no": 7,
+     "name": "Ａ級準決勝",
+     "postTime": "23:12",
+     "mark": "注目",
+     "flagged": [
+      {
+       "car": 2,
+       "name": "吉村和之",
+       "type": "kakure",
+       "value": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "広島",
+   "slot": "ミッドナイト",
+   "grade": "F2",
+   "day": "2日目",
+   "firstPost": "20:49",
+   "recommended": [
+    {
+     "race": "3R",
+     "label": "チャレンジ一般 ★堅い",
+     "note": "フラグ集中レース：久保将史+6.0（全体最大級）、軸の中野良も+5.0"
+    },
+    {
+     "race": "2R",
+     "label": "ガールズ予選2 ★堅い",
+     "note": "柳原真緒・増茂るるこの中心候補が出走。中原恭恵+3.5も"
+    },
+    {
+     "race": "6R",
+     "label": "チャレンジ準決勝 ★おすすめ",
+     "note": "瓦田勝也+3.0が後押し。本線側の勝ち上がり組は恵まれ-2.0"
+    },
+    {
+     "race": "7R",
+     "label": "チャレンジ準決勝 ★堅い",
+     "note": "菊池崇訓+2.0。上位は恵まれ側が多い"
+    }
+   ],
+   "races": [
+    {
+     "no": 1,
+     "name": "ガールズ予選２",
+     "postTime": "20:49",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 6,
+       "name": "羽田野愛花",
+       "type": "kakure",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "ガールズ予選２",
+     "postTime": "21:13",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 7,
+       "name": "中原恭恵",
+       "type": "kakure",
+       "value": 3.5
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "チャレンジ一般",
+     "postTime": "21:37",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 1,
+       "name": "中野良",
+       "type": "kakure",
+       "value": 5
+      },
+      {
+       "car": 3,
+       "name": "旭啓介",
+       "type": "kakure",
+       "value": 4
+      },
+      {
+       "car": 6,
+       "name": "近藤直幹",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 7,
+       "name": "久保将史",
+       "type": "kakure",
+       "value": 6
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "チャレンジ一般",
+     "postTime": "22:01",
+     "mark": "割れている",
+     "flagged": [
+      {
+       "car": 1,
+       "name": "富澤洋祐",
+       "type": "kakure",
+       "value": 4
+      },
+      {
+       "car": 5,
+       "name": "奥山雅士",
+       "type": "kakure",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "name": "チャレンジ準決勝",
+     "postTime": "22:27",
+     "mark": "注目",
+     "flagged": [
+      {
+       "car": 4,
+       "name": "櫻井利之",
+       "type": "kakure",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "name": "チャレンジ準決勝",
+     "postTime": "22:54",
+     "mark": "★おすすめ",
+     "flagged": [
+      {
+       "car": 6,
+       "name": "瓦田勝也",
+       "type": "kakure",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "name": "チャレンジ準決勝",
+     "postTime": "23:21",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 7,
+       "name": "菊池崇訓",
+       "type": "kakure",
+       "value": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "venue": "熊本",
+   "slot": "ミッドナイト",
+   "grade": "F2",
+   "day": "2日目",
+   "firstPost": "20:57",
+   "recommended": [
+    {
+     "race": "6R",
+     "label": "チャレンジ準決勝 ★おすすめ",
+     "note": "ピックアップ（差し）と有識者フラグが作田悦章で一致。西川弘資もピックアップ出走"
+    },
+    {
+     "race": "5R",
+     "label": "チャレンジ準決勝 ★おすすめ",
+     "note": "ピックアップの大内・倉岡が出走。ただしフラグ側では大内は恵まれで、2レイヤーで評価が割れるレース"
+    },
+    {
+     "race": "4R",
+     "label": "チャレンジ一般 ★堅い",
+     "note": "内海雅夫が隠れ好調+5.5。ピックアップの光畑政志も出走"
+    },
+    {
+     "race": "2R",
+     "label": "ガールズ予選2 ★堅い",
+     "note": "塩田日海+5.0、佐々木恵理+2.0が隠れ好調"
+    },
+    {
+     "race": "7R",
+     "label": "チャレンジ準決勝 ★おすすめ",
+     "note": "ピックアップの山村慮太が出走。本線側は恵まれが並ぶ"
+    }
+   ],
+   "races": [
+    {
+     "no": 1,
+     "name": "Ｌ級戦ガ予２",
+     "postTime": "20:57",
+     "mark": "★おすすめ",
+     "flagged": [
+      {
+       "car": 5,
+       "name": "梶原百香",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "name": "Ｌ級戦ガ予２",
+     "postTime": "21:21",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 4,
+       "name": "塩田日海",
+       "type": "kakure",
+       "value": 5
+      },
+      {
+       "car": 6,
+       "name": "佐々木恵理",
+       "type": "kakure",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "name": "Ａ級戦チ一般",
+     "postTime": "21:45",
+     "mark": "注目",
+     "flagged": [
+      {
+       "car": 4,
+       "name": "齋藤輝彦",
+       "type": "kakure",
+       "value": 3.5
+      },
+      {
+       "car": 5,
+       "name": "和泉田喜一",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 6,
+       "name": "花村直人",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "name": "Ａ級戦チ一般",
+     "postTime": "22:09",
+     "mark": "★堅い",
+     "flagged": [
+      {
+       "car": 2,
+       "name": "内海雅夫",
+       "type": "kakure",
+       "value": 5.5
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "name": "Ａ級戦チ準決",
+     "postTime": "22:36",
+     "mark": "★おすすめ",
+     "flagged": [
+      {
+       "car": 3,
+       "name": "高橋明久",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "name": "Ａ級戦チ準決",
+     "postTime": "23:03",
+     "mark": "★おすすめ",
+     "flagged": [
+      {
+       "car": 3,
+       "name": "作田悦章",
+       "type": "kakure",
+       "value": 2
+      },
+      {
+       "car": 5,
+       "name": "石田宏樹",
+       "type": "kakure",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "name": "Ａ級戦チ準決",
+     "postTime": "23:30",
+     "mark": "★おすすめ",
+     "flagged": [
+      {
+       "car": 7,
+       "name": "菅原洋輔",
+       "type": "kakure",
+       "value": 2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

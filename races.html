@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本日のレース一覧（場別）― 競輪ブリーフ</title>
+<style>
+  :root { --bg:#0f1420; --card:#1a2233; --card2:#212b42; --line:#2e3a55; --text:#e8edf6; --muted:#9fb0cc; --accent:#ffb020; --good:#3ecf7a; --warn:#ff9d5c; --bad:#ff8080; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; background:var(--bg); color:var(--text); }
+  .wrap { max-width:1080px; margin:0 auto; padding:20px 16px 48px; }
+  header h1 { font-size:21px; margin:0 0 4px; }
+  header .sub { color:var(--muted); font-size:13px; }
+  a { color:var(--accent); }
+  nav { position:sticky; top:0; z-index:10; background:var(--bg); padding:10px 0 8px; display:flex; gap:8px; flex-wrap:wrap; border-bottom:1px solid var(--line); }
+  nav a { display:inline-block; padding:7px 14px; border-radius:999px; background:var(--card); border:1px solid var(--line); color:var(--text); text-decoration:none; font-size:14px; font-weight:600; }
+  nav a:hover { border-color:var(--accent); color:var(--accent); }
+  section { margin-top:26px; scroll-margin-top:64px; }
+  section h2 { font-size:18px; margin:0 0 4px; }
+  section .meta { color:var(--muted); font-size:12.5px; margin-bottom:10px; }
+  .rec { background:var(--card2); border:1px solid var(--accent); border-radius:12px; padding:12px 14px; margin-bottom:12px; }
+  .rec .rtitle { font-size:12px; color:var(--accent); font-weight:700; letter-spacing:.05em; margin-bottom:6px; }
+  .rec .item { font-size:13.5px; line-height:1.65; margin:6px 0; }
+  .rec .item b { color:var(--text); }
+  .rec .item span { color:var(--muted); }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  th, td { padding:8px 10px; font-size:13px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:var(--card2); color:var(--muted); font-weight:600; }
+  tr:last-child td { border-bottom:none; }
+  .mark { display:inline-block; font-size:11.5px; font-weight:700; padding:2px 8px; border-radius:999px; white-space:nowrap; }
+  .m-hard { background:#14532d; color:#86efac; }
+  .m-rec { background:#57400a; color:var(--accent); }
+  .m-watch { background:var(--card2); color:var(--muted); border:1px solid var(--line); }
+  .m-split { background:#5b2121; color:var(--bad); }
+  .chip { display:inline-block; font-size:12px; padding:2px 8px; margin:2px 4px 2px 0; border-radius:999px; white-space:nowrap; }
+  .kakure { background:#123524; color:var(--good); border:1px solid #2c5c40; }
+  .megumare { background:#3a2a12; color:var(--warn); border:1px solid #6b4d21; }
+  .noflag { color:var(--muted); font-size:12px; }
+  .foot { margin-top:32px; color:var(--muted); font-size:12px; line-height:1.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>本日のレース一覧（場別）</h1>
+    <div class="sub" id="asof"></div>
+    <div class="sub"><a href="index.html">← ダッシュボードに戻る</a></div>
+  </header>
+  <nav id="nav"></nav>
+  <div id="venues"></div>
+  <div class="foot">
+    マークはマルの予想（共有シート「競輪 予想一覧（共有用）」）の印です。★堅い＝本線が堅い読み、★おすすめ＝狙い目、注目＝様子見寄り、割れている＝見送り寄り。<br>
+    フラグは有識者ピックアップの判定（前日の着順と上がりタイム順位の差）：隠れ好調＝着順以上に上がりが速い、恵まれ＝着順ほど上がりは突出していない（弱いという意味ではありません）。
+  </div>
+</div>
+<script>
+const markClass = m => m === '★堅い' ? 'm-hard' : m === '★おすすめ' ? 'm-rec' : m === '割れている' ? 'm-split' : 'm-watch';
+fetch('data/venues.json').then(r => r.json()).then(d => {
+  document.getElementById('asof').textContent = d.date + '／場名ボタンで各開催へ移動できます';
+  document.getElementById('nav').innerHTML = d.venues.map(v =>
+    '<a href="#v-' + v.venue + '">' + v.venue + '</a>').join('');
+  document.getElementById('venues').innerHTML = d.venues.map(v =>
+    '<section id="v-' + v.venue + '"><h2>' + v.venue + '</h2>' +
+    '<div class="meta">' + v.slot + '／' + v.grade + '／' + v.day + '／1R発走 ' + v.firstPost + '／全' + v.races.length + 'レース</div>' +
+    '<div class="rec"><div class="rtitle">この場のおすすめレース（具体版より）</div>' +
+    v.recommended.map(r => '<div class="item"><b>' + r.race + ' ' + r.label + '</b><br><span>' + r.note + '</span></div>').join('') +
+    '</div>' +
+    '<table><thead><tr><th>R</th><th>発走</th><th>レース名</th><th>マーク</th><th>フラグ選手（隠れ好調／恵まれ）</th></tr></thead><tbody>' +
+    v.races.map(r => '<tr><td>' + r.no + 'R</td><td>' + r.postTime + '</td><td>' + r.name + '</td>' +
+      '<td><span class="mark ' + markClass(r.mark) + '">' + r.mark + '</span></td>' +
+      '<td>' + (r.flagged.length ? r.flagged.map(f =>
+        '<span class="chip ' + f.type + '">' + f.car + ' ' + f.name + ' ' + (f.type === 'kakure' ? '隠れ好調' : '恵まれ') + ' ' + (f.value > 0 ? '+' : '') + f.value + '</span>').join('') : '<span class="noflag">―</span>') + '</td></tr>').join('') +
+    '</tbody></table></section>').join('');
+}).catch(e => {
+  document.getElementById('asof').innerHTML = '<span style="color:#ff8080">データの読み込みに失敗しました</span>';
+});
+</script>
+</body>
+</html>
