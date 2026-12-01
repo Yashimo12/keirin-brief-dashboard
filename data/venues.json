@@ -164,6 +164,21 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "石貞有基",
+       "class": "A3",
+       "style": "両",
+       "score": "68.00",
+       "s": "1",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "1",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -316,6 +331,24 @@
         "type": "kakure",
         "value": 5
        }
+      },
+      {
+       "car": 7,
+       "name": "岡嵜浩一",
+       "class": "A3",
+       "style": "追",
+       "score": "69.16",
+       "s": "1",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "2",
+       "mark": "1",
+       "aiMark": "×",
+       "flag": {
+        "type": "kakure",
+        "value": 3
+       }
       }
      ]
     },
@@ -459,6 +492,24 @@
        "mark": "2",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "秋山太洋",
+       "class": "A3",
+       "style": "逃",
+       "score": "77.75",
+       "s": "16",
+       "b": "10",
+       "nige": "5",
+       "makuri": "7",
+       "sashi": "1",
+       "mark": "0",
+       "aiMark": "◎",
+       "flag": {
+        "type": "megumare",
+        "value": -4
+       }
       }
      ]
     },
@@ -620,6 +671,24 @@
         "type": "megumare",
         "value": -3
        }
+      },
+      {
+       "car": 7,
+       "name": "白井一機",
+       "class": "A3",
+       "style": "追",
+       "score": "68.61",
+       "s": "1",
+       "b": "1",
+       "nige": "1",
+       "makuri": "0",
+       "sashi": "4",
+       "mark": "0",
+       "aiMark": "",
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       }
      ]
     },
@@ -745,6 +814,24 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "湯浅大輔",
+       "class": "A3",
+       "style": "逃",
+       "score": "73.16",
+       "s": "9",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "6",
+       "mark": "1",
+       "aiMark": "○",
+       "flag": {
+        "type": "megumare",
+        "value": -3
+       }
       }
      ]
     },
@@ -897,6 +984,24 @@
        "mark": "2",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "藤巻絵里佳",
+       "class": "L1",
+       "style": "追",
+       "score": "49.53",
+       "s": "1",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": {
+        "type": "kakure",
+        "value": 4
+       }
       }
      ]
     },
@@ -1024,6 +1129,21 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "×",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "東美月",
+       "class": "L1",
+       "style": "両",
+       "score": "53.00",
+       "s": "0",
+       "b": "1",
+       "nige": "0",
+       "makuri": "2",
+       "sashi": "3",
+       "mark": "2",
+       "aiMark": "▲",
        "flag": null
       }
      ]
@@ -1165,6 +1285,21 @@
        "mark": "6",
        "aiMark": "○",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "石田春海",
+       "class": "L1",
+       "style": "両",
+       "score": "47.00",
+       "s": "0",
+       "b": "2",
+       "nige": "1",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -1274,6 +1409,21 @@
        "mark": "3",
        "aiMark": "▲",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "宇野紅音",
+       "class": "L1",
+       "style": "両",
+       "score": "52.66",
+       "s": "2",
+       "b": "5",
+       "nige": "1",
+       "makuri": "2",
+       "sashi": "2",
+       "mark": "2",
+       "aiMark": "○",
+       "flag": null
       }
      ]
     },
@@ -1381,6 +1531,21 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "菅藤智",
+       "class": "A3",
+       "style": "追",
+       "score": "74.26",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "3",
        "aiMark": "",
        "flag": null
       }
@@ -1492,6 +1657,21 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "小泉俊也",
+       "class": "A3",
+       "style": "両",
+       "score": "73.88",
+       "s": "2",
+       "b": "7",
+       "nige": "3",
+       "makuri": "5",
+       "sashi": "3",
+       "mark": "3",
+       "aiMark": "○",
+       "flag": null
       }
      ]
     },
@@ -1600,6 +1780,21 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "須々田大昇",
+       "class": "A3",
+       "style": "追",
+       "score": "69.83",
+       "s": "2",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "1",
+       "mark": "2",
+       "aiMark": "▲",
        "flag": null
       }
      ]
@@ -1710,6 +1905,21 @@
        "mark": "3",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "里見恒平",
+       "class": "A3",
+       "style": "逃",
+       "score": "72.93",
+       "s": "3",
+       "b": "1",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "6",
+       "mark": "0",
+       "aiMark": "×",
+       "flag": null
       }
      ]
     },
@@ -1818,6 +2028,21 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "小林高志",
+       "class": "A3",
+       "style": "追",
+       "score": "68.41",
+       "s": "1",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "1",
+       "aiMark": "▲",
        "flag": null
       }
      ]
@@ -1959,6 +2184,21 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "久保光司",
+       "class": "A2",
+       "style": "逃",
+       "score": "81.76",
+       "s": "2",
+       "b": "9",
+       "nige": "2",
+       "makuri": "2",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "▲",
+       "flag": null
       }
      ]
     },
@@ -2067,6 +2307,21 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "鈴木良太",
+       "class": "A1",
+       "style": "追",
+       "score": "85.52",
+       "s": "2",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "4",
+       "mark": "3",
+       "aiMark": "×",
        "flag": null
       }
      ]
@@ -2177,6 +2432,21 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "土井慎二",
+       "class": "A2",
+       "style": "逃",
+       "score": "85.12",
+       "s": "7",
+       "b": "10",
+       "nige": "6",
+       "makuri": "1",
+       "sashi": "2",
+       "mark": "1",
+       "aiMark": "○",
+       "flag": null
       }
      ]
     },
@@ -2286,6 +2556,21 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "大川栄二",
+       "class": "A2",
+       "style": "追",
+       "score": "85.61",
+       "s": "2",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "2",
+       "mark": "1",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -2392,6 +2677,21 @@
        "nige": "8",
        "makuri": "4",
        "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "野口正則",
+       "class": "A1",
+       "style": "両",
+       "score": "90.61",
+       "s": "3",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "4",
        "mark": "0",
        "aiMark": "",
        "flag": null
@@ -2504,6 +2804,21 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "松田治之",
+       "class": "S1",
+       "style": "追",
+       "score": "101.58",
+       "s": "1",
+       "b": "0",
+       "nige": "0",
+       "makuri": "1",
+       "sashi": "4",
+       "mark": "2",
+       "aiMark": "○",
+       "flag": null
       }
      ]
     },
@@ -2613,6 +2928,21 @@
        "mark": "3",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "筒井敦史",
+       "class": "S2",
+       "style": "追",
+       "score": "103.16",
+       "s": "2",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "2",
+       "mark": "5",
+       "aiMark": "○",
+       "flag": null
       }
      ]
     },
@@ -2720,6 +3050,21 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "房州輝也",
+       "class": "S2",
+       "style": "両",
+       "score": "95.72",
+       "s": "1",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "2",
+       "mark": "0",
        "aiMark": "",
        "flag": null
       }
@@ -2831,6 +3176,21 @@
        "mark": "0",
        "aiMark": "○",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "稲吉悠大",
+       "class": "S2",
+       "style": "追",
+       "score": "100.00",
+       "s": "2",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "2",
+       "mark": "1",
+       "aiMark": "×",
+       "flag": null
       }
      ]
     },
@@ -2937,6 +3297,21 @@
        "nige": "0",
        "makuri": "0",
        "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "下井竜",
+       "class": "S2",
+       "style": "逃",
+       "score": "96.50",
+       "s": "1",
+       "b": "8",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "2",
        "mark": "0",
        "aiMark": "",
        "flag": null
@@ -3049,6 +3424,21 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "熊崎麻人",
+       "class": "S2",
+       "style": "逃",
+       "score": "99.11",
+       "s": "5",
+       "b": "4",
+       "nige": "1",
+       "makuri": "1",
+       "sashi": "1",
+       "mark": "1",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -3157,6 +3547,21 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": "○",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "成田和也",
+       "class": "S1",
+       "style": "追",
+       "score": "109.90",
+       "s": "6",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "3",
+       "mark": "2",
+       "aiMark": "",
        "flag": null
       }
      ]
@@ -3331,6 +3736,21 @@
         "type": "kakure",
         "value": 3
        }
+      },
+      {
+       "car": 7,
+       "name": "三浦靖",
+       "class": "A2",
+       "style": "追",
+       "score": "79.38",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "1",
+       "aiMark": "▲",
+       "flag": null
       }
      ]
     },
@@ -3483,6 +3903,24 @@
         "type": "kakure",
         "value": 3.5
        }
+      },
+      {
+       "car": 7,
+       "name": "國村洋",
+       "class": "A1",
+       "style": "追",
+       "score": "87.58",
+       "s": "6",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "5",
+       "mark": "3",
+       "aiMark": "◎",
+       "flag": {
+        "type": "kakure",
+        "value": 5
+       }
       }
      ]
     },
@@ -3620,6 +4058,21 @@
         "type": "megumare",
         "value": -5
        }
+      },
+      {
+       "car": 7,
+       "name": "蒔田英彦",
+       "class": "A1",
+       "style": "両",
+       "score": "94.43",
+       "s": "2",
+       "b": "6",
+       "nige": "3",
+       "makuri": "8",
+       "sashi": "4",
+       "mark": "1",
+       "aiMark": "◎",
+       "flag": null
       }
      ]
     },
@@ -3763,6 +4216,24 @@
         "type": "megumare",
         "value": -4.5
        }
+      },
+      {
+       "car": 7,
+       "name": "原井剣也",
+       "class": "A1",
+       "style": "逃",
+       "score": "88.56",
+       "s": "1",
+       "b": "3",
+       "nige": "2",
+       "makuri": "0",
+       "sashi": "2",
+       "mark": "1",
+       "aiMark": "×",
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       }
      ]
     },
@@ -3882,6 +4353,21 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "藤田昌宏",
+       "class": "S2",
+       "style": "両",
+       "score": "95.62",
+       "s": "4",
+       "b": "11",
+       "nige": "5",
+       "makuri": "2",
+       "sashi": "1",
+       "mark": "0",
+       "aiMark": "○",
+       "flag": null
       }
      ]
     },
@@ -3990,6 +4476,21 @@
        "sashi": "0",
        "mark": "2",
        "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "佐々木則幸",
+       "class": "S2",
+       "style": "追",
+       "score": "101.14",
+       "s": "2",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "3",
+       "mark": "2",
+       "aiMark": "▲",
        "flag": null
       }
      ]
@@ -4116,6 +4617,24 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "佐川翔吾",
+       "class": "S2",
+       "style": "両",
+       "score": "95.38",
+       "s": "5",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "2",
+       "mark": "2",
+       "aiMark": "",
+       "flag": {
+        "type": "kakure",
+        "value": 4
+       }
       }
      ]
     },
@@ -4268,6 +4787,24 @@
         "type": "megumare",
         "value": -4
        }
+      },
+      {
+       "car": 7,
+       "name": "纐纈洸翔",
+       "class": "S1",
+       "style": "両",
+       "score": "104.96",
+       "s": "0",
+       "b": "8",
+       "nige": "3",
+       "makuri": "3",
+       "sashi": "1",
+       "mark": "0",
+       "aiMark": "×",
+       "flag": {
+        "type": "megumare",
+        "value": -3
+       }
       }
      ]
     },
@@ -4411,6 +4948,24 @@
         "type": "kakure",
         "value": 2
        }
+      },
+      {
+       "car": 7,
+       "name": "大森慶一",
+       "class": "S2",
+       "style": "追",
+       "score": "104.93",
+       "s": "19",
+       "b": "1",
+       "nige": "0",
+       "makuri": "1",
+       "sashi": "8",
+       "mark": "8",
+       "aiMark": "○",
+       "flag": {
+        "type": "kakure",
+        "value": 5.5
+       }
       }
      ]
     },
@@ -4548,6 +5103,21 @@
         "type": "megumare",
         "value": -5
        }
+      },
+      {
+       "car": 7,
+       "name": "黒田淳",
+       "class": "S2",
+       "style": "追",
+       "score": "99.12",
+       "s": "4",
+       "b": "0",
+       "nige": "0",
+       "makuri": "1",
+       "sashi": "2",
+       "mark": "2",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -4683,6 +5253,21 @@
        "makuri": "1",
        "sashi": "6",
        "mark": "5",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "林昴",
+       "class": "A1",
+       "style": "逃",
+       "score": "87.90",
+       "s": "4",
+       "b": "12",
+       "nige": "6",
+       "makuri": "3",
+       "sashi": "1",
+       "mark": "1",
        "aiMark": "",
        "flag": null
       }
@@ -4831,6 +5416,21 @@
         "type": "megumare",
         "value": -3.5
        }
+      },
+      {
+       "car": 7,
+       "name": "中釜章成",
+       "class": "S1",
+       "style": "逃",
+       "score": "110.07",
+       "s": "8",
+       "b": "6",
+       "nige": "1",
+       "makuri": "3",
+       "sashi": "3",
+       "mark": "0",
+       "aiMark": "○",
+       "flag": null
       }
      ]
     }
@@ -4971,6 +5571,21 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "山崎悟",
+       "class": "A2",
+       "style": "追",
+       "score": "83.95",
+       "s": "6",
+       "b": "0",
+       "nige": "0",
+       "makuri": "1",
+       "sashi": "3",
+       "mark": "3",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -5080,6 +5695,21 @@
        "mark": "1",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "中武三四郎",
+       "class": "A2",
+       "style": "逃",
+       "score": "83.57",
+       "s": "0",
+       "b": "7",
+       "nige": "3",
+       "makuri": "2",
+       "sashi": "1",
+       "mark": "2",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -5185,6 +5815,21 @@
        "b": "0",
        "nige": "0",
        "makuri": "0",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "一ノ瀬匠",
+       "class": "A1",
+       "style": "逃",
+       "score": "89.71",
+       "s": "0",
+       "b": "10",
+       "nige": "9",
+       "makuri": "3",
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
@@ -5298,6 +5943,21 @@
        "mark": "1",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "根藤浩二",
+       "class": "A2",
+       "style": "両",
+       "score": "83.96",
+       "s": "0",
+       "b": "5",
+       "nige": "2",
+       "makuri": "1",
+       "sashi": "6",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -5407,6 +6067,21 @@
        "mark": "2",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "岩本純",
+       "class": "A1",
+       "style": "両",
+       "score": "90.47",
+       "s": "1",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "3",
+       "mark": "4",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -5512,6 +6187,21 @@
        "b": "0",
        "nige": "0",
        "makuri": "0",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "坂田康季",
+       "class": "S2",
+       "style": "逃",
+       "score": "100.27",
+       "s": "3",
+       "b": "9",
+       "nige": "2",
+       "makuri": "5",
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
@@ -5625,6 +6315,21 @@
        "mark": "1",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "竹内智彦",
+       "class": "S1",
+       "style": "追",
+       "score": "104.69",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "4",
+       "mark": "2",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -5732,6 +6437,21 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "松岡貴久",
+       "class": "S1",
+       "style": "追",
+       "score": "104.82",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "6",
+       "mark": "1",
        "aiMark": "",
        "flag": null
       }
@@ -5843,6 +6563,21 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "飯野祐太",
+       "class": "S2",
+       "style": "両",
+       "score": "107.95",
+       "s": "2",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "6",
+       "mark": "4",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -5950,6 +6685,21 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "山内卓也",
+       "class": "S2",
+       "style": "追",
+       "score": "100.25",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "7",
+       "mark": "3",
        "aiMark": "",
        "flag": null
       }
@@ -6061,6 +6811,21 @@
        "mark": "1",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "塩崎隼秀",
+       "class": "S2",
+       "style": "両",
+       "score": "97.50",
+       "s": "0",
+       "b": "5",
+       "nige": "2",
+       "makuri": "4",
+       "sashi": "0",
+       "mark": "1",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -6168,6 +6933,21 @@
        "makuri": "0",
        "sashi": "8",
        "mark": "4",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "小倉竜二",
+       "class": "S1",
+       "style": "追",
+       "score": "110.08",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "1",
+       "sashi": "4",
+       "mark": "2",
        "aiMark": "",
        "flag": null
       }
@@ -6325,6 +7105,21 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "福田真平",
+       "class": "A1",
+       "style": "追",
+       "score": "82.00",
+       "s": "1",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -6444,6 +7239,21 @@
         "type": "kakure",
         "value": 4
        }
+      },
+      {
+       "car": 7,
+       "name": "八嶋稔真",
+       "class": "A1",
+       "style": "逃",
+       "score": "82.91",
+       "s": "1",
+       "b": "6",
+       "nige": "5",
+       "makuri": "1",
+       "sashi": "1",
+       "mark": "1",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -6587,6 +7397,24 @@
         "type": "kakure",
         "value": 4
        }
+      },
+      {
+       "car": 7,
+       "name": "瀧川幸広",
+       "class": "A2",
+       "style": "逃",
+       "score": "83.00",
+       "s": "7",
+       "b": "18",
+       "nige": "6",
+       "makuri": "1",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       }
      ]
     },
@@ -6721,6 +7549,24 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "大庭正紀",
+       "class": "A1",
+       "style": "追",
+       "score": "85.50",
+       "s": "2",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "1",
+       "mark": "1",
+       "aiMark": "",
+       "flag": {
+        "type": "kakure",
+        "value": 4
+       }
       }
      ]
     },
@@ -7293,6 +8139,24 @@
        "mark": "1",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "藤井栄二",
+       "class": "S2",
+       "style": "両",
+       "score": "103.87",
+       "s": "12",
+       "b": "0",
+       "nige": "0",
+       "makuri": "1",
+       "sashi": "14",
+       "mark": "5",
+       "aiMark": "",
+       "flag": {
+        "type": "kakure",
+        "value": 2
+       }
       }
      ]
     },
@@ -7436,6 +8300,24 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "山崎将幸",
+       "class": "S2",
+       "style": "追",
+       "score": "102.23",
+       "s": "11",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "4",
+       "mark": "3",
+       "aiMark": "",
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       }
      ]
     },
@@ -7573,6 +8455,21 @@
         "type": "megumare",
         "value": -3.5
        }
+      },
+      {
+       "car": 7,
+       "name": "菱田浩二",
+       "class": "S2",
+       "style": "逃",
+       "score": "97.07",
+       "s": "9",
+       "b": "16",
+       "nige": "2",
+       "makuri": "2",
+       "sashi": "1",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -7716,6 +8613,24 @@
        "mark": "3",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "岡崎陸登",
+       "class": "A1",
+       "style": "逃",
+       "score": "92.04",
+       "s": "6",
+       "b": "7",
+       "nige": "6",
+       "makuri": "6",
+       "sashi": "3",
+       "mark": "0",
+       "aiMark": "",
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       }
      ]
     },
@@ -7862,6 +8777,21 @@
         "type": "megumare",
         "value": -4
        }
+      },
+      {
+       "car": 7,
+       "name": "川口聖二",
+       "class": "S1",
+       "style": "両",
+       "score": "106.47",
+       "s": "10",
+       "b": "5",
+       "nige": "0",
+       "makuri": "2",
+       "sashi": "8",
+       "mark": "4",
+       "aiMark": "",
+       "flag": null
       }
      ]
     }
@@ -8027,6 +8957,24 @@
         "type": "kakure",
         "value": 4.5
        }
+      },
+      {
+       "car": 7,
+       "name": "井上将志",
+       "class": "A2",
+       "style": "両",
+       "score": "79.19",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "2",
+       "aiMark": "",
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       }
      ]
     },
@@ -8146,6 +9094,21 @@
         "type": "kakure",
         "value": 4
        }
+      },
+      {
+       "car": 7,
+       "name": "北村貴幸",
+       "class": "A2",
+       "style": "追",
+       "score": "77.77",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -8298,6 +9261,24 @@
         "type": "kakure",
         "value": 2.5
        }
+      },
+      {
+       "car": 7,
+       "name": "堀僚介",
+       "class": "A2",
+       "style": "逃",
+       "score": "76.80",
+       "s": "1",
+       "b": "3",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "1",
+       "mark": "0",
+       "aiMark": "",
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       }
      ]
     },
@@ -8424,6 +9405,21 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "小川達也",
+       "class": "A1",
+       "style": "逃",
+       "score": "81.14",
+       "s": "0",
+       "b": "12",
+       "nige": "3",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "1",
        "aiMark": "",
        "flag": null
       }
@@ -8563,6 +9559,21 @@
         "type": "megumare",
         "value": -4
        }
+      },
+      {
+       "car": 7,
+       "name": "佐々木孝司",
+       "class": "A2",
+       "style": "逃",
+       "score": "79.08",
+       "s": "0",
+       "b": "10",
+       "nige": "1",
+       "makuri": "0",
+       "sashi": "2",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -8697,6 +9708,21 @@
        "nige": "0",
        "makuri": "0",
        "sashi": "4",
+       "mark": "1",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "岩橋則明",
+       "class": "A2",
+       "style": "追",
+       "score": "80.05",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
        "mark": "1",
        "aiMark": "",
        "flag": null
@@ -8852,6 +9878,24 @@
         "type": "megumare",
         "value": -2
        }
+      },
+      {
+       "car": 7,
+       "name": "田村風起",
+       "class": "A1",
+       "style": "追",
+       "score": "84.53",
+       "s": "4",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "6",
+       "mark": "1",
+       "aiMark": "",
+       "flag": {
+        "type": "megumare",
+        "value": -3
+       }
       }
      ]
     }
@@ -9002,6 +10046,21 @@
         "type": "kakure",
         "value": 2
        }
+      },
+      {
+       "car": 7,
+       "name": "齊藤由紀",
+       "class": "L1",
+       "style": "両",
+       "score": "46.00",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -9136,6 +10195,24 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "中原恭恵",
+       "class": "L1",
+       "style": "両",
+       "score": "45.75",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       }
      ]
     },
@@ -9279,6 +10356,24 @@
         "type": "kakure",
         "value": 2.5
        }
+      },
+      {
+       "car": 7,
+       "name": "久保将史",
+       "class": "A3",
+       "style": "両",
+       "score": "65.55",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "1",
+       "mark": "1",
+       "aiMark": "",
+       "flag": {
+        "type": "kakure",
+        "value": 6
+       }
       }
      ]
     },
@@ -9404,6 +10499,21 @@
        "nige": "0",
        "makuri": "0",
        "sashi": "2",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "ラモスレオ",
+       "class": "A3",
+       "style": "逃",
+       "score": "64.77",
+       "s": "1",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
        "mark": "0",
        "aiMark": "",
        "flag": null
@@ -9562,6 +10672,21 @@
         "type": "megumare",
         "value": -3
        }
+      },
+      {
+       "car": 7,
+       "name": "住村実",
+       "class": "A3",
+       "style": "追",
+       "score": "67.56",
+       "s": "1",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "2",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -9708,6 +10833,21 @@
         "type": "kakure",
         "value": 3
        }
+      },
+      {
+       "car": 7,
+       "name": "竹村達也",
+       "class": "A3",
+       "style": "両",
+       "score": "64.73",
+       "s": "9",
+       "b": "1",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "1",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -9860,6 +11000,24 @@
        "mark": "1",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "菊池崇訓",
+       "class": "A3",
+       "style": "追",
+       "score": "66.40",
+       "s": "13",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "1",
+       "aiMark": "",
+       "flag": {
+        "type": "kakure",
+        "value": 2
+       }
       }
      ]
     }
@@ -10033,6 +11191,21 @@
        "mark": "2",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "佐藤友香",
+       "class": "L1",
+       "style": "追",
+       "score": "46.13",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -10170,6 +11343,21 @@
         "type": "kakure",
         "value": 2
        }
+      },
+      {
+       "car": 7,
+       "name": "岡村育子",
+       "class": "L1",
+       "style": "追",
+       "score": "46.58",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -10572,6 +11760,21 @@
        "mark": "0",
        "aiMark": "",
        "flag": null
+      },
+      {
+       "car": 7,
+       "name": "中嶋響",
+       "class": "A3",
+       "style": "逃",
+       "score": "66.68",
+       "s": "0",
+       "b": "0",
+       "nige": "0",
+       "makuri": "1",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": null
       }
      ]
     },
@@ -10715,6 +11918,21 @@
        "nige": "0",
        "makuri": "0",
        "sashi": "4",
+       "mark": "4",
+       "aiMark": "",
+       "flag": null
+      },
+      {
+       "car": 7,
+       "name": "加美山隆行",
+       "class": "A3",
+       "style": "追",
+       "score": "68.09",
+       "s": "4",
+       "b": "0",
+       "nige": "0",
+       "makuri": "0",
+       "sashi": "2",
        "mark": "4",
        "aiMark": "",
        "flag": null
@@ -10869,6 +12087,24 @@
        "flag": {
         "type": "megumare",
         "value": -2.5
+       }
+      },
+      {
+       "car": 7,
+       "name": "菅原洋輔",
+       "class": "A3",
+       "style": "両",
+       "score": "67.87",
+       "s": "4",
+       "b": "4",
+       "nige": "1",
+       "makuri": "1",
+       "sashi": "0",
+       "mark": "0",
+       "aiMark": "",
+       "flag": {
+        "type": "kakure",
+        "value": 2
        }
       }
      ]
