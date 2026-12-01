@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>競輪ブリーフ ダッシュボード ― 2026年12月上旬</title>
+<style>
+  :root { --bg:#0f1420; --card:#1a2233; --card2:#212b42; --line:#2e3a55; --text:#e8edf6; --muted:#9fb0cc; --accent:#ffb020; --good:#3ecf7a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; background:var(--bg); color:var(--text); }
+  .wrap { max-width:1080px; margin:0 auto; padding:20px 16px 48px; }
+  header h1 { font-size:22px; margin:0 0 4px; }
+  header .sub { color:var(--muted); font-size:13px; }
+  h2 { font-size:17px; margin:28px 0 10px; border-left:4px solid var(--accent); padding-left:8px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin-top:16px; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .kpi .label { color:var(--muted); font-size:12px; }
+  .kpi .value { font-size:26px; font-weight:700; margin:4px 0; }
+  .kpi .note { font-size:12px; color:var(--muted); line-height:1.5; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+  .card .head { display:flex; gap:8px; align-items:baseline; flex-wrap:wrap; }
+  .venue { font-size:17px; font-weight:700; }
+  .badge { font-size:11px; padding:2px 8px; border-radius:999px; background:var(--card2); border:1px solid var(--line); color:var(--muted); }
+  .badge.final { color:#ff8080; border-color:#6b3434; }
+  .badge.first { color:var(--good); border-color:#2c5c40; }
+  .card .note { font-size:13px; color:var(--muted); line-height:1.6; margin-top:6px; }
+  .card .top { font-size:13px; line-height:1.6; margin-top:6px; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  th, td { padding:8px 10px; font-size:13px; text-align:left; border-bottom:1px solid var(--line); }
+  th { background:var(--card2); color:var(--muted); font-weight:600; }
+  tr:last-child td { border-bottom:none; }
+  .pos { color:var(--good); font-weight:700; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; font-size:13.5px; line-height:1.7; }
+  a { color:var(--accent); }
+  .foot { margin-top:32px; color:var(--muted); font-size:12px; line-height:1.7; }
+  .err { color:#ff8080; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 id="title">競輪ブリーフ ダッシュボード</h1>
+    <div class="sub" id="asof"></div>
+  </header>
+  <div class="kpis" id="kpis"></div>
+
+  <h2>本日の開催</h2>
+  <div class="grid" id="meetings"></div>
+
+  <h2>本日の注目選手（発走時刻順）</h2>
+  <table><thead><tr><th>発走</th><th>開催場</th><th>R</th><th>選手</th></tr></thead><tbody id="timetable"></tbody></table>
+
+  <h2>ピックアップ照合</h2>
+  <div class="panel" id="pickup"></div>
+  <h3 style="font-size:14px;margin:14px 0 8px;">本日の隠れ好調 上位</h3>
+  <table><thead><tr><th>選手</th><th>開催</th><th>値</th><th>前日 → 本日</th></tr></thead><tbody id="kakure"></tbody></table>
+
+  <h2>日別の的中（直近）</h2>
+  <table><thead><tr><th>日付</th><th>レース数</th><th>的中</th><th>的中率</th></tr></thead><tbody id="daily"></tbody></table>
+
+  <h2>開催研究サマリ（全16開催）</h2>
+  <div id="research"></div>
+
+  <div class="foot" id="foot"></div>
+</div>
+<script>
+fetch('data/brief.json').then(r => r.json()).then(d => {
+  document.getElementById('title').textContent = d.title;
+  document.getElementById('asof').textContent = d.asOf + '／マルが毎晩更新';
+  document.getElementById('kpis').innerHTML = d.kpis.map(k =>
+    '<div class="kpi"><div class="label">' + k.label + '</div><div class="value">' + k.value + '</div><div class="note">' + k.sub + '</div></div>').join('');
+  const dayBadge = day => day === '最終日' ? '<span class="badge final">最終日</span>' : day === '初日' ? '<span class="badge first">初日</span>' : '<span class="badge">' + day + '</span>';
+  document.getElementById('meetings').innerHTML = d.todayMeetings.map(m =>
+    '<div class="card"><div class="head"><span class="venue">' + m.venue + '</span><span class="badge">' + m.slot + '</span><span class="badge">' + m.grade + '</span>' + dayBadge(m.day) + '</div><div class="note">' + m.note + '</div></div>').join('');
+  document.getElementById('timetable').innerHTML = d.timetable.map(t =>
+    '<tr><td>' + t[0] + '</td><td>' + t[1] + '</td><td>' + t[2] + '</td><td>' + t[3] + '</td></tr>').join('');
+  document.getElementById('pickup').innerHTML = d.pickup.summary +
+    '<br><a href="' + d.pickup.viewerUrl + '" target="_blank" rel="noopener">ピックアップ公開ビューア</a>';
+  document.getElementById('kakure').innerHTML = d.pickup.topKakure.map(t =>
+    '<tr><td>' + t[0] + '</td><td>' + t[1] + '</td><td class="pos">' + t[2] + '</td><td>' + t[3] + '</td></tr>').join('');
+  document.getElementById('daily').innerHTML = d.dailyResults.map(t =>
+    '<tr><td>' + t[0] + '</td><td>' + t[1] + '</td><td>' + t[2] + '</td><td>' + t[3] + '</td></tr>').join('');
+  document.getElementById('research').innerHTML = d.research.map(g =>
+    '<h3 style="font-size:14px;margin:16px 0 8px;">' + g.start + '</h3><div class="grid">' +
+    g.meetings.map(m => '<div class="card"><div class="head"><span class="venue" style="font-size:14.5px;">' + m.name + '</span><span class="badge">' + m.dates + '</span></div><div class="top">' + m.top + '</div>' + (m.note ? '<div class="note">' + m.note + '</div>' : '') + '</div>').join('') + '</div>').join('');
+  document.getElementById('foot').innerHTML =
+    '文章版ブリーフ（Googleドキュメント）: <a href="' + d.docUrl + '" target="_blank" rel="noopener">競輪ブリーフ（有識者向け・日次更新）</a><br>' +
+    'このダッシュボードは毎晩の総括後にデータを差し替えます。予想の正本は共有スプレッドシート「競輪 予想一覧（共有用）」です。';
+}).catch(e => {
+  document.getElementById('asof').innerHTML = '<span class="err">データの読み込みに失敗しました</span>';
+});
+</script>
+</body>
+</html>
