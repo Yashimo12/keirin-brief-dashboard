@@ -54,7 +54,8 @@
        "type": "kakure",
        "value": 3.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -92,14 +93,41 @@
        "type": "kakure",
        "value": 3
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 3,
      "name": "チャレンジ準決勝",
      "postTime": "9:30",
      "mark": "注目",
-     "flagged": []
+     "flagged": [
+      {
+       "car": 1,
+       "name": "藤田和彦",
+       "type": "megumare",
+       "value": -2
+      },
+      {
+       "car": 2,
+       "name": "児玉東次郎",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 4,
+       "name": "阿部利光",
+       "type": "megumare",
+       "value": -4
+      },
+      {
+       "car": 7,
+       "name": "秋山太洋",
+       "type": "megumare",
+       "value": -4
+      }
+     ],
+     "target": false
     },
     {
      "no": 4,
@@ -108,12 +136,43 @@
      "mark": "★堅い",
      "flagged": [
       {
+       "car": 1,
+       "name": "鴨下佳朋",
+       "type": "megumare",
+       "value": -6
+      },
+      {
+       "car": 2,
+       "name": "川村昭弘",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 3,
+       "name": "瀧本匡平",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 5,
+       "name": "大本隆也",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 6,
+       "name": "斎藤敦",
+       "type": "megumare",
+       "value": -3
+      },
+      {
        "car": 7,
        "name": "白井一機",
        "type": "kakure",
        "value": 2.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -126,8 +185,15 @@
        "name": "吉田勇気",
        "type": "kakure",
        "value": 3
+      },
+      {
+       "car": 7,
+       "name": "湯浅大輔",
+       "type": "megumare",
+       "value": -3
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -142,10 +208,22 @@
        "value": 2.5
       },
       {
+       "car": 3,
+       "name": "山口優依",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
        "car": 4,
        "name": "今西瑠花",
        "type": "kakure",
        "value": 4
+      },
+      {
+       "car": 5,
+       "name": "小林莉子",
+       "type": "megumare",
+       "value": -2
       },
       {
        "car": 7,
@@ -153,14 +231,29 @@
        "type": "kakure",
        "value": 4
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 7,
      "name": "ガールズ予選２",
      "postTime": "10:50",
      "mark": "★堅い",
-     "flagged": []
+     "flagged": [
+      {
+       "car": 4,
+       "name": "林真奈美",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 5,
+       "name": "竹野百香",
+       "type": "megumare",
+       "value": -3.5
+      }
+     ],
+     "target": false
     }
    ]
   },
@@ -198,49 +291,56 @@
      "name": "ガールズ予選１",
      "postTime": "9:00",
      "mark": "★堅い",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 2,
      "name": "ガールズ予選１",
      "postTime": "9:20",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 3,
      "name": "チャレンジ予選",
      "postTime": "9:40",
      "mark": "注目",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 4,
      "name": "チャレンジ予選",
      "postTime": "10:00",
      "mark": "★堅い",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 5,
      "name": "チャレンジ予選",
      "postTime": "10:20",
      "mark": "★堅い",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 6,
      "name": "チャレンジ予選",
      "postTime": "10:40",
      "mark": "★堅い",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 7,
      "name": "チャレンジ予選",
      "postTime": "11:00",
      "mark": "★堅い",
-     "flagged": []
+     "flagged": [],
+     "target": false
     }
    ]
   },
@@ -278,84 +378,96 @@
      "name": "Ａ級予選",
      "postTime": "11:05",
      "mark": "注目",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 2,
      "name": "Ａ級予選",
      "postTime": "11:29",
      "mark": "注目",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 3,
      "name": "Ａ級予選",
      "postTime": "11:53",
      "mark": "割れている",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 4,
      "name": "Ａ級予選",
      "postTime": "12:18",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 5,
      "name": "Ａ級初日特選",
      "postTime": "12:44",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 6,
      "name": "Ｓ級予選",
      "postTime": "13:10",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 7,
      "name": "Ｓ級予選",
      "postTime": "13:36",
      "mark": "割れている",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 8,
      "name": "Ｓ級予選",
      "postTime": "14:02",
      "mark": "注目",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 9,
      "name": "Ｓ級予選",
      "postTime": "14:28",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 10,
      "name": "Ｓ級予選",
      "postTime": "14:55",
      "mark": "★堅い",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 11,
      "name": "Ｓ級予選",
      "postTime": "15:23",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 12,
      "name": "Ｓ級初特選",
      "postTime": "15:52",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [],
+     "target": false
     }
    ]
   },
@@ -417,7 +529,8 @@
        "type": "kakure",
        "value": 3
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -425,6 +538,12 @@
      "postTime": "11:41",
      "mark": "★堅い",
      "flagged": [
+      {
+       "car": 1,
+       "name": "善利裕生",
+       "type": "megumare",
+       "value": -3.5
+      },
       {
        "car": 3,
        "name": "星島太",
@@ -449,7 +568,8 @@
        "type": "kakure",
        "value": 5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -462,8 +582,21 @@
        "name": "岡部芳幸",
        "type": "kakure",
        "value": 2
+      },
+      {
+       "car": 2,
+       "name": "石田拓真",
+       "type": "megumare",
+       "value": -4
+      },
+      {
+       "car": 6,
+       "name": "堀越翔己",
+       "type": "megumare",
+       "value": -5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -482,8 +615,21 @@
        "name": "松澤敬輔",
        "type": "kakure",
        "value": 3
+      },
+      {
+       "car": 6,
+       "name": "伊早坂駿一",
+       "type": "megumare",
+       "value": -4.5
+      },
+      {
+       "car": 7,
+       "name": "原井剣也",
+       "type": "megumare",
+       "value": -3.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -497,14 +643,16 @@
        "type": "kakure",
        "value": 5.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 6,
      "name": "Ｓ級一般",
      "postTime": "13:23",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 7,
@@ -524,7 +672,8 @@
        "type": "kakure",
        "value": 4
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 8,
@@ -539,12 +688,31 @@
        "value": 2
       },
       {
+       "car": 2,
+       "name": "東口善朋",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
        "car": 4,
        "name": "香川雄介",
        "type": "kakure",
        "value": 3
+      },
+      {
+       "car": 6,
+       "name": "佐藤壮",
+       "type": "megumare",
+       "value": -4
+      },
+      {
+       "car": 7,
+       "name": "纐纈洸翔",
+       "type": "megumare",
+       "value": -3
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 9,
@@ -559,6 +727,12 @@
        "value": 5
       },
       {
+       "car": 3,
+       "name": "箱田優樹",
+       "type": "megumare",
+       "value": -5
+      },
+      {
        "car": 6,
        "name": "野崎将史",
        "type": "kakure",
@@ -570,7 +744,8 @@
        "type": "kakure",
        "value": 5.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 10,
@@ -589,22 +764,75 @@
        "name": "山本直",
        "type": "kakure",
        "value": 2.5
+      },
+      {
+       "car": 6,
+       "name": "稲毛健太",
+       "type": "megumare",
+       "value": -5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 11,
      "name": "Ａ級決勝",
      "postTime": "15:37",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [
+      {
+       "car": 2,
+       "name": "小嶋敬二",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 4,
+       "name": "川村峻輝",
+       "type": "megumare",
+       "value": -5
+      },
+      {
+       "car": 5,
+       "name": "諸隈健太郎",
+       "type": "megumare",
+       "value": -4
+      }
+     ],
+     "target": false
     },
     {
      "no": 12,
      "name": "Ｓ級決勝",
      "postTime": "16:15",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [
+      {
+       "car": 1,
+       "name": "酒井雄多",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 2,
+       "name": "市田龍生都",
+       "type": "megumare",
+       "value": -5.5
+      },
+      {
+       "car": 3,
+       "name": "岩本俊介",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 6,
+       "name": "中村嶺央",
+       "type": "megumare",
+       "value": -3.5
+      }
+     ],
+     "target": false
     }
    ]
   },
@@ -642,84 +870,96 @@
      "name": "Ａ級予選",
      "postTime": "15:45",
      "mark": "注目",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 2,
      "name": "Ａ級予選",
      "postTime": "16:08",
      "mark": "注目",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 3,
      "name": "Ａ級予選",
      "postTime": "16:32",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 4,
      "name": "Ａ級予選",
      "postTime": "16:56",
      "mark": "★堅い",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 5,
      "name": "Ａ級初日特選",
      "postTime": "17:20",
      "mark": "割れている",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 6,
      "name": "Ｓ級予選",
      "postTime": "17:44",
      "mark": "★堅い",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 7,
      "name": "Ｓ級予選",
      "postTime": "18:08",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 8,
      "name": "Ｓ級予選",
      "postTime": "18:33",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 9,
      "name": "Ｓ級予選",
      "postTime": "18:59",
      "mark": "★堅い",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 10,
      "name": "Ｓ級予選",
      "postTime": "19:25",
      "mark": "★堅い",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 11,
      "name": "Ｓ級予選",
      "postTime": "19:51",
      "mark": "★堅い",
-     "flagged": []
+     "flagged": [],
+     "target": false
     },
     {
      "no": 12,
      "name": "Ｓ級初特選",
      "postTime": "20:17",
      "mark": "割れている",
-     "flagged": []
+     "flagged": [],
+     "target": false
     }
    ]
   },
@@ -762,7 +1002,15 @@
      "name": "Ａ級一般",
      "postTime": "15:58",
      "mark": "注目",
-     "flagged": []
+     "flagged": [
+      {
+       "car": 4,
+       "name": "古屋琢晶",
+       "type": "megumare",
+       "value": -2
+      }
+     ],
+     "target": false
     },
     {
      "no": 2,
@@ -776,7 +1024,8 @@
        "type": "kakure",
        "value": 4
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -791,12 +1040,25 @@
        "value": 2
       },
       {
+       "car": 3,
+       "name": "森田康嗣",
+       "type": "megumare",
+       "value": -3
+      },
+      {
        "car": 6,
        "name": "隅直幸",
        "type": "kakure",
        "value": 4
+      },
+      {
+       "car": 7,
+       "name": "瀧川幸広",
+       "type": "megumare",
+       "value": -3.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -822,7 +1084,8 @@
        "type": "kakure",
        "value": 4
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -842,7 +1105,8 @@
        "type": "kakure",
        "value": 2.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -863,12 +1127,19 @@
        "value": 2.5
       },
       {
+       "car": 5,
+       "name": "畑段嵐士",
+       "type": "megumare",
+       "value": -2
+      },
+      {
        "car": 6,
        "name": "山口貴嗣",
        "type": "kakure",
        "value": 3.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 7,
@@ -876,6 +1147,12 @@
      "postTime": "18:20",
      "mark": "注目",
      "flagged": [
+      {
+       "car": 1,
+       "name": "松尾信太郎",
+       "type": "megumare",
+       "value": -2.5
+      },
       {
        "car": 2,
        "name": "島川将貴",
@@ -894,7 +1171,8 @@
        "type": "kakure",
        "value": 3
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 8,
@@ -909,12 +1187,31 @@
        "value": 2.5
       },
       {
+       "car": 2,
+       "name": "西岡利起",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 3,
+       "name": "牧田悠生",
+       "type": "megumare",
+       "value": -5
+      },
+      {
+       "car": 4,
+       "name": "水谷好宏",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
        "car": 7,
        "name": "藤井栄二",
        "type": "kakure",
        "value": 2
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 9,
@@ -922,6 +1219,12 @@
      "postTime": "19:12",
      "mark": "★おすすめ",
      "flagged": [
+      {
+       "car": 1,
+       "name": "野中龍之介",
+       "type": "megumare",
+       "value": -4.5
+      },
       {
        "car": 2,
        "name": "西田雅志",
@@ -940,7 +1243,8 @@
        "type": "kakure",
        "value": 2.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 10,
@@ -959,22 +1263,81 @@
        "name": "内藤秀久",
        "type": "kakure",
        "value": 2
+      },
+      {
+       "car": 6,
+       "name": "松岡健介",
+       "type": "megumare",
+       "value": -3.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 11,
      "name": "Ａ級決勝",
      "postTime": "20:04",
      "mark": "注目",
-     "flagged": []
+     "flagged": [
+      {
+       "car": 1,
+       "name": "土生敦弘",
+       "type": "megumare",
+       "value": -4
+      },
+      {
+       "car": 4,
+       "name": "伊原克彦",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 5,
+       "name": "薦田将伍",
+       "type": "megumare",
+       "value": -4
+      },
+      {
+       "car": 7,
+       "name": "岡崎陸登",
+       "type": "megumare",
+       "value": -3.5
+      }
+     ],
+     "target": false
     },
     {
      "no": 12,
      "name": "Ｓ級決勝",
      "postTime": "20:30",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [
+      {
+       "car": 1,
+       "name": "三谷竜生",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 2,
+       "name": "棚瀬義大",
+       "type": "megumare",
+       "value": -5
+      },
+      {
+       "car": 3,
+       "name": "志智俊夫",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 6,
+       "name": "渡部哲男",
+       "type": "megumare",
+       "value": -4
+      }
+     ],
+     "target": false
     }
    ]
   },
@@ -1031,7 +1394,8 @@
        "type": "kakure",
        "value": 2.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -1045,7 +1409,8 @@
        "type": "kakure",
        "value": 4
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -1058,6 +1423,12 @@
        "name": "江連和洋",
        "type": "kakure",
        "value": 2
+      },
+      {
+       "car": 4,
+       "name": "寺林正秋",
+       "type": "megumare",
+       "value": -2
       },
       {
        "car": 5,
@@ -1077,7 +1448,8 @@
        "type": "kakure",
        "value": 2.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -1097,21 +1469,62 @@
        "type": "kakure",
        "value": 2
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 5,
      "name": "Ａ級準決勝",
      "postTime": "22:18",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [
+      {
+       "car": 2,
+       "name": "松田優一",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 4,
+       "name": "山中秀将",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 6,
+       "name": "引地正人",
+       "type": "megumare",
+       "value": -4
+      }
+     ],
+     "target": false
     },
     {
      "no": 6,
      "name": "Ａ級準決勝",
      "postTime": "22:45",
      "mark": "★おすすめ",
-     "flagged": []
+     "flagged": [
+      {
+       "car": 1,
+       "name": "前川大輔",
+       "type": "megumare",
+       "value": -2
+      },
+      {
+       "car": 2,
+       "name": "菅野航基",
+       "type": "megumare",
+       "value": -2
+      },
+      {
+       "car": 4,
+       "name": "真木寛斗",
+       "type": "megumare",
+       "value": -3
+      }
+     ],
+     "target": false
     },
     {
      "no": 7,
@@ -1124,8 +1537,33 @@
        "name": "吉村和之",
        "type": "kakure",
        "value": 4
+      },
+      {
+       "car": 4,
+       "name": "山本修平",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 5,
+       "name": "伊藤歩登",
+       "type": "megumare",
+       "value": -5
+      },
+      {
+       "car": 6,
+       "name": "三住博昭",
+       "type": "megumare",
+       "value": -2
+      },
+      {
+       "car": 7,
+       "name": "田村風起",
+       "type": "megumare",
+       "value": -3
       }
-     ]
+     ],
+     "target": true
     }
    ]
   },
@@ -1170,7 +1608,8 @@
        "type": "kakure",
        "value": 2
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -1179,12 +1618,25 @@
      "mark": "★堅い",
      "flagged": [
       {
+       "car": 2,
+       "name": "飯田風音",
+       "type": "megumare",
+       "value": -2
+      },
+      {
+       "car": 5,
+       "name": "高橋朋恵",
+       "type": "megumare",
+       "value": -2
+      },
+      {
        "car": 7,
        "name": "中原恭恵",
        "type": "kakure",
        "value": 3.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -1216,7 +1668,8 @@
        "type": "kakure",
        "value": 6
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -1236,7 +1689,8 @@
        "type": "kakure",
        "value": 2
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -1245,12 +1699,37 @@
      "mark": "注目",
      "flagged": [
       {
+       "car": 1,
+       "name": "才迫勇馬",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 2,
+       "name": "松永真太",
+       "type": "megumare",
+       "value": -5
+      },
+      {
+       "car": 3,
+       "name": "財満伊織",
+       "type": "megumare",
+       "value": -4
+      },
+      {
        "car": 4,
        "name": "櫻井利之",
        "type": "kakure",
        "value": 2
+      },
+      {
+       "car": 6,
+       "name": "三登誉哲",
+       "type": "megumare",
+       "value": -3
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -1259,12 +1738,31 @@
      "mark": "★おすすめ",
      "flagged": [
       {
+       "car": 1,
+       "name": "北村翔太",
+       "type": "megumare",
+       "value": -2
+      },
+      {
+       "car": 2,
+       "name": "十文字悠真",
+       "type": "megumare",
+       "value": -2
+      },
+      {
+       "car": 3,
+       "name": "堀勝政",
+       "type": "megumare",
+       "value": -2
+      },
+      {
        "car": 6,
        "name": "瓦田勝也",
        "type": "kakure",
        "value": 3
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 7,
@@ -1273,12 +1771,37 @@
      "mark": "★堅い",
      "flagged": [
       {
+       "car": 1,
+       "name": "松本悠平",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 2,
+       "name": "阿部凪汰",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 3,
+       "name": "村上貴彦",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 4,
+       "name": "川本琢也",
+       "type": "megumare",
+       "value": -4.5
+      },
+      {
        "car": 7,
        "name": "菊池崇訓",
        "type": "kakure",
        "value": 2
       }
-     ]
+     ],
+     "target": true
     }
    ]
   },
@@ -1323,12 +1846,25 @@
      "mark": "★おすすめ",
      "flagged": [
       {
+       "car": 1,
+       "name": "岡本二菜",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 2,
+       "name": "河内桜雪",
+       "type": "megumare",
+       "value": -3
+      },
+      {
        "car": 5,
        "name": "梶原百香",
        "type": "kakure",
        "value": 2.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -1336,6 +1872,12 @@
      "postTime": "21:21",
      "mark": "★堅い",
      "flagged": [
+      {
+       "car": 1,
+       "name": "吉川美穂",
+       "type": "megumare",
+       "value": -2.5
+      },
       {
        "car": 4,
        "name": "塩田日海",
@@ -1348,7 +1890,8 @@
        "type": "kakure",
        "value": 2
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -1374,7 +1917,8 @@
        "type": "kakure",
        "value": 2.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -1388,7 +1932,8 @@
        "type": "kakure",
        "value": 5.5
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -1397,12 +1942,31 @@
      "mark": "★おすすめ",
      "flagged": [
       {
+       "car": 1,
+       "name": "久保田智之",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 2,
+       "name": "大内達也",
+       "type": "megumare",
+       "value": -3
+      },
+      {
        "car": 3,
        "name": "高橋明久",
        "type": "kakure",
        "value": 2.5
+      },
+      {
+       "car": 4,
+       "name": "岡崎克政",
+       "type": "megumare",
+       "value": -3
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -1411,10 +1975,22 @@
      "mark": "★おすすめ",
      "flagged": [
       {
+       "car": 1,
+       "name": "坂井央雅",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
        "car": 3,
        "name": "作田悦章",
        "type": "kakure",
        "value": 2
+      },
+      {
+       "car": 4,
+       "name": "瀬口匠",
+       "type": "megumare",
+       "value": -2.5
       },
       {
        "car": 5,
@@ -1422,7 +1998,8 @@
        "type": "kakure",
        "value": 2
       }
-     ]
+     ],
+     "target": true
     },
     {
      "no": 7,
@@ -1431,12 +2008,37 @@
      "mark": "★おすすめ",
      "flagged": [
       {
+       "car": 1,
+       "name": "篠原輝利",
+       "type": "megumare",
+       "value": -5
+      },
+      {
+       "car": 2,
+       "name": "森下龍之介",
+       "type": "megumare",
+       "value": -4
+      },
+      {
+       "car": 4,
+       "name": "藤井準也",
+       "type": "megumare",
+       "value": -3
+      },
+      {
+       "car": 6,
+       "name": "吉田悟",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
        "car": 7,
        "name": "菅原洋輔",
        "type": "kakure",
        "value": 2
       }
-     ]
+     ],
+     "target": true
     }
    ]
   }
