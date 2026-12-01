@@ -55,7 +55,11 @@
        "value": 3.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎5 佐藤 ○2 佐野 ▲3 河合 ×4 藤井",
+     "aiConf": "★3",
+     "linePower": "5-2-3-6 = 77.3／1-4-7 = 11.1",
+     "pro": "ふるだび: 5-24-2417；てんぐり: 15-15-47"
     },
     {
      "no": 2,
@@ -94,7 +98,11 @@
        "value": 3
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎1 今村 ○5 松本 ▲2 嶋貫 ×7 岡嵜",
+     "aiConf": "★1",
+     "linePower": "5-1-6 = 58.5／4-2 = 12.1",
+     "pro": "ふるだび: 15=15-674；てんぐり: 5-47-247"
     },
     {
      "no": 3,
@@ -127,7 +135,11 @@
        "value": -4
       }
      ],
-     "target": false
+     "target": false,
+     "ai": "◎7 秋山 ○5 北村 ▲2 児玉 ×4 阿部",
+     "aiConf": "★2",
+     "linePower": "2-5-3 = 42.3／7-4-1-6 = 36.5",
+     "pro": "ふるだび: 7-25-254, 753；てんぐり: 4-7-156"
     },
     {
      "no": 4,
@@ -172,7 +184,11 @@
        "value": 2.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎1 鴨下 ○3 瀧本 ▲2 川村 ×5 大本",
+     "aiConf": "★1",
+     "linePower": "1-3-7 = 44.6／5-2-4 = 29.6",
+     "pro": "ふるだび: 13=13-726；てんぐり: 6-13-1237"
     },
     {
      "no": 5,
@@ -193,7 +209,11 @@
        "value": -3
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎1 柳沼 ○7 湯浅 ▲5 石川 ×3 吉田",
+     "aiConf": "★2",
+     "linePower": "1-7-5 = 80.8／3-6 = 3.7",
+     "pro": "ふるだび: 1-5=3724, 1-3-642"
     },
     {
      "no": 6,
@@ -232,7 +252,11 @@
        "value": 4
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎5 小林 ○1 青木 ▲3 山口 ×2 山本",
+     "aiConf": "★3",
+     "linePower": "",
+     "pro": "ふるだび: 5=13-137"
     },
     {
      "no": 7,
@@ -253,7 +277,11 @@
        "value": -3.5
       }
      ],
-     "target": false
+     "target": false,
+     "ai": "◎5 竹野 ○4 林 ▲7 東 ×6 成海",
+     "aiConf": "★2",
+     "linePower": "",
+     "pro": "ふるだび: 5-47-4713"
     }
    ]
   },
@@ -292,7 +320,11 @@
      "postTime": "9:00",
      "mark": "★堅い",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎1 尾方 ○6 細田 ▲2 豊岡 ×3 枝光",
+     "aiConf": "★3",
+     "linePower": "",
+     "pro": "ふるだび: 1-236=236"
     },
     {
      "no": 2,
@@ -300,7 +332,11 @@
      "postTime": "9:20",
      "mark": "★おすすめ",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎3 中村美那 ○7 宇野 ▲6 中村由香里 ×4 安東",
+     "aiConf": "★3",
+     "linePower": "",
+     "pro": "ふるだび: 7=36-364"
     },
     {
      "no": 3,
@@ -308,7 +344,11 @@
      "postTime": "9:40",
      "mark": "注目",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎5 藤田 ○1 鶴 ▲4 富永 ×3 舟山",
+     "aiConf": "★2",
+     "linePower": "1-5-4-6 = 60.4／3-7-2 = 21.6",
+     "pro": "ふるだび: 5-14-1476"
     },
     {
      "no": 4,
@@ -316,7 +356,11 @@
      "postTime": "10:00",
      "mark": "★堅い",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎4 田上 ○7 小泉 ▲1 鳥丸 ×3 相樂",
+     "aiConf": "★1",
+     "linePower": "4-1-6 = 49.5／7-3 = 20.3／2-5 = 6.5",
+     "pro": "ふるだび: 4-6-127, 4-73-7365"
     },
     {
      "no": 5,
@@ -324,7 +368,11 @@
      "postTime": "10:20",
      "mark": "★堅い",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎3 庄子 ○2 松本 ▲7 須々田 ×4 小磯",
+     "aiConf": "★1",
+     "linePower": "3-7-6 = 49.3／2-4 = 22.0／5-1 = 6.2",
+     "pro": "ふるだび: 3-67-6721"
     },
     {
      "no": 6,
@@ -332,7 +380,11 @@
      "postTime": "10:40",
      "mark": "★堅い",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎5 西原 ○3 原 ▲2 中 ×7 里見",
+     "aiConf": "★2",
+     "linePower": "5-3-4 = 51.3／2-7 = 20.2／1-6 = 4.5",
+     "pro": "ふるだび: 5-27-271"
     },
     {
      "no": 7,
@@ -340,7 +392,11 @@
      "postTime": "11:00",
      "mark": "★堅い",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎1 福田 ○4 山本 ▲7 小林 ×5 森",
+     "aiConf": "★2",
+     "linePower": "",
+     "pro": "ふるだび: 1-4-73"
     }
    ]
   },
@@ -379,7 +435,11 @@
      "postTime": "11:05",
      "mark": "注目",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎1 辻田 ○5 加藤 ▲7 久保 ×3 峯口",
+     "aiConf": "★2",
+     "linePower": "1-5-4 = 58.5／3-7-2 = 22.7",
+     "pro": ""
     },
     {
      "no": 2,
@@ -387,7 +447,11 @@
      "postTime": "11:29",
      "mark": "注目",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎2 中山 ○4 原田 ▲1 本多 ×7 鈴木",
+     "aiConf": "★2",
+     "linePower": "2-4 = 49.8／1-7-6 = 27.0／5-3 = 6.2",
+     "pro": ""
     },
     {
      "no": 3,
@@ -395,7 +459,11 @@
      "postTime": "11:53",
      "mark": "割れている",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎4 坂本 ○7 土井 ▲1 阿部 ×2 深瀬",
+     "aiConf": "★1",
+     "linePower": "7-1 = 35.8／2-4-6 = 29.1／3-5 = 11.5",
+     "pro": ""
     },
     {
      "no": 4,
@@ -403,7 +471,11 @@
      "postTime": "12:18",
      "mark": "★おすすめ",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎1 吉川 ○4 山田 ▲3 末廣 ×2 藤原",
+     "aiConf": "★2",
+     "linePower": "1-4-5 = 58.1／3-7 = 15.5／2-6 = 3.1",
+     "pro": ""
     },
     {
      "no": 5,
@@ -411,7 +483,11 @@
      "postTime": "12:44",
      "mark": "★おすすめ",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎2 半田 ○5 表原 ▲4 池田 ×1 中村",
+     "aiConf": "★0",
+     "linePower": "2-5 = 33.9／6-4 = 16.1／3-7 = 13.2",
+     "pro": ""
     },
     {
      "no": 6,
@@ -419,7 +495,11 @@
      "postTime": "13:10",
      "mark": "★おすすめ",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎1 南 ○7 松田 ▲3 門田 ×2 格清",
+     "aiConf": "★3",
+     "linePower": "1-7-3 = 64.3／2-5-4 = 19.2",
+     "pro": ""
     },
     {
      "no": 7,
@@ -427,7 +507,11 @@
      "postTime": "13:36",
      "mark": "割れている",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎5 田中 ○7 筒井 ▲4 寺沼 ×2 菊池",
+     "aiConf": "★1",
+     "linePower": "5-7-1 = 44.8／4-3 = 18.8／2-6 = 10.1",
+     "pro": ""
     },
     {
      "no": 8,
@@ -435,7 +519,11 @@
      "postTime": "14:02",
      "mark": "注目",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎5 田中勇二 ○3 立部 ▲2 藤根 ×1 湊",
+     "aiConf": "★2",
+     "linePower": "3-5-1 = 47.1／4-2-7 = 26.1",
+     "pro": ""
     },
     {
      "no": 9,
@@ -443,7 +531,11 @@
      "postTime": "14:28",
      "mark": "★おすすめ",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎2 梶原 ○6 渡邉 ▲1 治田 ×7 稲吉",
+     "aiConf": "★1",
+     "linePower": "2-6-7 = 47.6／1-4 = 18.0／5-3 = 6.1",
+     "pro": ""
     },
     {
      "no": 10,
@@ -451,7 +543,11 @@
      "postTime": "14:55",
      "mark": "★堅い",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎1 菅原 ○4 加藤 ▲3 鰐淵 ×5 白戸",
+     "aiConf": "★2",
+     "linePower": "4-3 = 38.8／1-5 = 32.2／7-2-6 = 8.7",
+     "pro": ""
     },
     {
      "no": 11,
@@ -459,7 +555,11 @@
      "postTime": "15:23",
      "mark": "★おすすめ",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎4 東 ○1 磯島 ▲5 成清 ×3 不破",
+     "aiConf": "★3",
+     "linePower": "1-4-5 = 83.5／7-2 = 4.2／3-6 = 1.8",
+     "pro": ""
     },
     {
      "no": 12,
@@ -467,7 +567,11 @@
      "postTime": "15:52",
      "mark": "★おすすめ",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎2 小林 ○6 緒方 ▲3 松本 ×1 坂口",
+     "aiConf": "★0",
+     "linePower": "2-1 = 29.2／3-6-5 = 27.4／4-7 = 13.2",
+     "pro": ""
     }
    ]
   },
@@ -530,7 +634,11 @@
        "value": 3
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎3 廣川 ○2 泉谷 ▲7 三浦 ×5 宮崎",
+     "aiConf": "★1",
+     "linePower": "2-7-3-5 = 36.8／6-1 = 6.1",
+     "pro": "ふるだび: 2-614=614, 2-35=35"
     },
     {
      "no": 2,
@@ -569,7 +677,11 @@
        "value": 5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎7 國村 ○1 善利 ▲2 小島 ×5 浅沼",
+     "aiConf": "★1",
+     "linePower": "1-7-3 = 49.5／5-2-6 = 20.8",
+     "pro": "ふるだび: 4-1-753"
     },
     {
      "no": 3,
@@ -596,7 +708,11 @@
        "value": -5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎7 蒔田 ○2 石田 ▲1 岡部 ×3 福島",
+     "aiConf": "★1",
+     "linePower": "7-1 = 42.4／2-4 = 18.1／6-3 = 6.2",
+     "pro": "ふるだび: 2-47-4715"
     },
     {
      "no": 4,
@@ -629,7 +745,11 @@
        "value": -3.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎3 松澤 ○4 矢部 ▲1 吉永 ×7 原井",
+     "aiConf": "★1",
+     "linePower": "4-1-2 = 39.1／6-3-5 = 18.5",
+     "pro": "ふるだび: 14=14-2"
     },
     {
      "no": 5,
@@ -644,7 +764,11 @@
        "value": 5.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎2 松川 ○7 藤田 ▲3 杉本 ×4 岩本",
+     "aiConf": "★0",
+     "linePower": "7-2-5 = 45.8／1-4 = 13.8／6-3 = 7.9",
+     "pro": "ふるだび: 2-756-7563"
     },
     {
      "no": 6,
@@ -652,7 +776,11 @@
      "postTime": "13:23",
      "mark": "★おすすめ",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "◎3 小西 ○2 小川 ▲7 佐々木 ×5 稲垣",
+     "aiConf": "★2",
+     "linePower": "2-7 = 38.1／3-5 = 29.5／6-1-4 = 8.7",
+     "pro": "ふるだび: 1-42-4237"
     },
     {
      "no": 7,
@@ -673,7 +801,11 @@
        "value": 4
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎3 青木 ○5 原 ▲2 田中 ×1 鷲田",
+     "aiConf": "★1",
+     "linePower": "3-5 = 62.7／4-2-6 = 11.1",
+     "pro": "ふるだび: 35=35-72"
     },
     {
      "no": 8,
@@ -712,7 +844,11 @@
        "value": -3
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎1 山形 ○5 晝田 ▲2 東口 ×7 纐纈",
+     "aiConf": "★1",
+     "linePower": "5-1-4 = 44.6／7-2 = 26.0／3-6 = 4.3",
+     "pro": "ふるだび: 2-714-7145"
     },
     {
      "no": 9,
@@ -745,7 +881,11 @@
        "value": 5.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎1 北津留 ○7 大森 ▲5 清水 ×4 遠藤",
+     "aiConf": "★1",
+     "linePower": "1-7-3 = 61.7／4-2-6 = 13.7",
+     "pro": "ふるだび: 1-742-7423"
     },
     {
      "no": 10,
@@ -772,7 +912,11 @@
        "value": -5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "◎3 猿樂 ○4 松谷 ▲5 山本 ×1 横山",
+     "aiConf": "★2",
+     "linePower": "3-5-7 = 42.7／4-1 = 29.9",
+     "pro": "ふるだび: 35=35-7"
     },
     {
      "no": 11,
@@ -799,7 +943,11 @@
        "value": -4
       }
      ],
-     "target": false
+     "target": false,
+     "ai": "◎4 川村 ○1 竹内 ▲2 小嶋 ×5 諸隈",
+     "aiConf": "★1",
+     "linePower": "4-2-3 = 43.3／5-1-6 = 25.3",
+     "pro": "ふるだび: 1-627-6275"
     },
     {
      "no": 12,
@@ -832,7 +980,11 @@
        "value": -3.5
       }
      ],
-     "target": false
+     "target": false,
+     "ai": "◎3 岩本 ○7 中釜 ▲6 中村 ×2 市田",
+     "aiConf": "★0",
+     "linePower": "6-3-5 = 35.0／2-7 = 22.0／1-4 = 9.6",
+     "pro": "ふるだび: 3-56-561"
     }
    ]
   },
@@ -871,7 +1023,11 @@
      "postTime": "15:45",
      "mark": "注目",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 2,
@@ -879,7 +1035,11 @@
      "postTime": "16:08",
      "mark": "注目",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 3,
@@ -887,7 +1047,11 @@
      "postTime": "16:32",
      "mark": "★おすすめ",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 4,
@@ -895,7 +1059,11 @@
      "postTime": "16:56",
      "mark": "★堅い",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 5,
@@ -903,7 +1071,11 @@
      "postTime": "17:20",
      "mark": "割れている",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 6,
@@ -911,7 +1083,11 @@
      "postTime": "17:44",
      "mark": "★堅い",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 7,
@@ -919,7 +1095,11 @@
      "postTime": "18:08",
      "mark": "★おすすめ",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 8,
@@ -927,7 +1107,11 @@
      "postTime": "18:33",
      "mark": "★おすすめ",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 9,
@@ -935,7 +1119,11 @@
      "postTime": "18:59",
      "mark": "★堅い",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 10,
@@ -943,7 +1131,11 @@
      "postTime": "19:25",
      "mark": "★堅い",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 11,
@@ -951,7 +1143,11 @@
      "postTime": "19:51",
      "mark": "★堅い",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 12,
@@ -959,7 +1155,11 @@
      "postTime": "20:17",
      "mark": "割れている",
      "flagged": [],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     }
    ]
   },
@@ -1010,7 +1210,11 @@
        "value": -2
       }
      ],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 2,
@@ -1025,7 +1229,11 @@
        "value": 4
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 3,
@@ -1058,7 +1266,11 @@
        "value": -3.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 4,
@@ -1085,7 +1297,11 @@
        "value": 4
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 5,
@@ -1106,7 +1322,11 @@
        "value": 2.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 6,
@@ -1139,7 +1359,11 @@
        "value": 3.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 7,
@@ -1172,7 +1396,11 @@
        "value": 3
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 8,
@@ -1211,7 +1439,11 @@
        "value": 2
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 9,
@@ -1244,7 +1476,11 @@
        "value": 2.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 10,
@@ -1271,7 +1507,11 @@
        "value": -3.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 11,
@@ -1304,7 +1544,11 @@
        "value": -3.5
       }
      ],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 12,
@@ -1337,7 +1581,11 @@
        "value": -4
       }
      ],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     }
    ]
   },
@@ -1395,7 +1643,11 @@
        "value": 2.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 2,
@@ -1410,7 +1662,11 @@
        "value": 4
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 3,
@@ -1449,7 +1705,11 @@
        "value": 2.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 4,
@@ -1470,7 +1730,11 @@
        "value": 2
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 5,
@@ -1497,7 +1761,11 @@
        "value": -4
       }
      ],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 6,
@@ -1524,7 +1792,11 @@
        "value": -3
       }
      ],
-     "target": false
+     "target": false,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 7,
@@ -1563,7 +1835,11 @@
        "value": -3
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     }
    ]
   },
@@ -1609,7 +1885,11 @@
        "value": 2
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 2,
@@ -1636,7 +1916,11 @@
        "value": 3.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 3,
@@ -1669,7 +1953,11 @@
        "value": 6
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 4,
@@ -1690,7 +1978,11 @@
        "value": 2
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 5,
@@ -1729,7 +2021,11 @@
        "value": -3
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 6,
@@ -1762,7 +2058,11 @@
        "value": 3
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 7,
@@ -1801,7 +2101,11 @@
        "value": 2
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     }
    ]
   },
@@ -1864,7 +2168,11 @@
        "value": 2.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 2,
@@ -1891,7 +2199,11 @@
        "value": 2
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 3,
@@ -1918,7 +2230,11 @@
        "value": 2.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 4,
@@ -1933,7 +2249,11 @@
        "value": 5.5
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 5,
@@ -1966,7 +2286,11 @@
        "value": -3
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 6,
@@ -1999,7 +2323,11 @@
        "value": 2
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     },
     {
      "no": 7,
@@ -2038,7 +2366,11 @@
        "value": 2
       }
      ],
-     "target": true
+     "target": true,
+     "ai": "",
+     "aiConf": "",
+     "linePower": "",
+     "pro": ""
     }
    ]
   }

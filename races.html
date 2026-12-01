@@ -65,9 +65,12 @@ fetch('data/venues.json').then(r => r.json()).then(d => {
     '<div class="rec"><div class="rtitle">この場のおすすめレース（具体版より）</div>' +
     v.recommended.map(r => '<div class="item"><b>' + r.race + ' ' + r.label + '</b><br><span>' + r.note + '</span></div>').join('') +
     '</div>' +
-    '<table><thead><tr><th>R</th><th>発走</th><th>レース名</th><th>マーク</th><th>フラグ選手（隠れ好調／恵まれ）</th></tr></thead><tbody>' +
+    '<table><thead><tr><th>R</th><th>発走</th><th>レース名</th><th>マーク</th><th>ウィンチケAI（公式予想）</th><th>フラグ選手（隠れ好調／恵まれ）</th></tr></thead><tbody>' +
     v.races.map(r => '<tr><td>' + r.no + 'R</td><td>' + r.postTime + '</td><td>' + r.name + '</td>' +
       '<td><span class="mark ' + markClass(r.mark) + '">' + r.mark + '</span></td>' +
+      '<td>' + (r.ai ? '<div>' + r.ai + (r.aiConf ? ' <span class="chip megumare">自信度' + r.aiConf + '</span>' : '') + '</div>' +
+        (r.linePower ? '<div class="noflag">ラインパワー ' + r.linePower + '</div>' : '') +
+        (r.pro ? '<div class="noflag">PRO傾向 ' + r.pro + '</div>' : '') : '<span class="noflag">―（昼・夜の補完で入ります）</span>') + '</td>' +
       '<td>' + (r.flagged.length ? r.flagged.map(f =>
         '<span class="chip ' + f.type + '">' + f.car + ' ' + f.name + ' ' + (f.type === 'kakure' ? '隠れ好調' : '恵まれ') + ' ' + (f.value > 0 ? '+' : '') + f.value + '</span>').join('') : '<span class="noflag">―</span>') + '</td></tr>').join('') +
     '</tbody></table></section>').join('');
