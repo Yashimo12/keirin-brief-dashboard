@@ -1017,7 +1017,10 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 5,
@@ -1077,7 +1080,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 9,
@@ -1092,11 +1098,33 @@
        "sashi": "5",
        "mark": "1",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 4,
+       "name": "近藤誠二",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 8,
+       "name": "谷津田将吾",
+       "type": "kakure",
+       "value": 4.0
+      },
+      {
+       "car": 9,
+       "name": "久島尚樹",
+       "type": "kakure",
+       "value": 5.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -1126,7 +1154,10 @@
        "sashi": "5",
        "mark": "3",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 6.0
+       }
       },
       {
        "car": 2,
@@ -1216,7 +1247,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 7.5
+       }
       },
       {
        "car": 8,
@@ -1249,8 +1283,21 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "嶋田誠也",
+       "type": "kakure",
+       "value": 6.0
+      },
+      {
+       "car": 7,
+       "name": "古川宗行",
+       "type": "kakure",
+       "value": 7.5
+      }
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -1325,7 +1372,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 5,
@@ -1340,7 +1390,10 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       },
       {
        "car": 6,
@@ -1370,7 +1423,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 8,
@@ -1403,8 +1459,27 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 4,
+       "name": "小松原正登",
+       "type": "kakure",
+       "value": 4.0
+      },
+      {
+       "car": 5,
+       "name": "坂本修一",
+       "type": "kakure",
+       "value": 4.5
+      },
+      {
+       "car": 7,
+       "name": "木村佑来",
+       "type": "kakure",
+       "value": 3.5
+      }
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -1434,7 +1509,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 2,
@@ -1449,7 +1527,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 3,
@@ -1494,7 +1575,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 6,
@@ -1539,7 +1623,10 @@
        "sashi": "0",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 9,
@@ -1557,8 +1644,33 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "松岡辰泰",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 2,
+       "name": "野口裕史",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 5,
+       "name": "竹内雄作",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 8,
+       "name": "齋藤登志信",
+       "type": "kakure",
+       "value": 3.5
+      }
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -1633,7 +1745,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 5,
@@ -1648,7 +1763,10 @@
        "sashi": "2",
        "mark": "4",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 6,
@@ -1663,7 +1781,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 7,
@@ -1708,11 +1829,39 @@
        "sashi": "3",
        "mark": "1",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 4,
+       "name": "中西大",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 5,
+       "name": "山中貴雄",
+       "type": "kakure",
+       "value": 4.0
+      },
+      {
+       "car": 6,
+       "name": "酒井拳蔵",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 9,
+       "name": "内藤宣彦",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -1742,7 +1891,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 2,
@@ -1757,7 +1909,10 @@
        "sashi": "8",
        "mark": "4",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 3,
@@ -1772,7 +1927,10 @@
        "sashi": "5",
        "mark": "2",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 4,
@@ -1802,7 +1960,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -6.0
+       }
       },
       {
        "car": 6,
@@ -1817,7 +1978,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 7,
@@ -1832,7 +1996,10 @@
        "sashi": "6",
        "mark": "0",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 8,
@@ -1847,7 +2014,10 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 9,
@@ -1865,8 +2035,51 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "太田竜馬",
+       "type": "megumare",
+       "value": -3.0
+      },
+      {
+       "car": 2,
+       "name": "武藤龍生",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 3,
+       "name": "守澤太志",
+       "type": "megumare",
+       "value": -3.0
+      },
+      {
+       "car": 5,
+       "name": "森田優弥",
+       "type": "megumare",
+       "value": -6.0
+      },
+      {
+       "car": 6,
+       "name": "加藤圭一",
+       "type": "kakure",
+       "value": 4.0
+      },
+      {
+       "car": 7,
+       "name": "久米良",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 8,
+       "name": "大坪功一",
+       "type": "kakure",
+       "value": 2.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 7,
@@ -1896,7 +2109,10 @@
        "sashi": "4",
        "mark": "0",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 2,
@@ -1926,7 +2142,10 @@
        "sashi": "6",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 4,
@@ -1941,7 +2160,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 5,
@@ -1956,7 +2178,10 @@
        "sashi": "4",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 6,
@@ -1986,7 +2211,10 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 8,
@@ -2016,11 +2244,51 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "小岩大介",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 3,
+       "name": "石毛克幸",
+       "type": "megumare",
+       "value": -2.0
+      },
+      {
+       "car": 4,
+       "name": "尾方祐仁",
+       "type": "megumare",
+       "value": -4.0
+      },
+      {
+       "car": 5,
+       "name": "福島武士",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 7,
+       "name": "坂井洋",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 9,
+       "name": "後藤大輝",
+       "type": "megumare",
+       "value": -2.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 8,
@@ -2050,7 +2318,10 @@
        "sashi": "5",
        "mark": "0",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 2,
@@ -2065,7 +2336,10 @@
        "sashi": "7",
        "mark": "1",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 3,
@@ -2080,7 +2354,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 4,
@@ -2095,7 +2372,10 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 5,
@@ -2125,7 +2405,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 7,
@@ -2140,7 +2423,10 @@
        "sashi": "5",
        "mark": "3",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 8,
@@ -2155,7 +2441,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 9,
@@ -2173,8 +2462,51 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "阿部将大",
+       "type": "megumare",
+       "value": -3.0
+      },
+      {
+       "car": 2,
+       "name": "須永優太",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 3,
+       "name": "久田裕也",
+       "type": "megumare",
+       "value": -3.0
+      },
+      {
+       "car": 4,
+       "name": "岸澤賢太",
+       "type": "megumare",
+       "value": -4.0
+      },
+      {
+       "car": 6,
+       "name": "白岩大助",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 7,
+       "name": "柏野智典",
+       "type": "megumare",
+       "value": -4.0
+      },
+      {
+       "car": 8,
+       "name": "依田翔大",
+       "type": "kakure",
+       "value": 3.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 9,
@@ -2219,7 +2551,10 @@
        "sashi": "3",
        "mark": "3",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 3,
@@ -2264,7 +2599,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 6,
@@ -2309,7 +2647,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 9,
@@ -2327,7 +2668,26 @@
        "flag": null
       }
      ],
-     "flagged": [],
+     "flagged": [
+      {
+       "car": 2,
+       "name": "佐藤礼文",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 5,
+       "name": "永井哉多",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 8,
+       "name": "長松空吾",
+       "type": "megumare",
+       "value": -3.0
+      }
+     ],
      "target": false
     },
     {
@@ -2358,7 +2718,10 @@
        "sashi": "6",
        "mark": "5",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 2,
@@ -2403,7 +2766,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 5,
@@ -2418,7 +2784,10 @@
        "sashi": "4",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 6,
@@ -2463,7 +2832,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 9,
@@ -2478,11 +2850,45 @@
        "sashi": "7",
        "mark": "4",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.5
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "佐々木和紀",
+       "type": "megumare",
+       "value": -3.0
+      },
+      {
+       "car": 4,
+       "name": "原田亮太",
+       "type": "megumare",
+       "value": -3.0
+      },
+      {
+       "car": 5,
+       "name": "中井太祐",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 8,
+       "name": "吉田昌司",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 9,
+       "name": "和田健太郎",
+       "type": "kakure",
+       "value": 5.5
+      }
+     ],
+     "target": true
     },
     {
      "no": 11,
@@ -2542,7 +2948,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 4,
@@ -2572,7 +2981,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -6.5
+       }
       },
       {
        "car": 6,
@@ -2617,7 +3029,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 9,
@@ -2632,11 +3047,39 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -6.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 3,
+       "name": "朝倉智仁",
+       "type": "megumare",
+       "value": -5.0
+      },
+      {
+       "car": 5,
+       "name": "櫻井祐太郎",
+       "type": "megumare",
+       "value": -6.5
+      },
+      {
+       "car": 8,
+       "name": "福田滉",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 9,
+       "name": "貴志修己",
+       "type": "megumare",
+       "value": -6.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 12,
@@ -2666,7 +3109,10 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.5
+       }
       },
       {
        "car": 2,
@@ -2726,7 +3172,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 6,
@@ -2741,7 +3190,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.5
+       }
       },
       {
        "car": 7,
@@ -2771,7 +3223,10 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 9,
@@ -2786,11 +3241,45 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "村上博幸",
+       "type": "megumare",
+       "value": -5.5
+      },
+      {
+       "car": 5,
+       "name": "渡口勝成",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 6,
+       "name": "山根将太",
+       "type": "megumare",
+       "value": -4.5
+      },
+      {
+       "car": 8,
+       "name": "吉田敏洋",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 9,
+       "name": "堀江省吾",
+       "type": "megumare",
+       "value": -3.5
+      }
+     ],
+     "target": true
     }
    ]
   },
@@ -4375,7 +4864,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.0
+       }
       },
       {
        "car": 2,
@@ -4405,7 +4897,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 4,
@@ -4435,7 +4930,10 @@
        "sashi": "3",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 6,
@@ -4450,7 +4948,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 7,
@@ -4468,8 +4969,33 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "小塚潤",
+       "type": "kakure",
+       "value": 5.0
+      },
+      {
+       "car": 3,
+       "name": "中嶋樹",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 5,
+       "name": "安坂洋一",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 6,
+       "name": "黒木誠一",
+       "type": "kakure",
+       "value": 3.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -4499,7 +5025,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 6.0
+       }
       },
       {
        "car": 2,
@@ -4529,7 +5058,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 4,
@@ -4589,11 +5121,33 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "山内大作",
+       "type": "kakure",
+       "value": 6.0
+      },
+      {
+       "car": 3,
+       "name": "山崎寛巳",
+       "type": "megumare",
+       "value": -5.0
+      },
+      {
+       "car": 7,
+       "name": "鈴木康平",
+       "type": "megumare",
+       "value": -2.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -4623,7 +5177,10 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 2,
@@ -4668,7 +5225,10 @@
        "sashi": "6",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.5
+       }
       },
       {
        "car": 5,
@@ -4716,8 +5276,21 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "光岡義洋",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 4,
+       "name": "小林和彦",
+       "type": "megumare",
+       "value": -4.5
+      }
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -4777,7 +5350,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       },
       {
        "car": 4,
@@ -4792,7 +5368,10 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 5,
@@ -4807,7 +5386,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 6,
@@ -4822,7 +5404,10 @@
        "sashi": "0",
        "mark": "4",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 7,
@@ -4840,8 +5425,33 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 3,
+       "name": "三宅玲奈",
+       "type": "kakure",
+       "value": 4.5
+      },
+      {
+       "car": 4,
+       "name": "清水彩那",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 5,
+       "name": "アニー紗世子",
+       "type": "megumare",
+       "value": -2.0
+      },
+      {
+       "car": 6,
+       "name": "是永ゆうき",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -4901,7 +5511,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 4,
@@ -4916,7 +5529,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 5,
@@ -4931,7 +5547,10 @@
        "sashi": "3",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 6,
@@ -4964,8 +5583,27 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 3,
+       "name": "橋本紀彰",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 4,
+       "name": "夏目新吾",
+       "type": "megumare",
+       "value": -3.0
+      },
+      {
+       "car": 5,
+       "name": "神山尚",
+       "type": "kakure",
+       "value": 3.5
+      }
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -5055,7 +5693,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       },
       {
        "car": 6,
@@ -5088,8 +5729,15 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 5,
+       "name": "齋藤昌弘",
+       "type": "kakure",
+       "value": 4.5
+      }
+     ],
+     "target": true
     },
     {
      "no": 7,
@@ -5164,7 +5812,10 @@
        "sashi": "0",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 5,
@@ -5194,7 +5845,10 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 7,
@@ -5209,10 +5863,32 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       }
      ],
-     "flagged": [],
+     "flagged": [
+      {
+       "car": 4,
+       "name": "後藤祐貴",
+       "type": "megumare",
+       "value": -2.0
+      },
+      {
+       "car": 6,
+       "name": "吉川悟",
+       "type": "megumare",
+       "value": -2.0
+      },
+      {
+       "car": 7,
+       "name": "望月紀男",
+       "type": "megumare",
+       "value": -4.0
+      }
+     ],
      "target": false
     },
     {
@@ -5243,7 +5919,10 @@
        "sashi": "2",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 2,
@@ -5288,7 +5967,10 @@
        "sashi": "4",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 5,
@@ -5333,11 +6015,33 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "川木敬大",
+       "type": "kakure",
+       "value": 3.5
+      },
+      {
+       "car": 4,
+       "name": "原真司",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 7,
+       "name": "山口茂",
+       "type": "kakure",
+       "value": 3.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 9,
@@ -5367,7 +6071,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 2,
@@ -5397,7 +6104,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 4,
@@ -5427,7 +6137,10 @@
        "sashi": "6",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 6,
@@ -5460,7 +6173,26 @@
        "flag": null
       }
      ],
-     "flagged": [],
+     "flagged": [
+      {
+       "car": 1,
+       "name": "藤岡祐馬",
+       "type": "megumare",
+       "value": -5.0
+      },
+      {
+       "car": 3,
+       "name": "齊藤宏樹",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 5,
+       "name": "大中拓磨",
+       "type": "megumare",
+       "value": -2.0
+      }
+     ],
      "target": false
     },
     {
@@ -5506,7 +6238,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 3,
@@ -5521,7 +6256,10 @@
        "sashi": "6",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 4,
@@ -5536,7 +6274,10 @@
        "sashi": "4",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 5,
@@ -5584,7 +6325,26 @@
        "flag": null
       }
      ],
-     "flagged": [],
+     "flagged": [
+      {
+       "car": 2,
+       "name": "緒方詩央里",
+       "type": "megumare",
+       "value": -2.0
+      },
+      {
+       "car": 3,
+       "name": "石井寛子",
+       "type": "megumare",
+       "value": -3.0
+      },
+      {
+       "car": 4,
+       "name": "戸田瑞姫",
+       "type": "megumare",
+       "value": -2.0
+      }
+     ],
      "target": false
     },
     {
@@ -5630,7 +6390,10 @@
        "sashi": "4",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 3,
@@ -5645,7 +6408,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 4,
@@ -5675,7 +6441,10 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 6,
@@ -5708,7 +6477,26 @@
        "flag": null
       }
      ],
-     "flagged": [],
+     "flagged": [
+      {
+       "car": 2,
+       "name": "大谷靖茂",
+       "type": "megumare",
+       "value": -4.0
+      },
+      {
+       "car": 3,
+       "name": "磯島康祐",
+       "type": "megumare",
+       "value": -2.0
+      },
+      {
+       "car": 5,
+       "name": "上原龍",
+       "type": "megumare",
+       "value": -5.0
+      }
+     ],
      "target": false
     }
    ]
@@ -5749,7 +6537,10 @@
        "sashi": "8",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 2,
@@ -5824,7 +6615,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.0
+       }
       },
       {
        "car": 7,
@@ -5842,8 +6636,21 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "藤田まりあ",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 6,
+       "name": "大和久保美",
+       "type": "kakure",
+       "value": 5.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -5888,7 +6695,10 @@
        "sashi": "1",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.5
+       }
       },
       {
        "car": 3,
@@ -5903,7 +6713,10 @@
        "sashi": "1",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 4,
@@ -5933,7 +6746,10 @@
        "sashi": "1",
        "mark": "6",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 6,
@@ -5948,7 +6764,10 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 7,
@@ -5963,11 +6782,45 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 2,
+       "name": "太田美穂",
+       "type": "megumare",
+       "value": -4.5
+      },
+      {
+       "car": 3,
+       "name": "高橋智香",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 5,
+       "name": "清水美海",
+       "type": "megumare",
+       "value": -2.0
+      },
+      {
+       "car": 6,
+       "name": "國村美留莉",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 7,
+       "name": "三谷尚子",
+       "type": "kakure",
+       "value": 4.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -6072,7 +6925,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 7,
@@ -6087,11 +6943,27 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 6,
+       "name": "飯塚隼人",
+       "type": "kakure",
+       "value": 3.5
+      },
+      {
+       "car": 7,
+       "name": "田口守",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -6121,7 +6993,10 @@
        "sashi": "5",
        "mark": "4",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 2,
@@ -6136,7 +7011,10 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 3,
@@ -6151,7 +7029,10 @@
        "sashi": "2",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 4,
@@ -6166,7 +7047,10 @@
        "sashi": "2",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 5,
@@ -6196,7 +7080,10 @@
        "sashi": "3",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.0
+       }
       },
       {
        "car": 7,
@@ -6211,11 +7098,51 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "宮内善光",
+       "type": "kakure",
+       "value": 3.5
+      },
+      {
+       "car": 2,
+       "name": "小川祐司",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 3,
+       "name": "山崎敦雄",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 4,
+       "name": "高比良豪",
+       "type": "kakure",
+       "value": 3.5
+      },
+      {
+       "car": 6,
+       "name": "別所英幸",
+       "type": "kakure",
+       "value": 5.0
+      },
+      {
+       "car": 7,
+       "name": "平田徹",
+       "type": "kakure",
+       "value": 4.5
+      }
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -6245,7 +7172,10 @@
        "sashi": "5",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 2,
@@ -6260,7 +7190,10 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 3,
@@ -6275,7 +7208,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.5
+       }
       },
       {
        "car": 4,
@@ -6290,7 +7226,10 @@
        "sashi": "6",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 5,
@@ -6305,7 +7244,10 @@
        "sashi": "4",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 6,
@@ -6320,7 +7262,10 @@
        "sashi": "3",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 7,
@@ -6335,11 +7280,57 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "山本浩成",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 2,
+       "name": "小橋明紀",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 3,
+       "name": "吉田優斗",
+       "type": "megumare",
+       "value": -5.5
+      },
+      {
+       "car": 4,
+       "name": "飯田裕次",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 5,
+       "name": "渡辺航平",
+       "type": "megumare",
+       "value": -2.0
+      },
+      {
+       "car": 6,
+       "name": "樋口開土",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 7,
+       "name": "太田黒大心",
+       "type": "megumare",
+       "value": -3.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -6369,7 +7360,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 2,
@@ -6399,7 +7393,10 @@
        "sashi": "5",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 4,
@@ -6414,7 +7411,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 5,
@@ -6429,7 +7429,10 @@
        "sashi": "3",
        "mark": "4",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.5
+       }
       },
       {
        "car": 6,
@@ -6444,7 +7447,10 @@
        "sashi": "4",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 7,
@@ -6462,8 +7468,39 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "藤田祐大",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 3,
+       "name": "野口大誠",
+       "type": "megumare",
+       "value": -3.0
+      },
+      {
+       "car": 4,
+       "name": "稲留敦貴",
+       "type": "megumare",
+       "value": -4.0
+      },
+      {
+       "car": 5,
+       "name": "平沼由充",
+       "type": "megumare",
+       "value": -4.5
+      },
+      {
+       "car": 6,
+       "name": "隅貴史",
+       "type": "megumare",
+       "value": -2.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 7,
@@ -6493,7 +7530,10 @@
        "sashi": "3",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 2,
@@ -6508,7 +7548,10 @@
        "sashi": "4",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 3,
@@ -6523,7 +7566,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 4,
@@ -6538,7 +7584,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 5,
@@ -6586,8 +7635,33 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "近藤翔馬",
+       "type": "megumare",
+       "value": -2.0
+      },
+      {
+       "car": 2,
+       "name": "川口直人",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 3,
+       "name": "日野博幸",
+       "type": "megumare",
+       "value": -4.0
+      },
+      {
+       "car": 4,
+       "name": "前田義和",
+       "type": "megumare",
+       "value": -5.0
+      }
+     ],
+     "target": true
     }
    ]
   },
@@ -6781,7 +7855,10 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 4,
@@ -6796,7 +7873,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 5,
@@ -6826,7 +7906,10 @@
        "sashi": "0",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 7,
@@ -6844,8 +7927,27 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 3,
+       "name": "大澤哉太",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 4,
+       "name": "相良勝美",
+       "type": "kakure",
+       "value": 4.0
+      },
+      {
+       "car": 6,
+       "name": "大竹慎吾",
+       "type": "kakure",
+       "value": 2.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -6875,7 +7977,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 2,
@@ -6905,7 +8010,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 4,
@@ -6950,7 +8058,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 7,
@@ -6965,11 +8076,39 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "小出慎也",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 3,
+       "name": "増成富夫",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 6,
+       "name": "小西芳樹",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 7,
+       "name": "須藤雄太",
+       "type": "kakure",
+       "value": 2.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -7014,7 +8153,10 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 3,
@@ -7044,7 +8186,10 @@
        "sashi": "5",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 5,
@@ -7074,7 +8219,10 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 7,
@@ -7089,11 +8237,39 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 2,
+       "name": "元砂海人",
+       "type": "kakure",
+       "value": 3.5
+      },
+      {
+       "car": 4,
+       "name": "井上剛",
+       "type": "kakure",
+       "value": 4.0
+      },
+      {
+       "car": 6,
+       "name": "南蓮",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 7,
+       "name": "藤光健一",
+       "type": "kakure",
+       "value": 2.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -7138,7 +8314,10 @@
        "sashi": "4",
        "mark": "4",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 3,
@@ -7168,7 +8347,10 @@
        "sashi": "1",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.5
+       }
       },
       {
        "car": 5,
@@ -7213,10 +8395,32 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       }
      ],
-     "flagged": [],
+     "flagged": [
+      {
+       "car": 2,
+       "name": "大越啓介",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 4,
+       "name": "相澤恵一",
+       "type": "megumare",
+       "value": -4.5
+      },
+      {
+       "car": 7,
+       "name": "等々力久就",
+       "type": "megumare",
+       "value": -4.0
+      }
+     ],
      "target": false
     },
     {
@@ -7247,7 +8451,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 2,
@@ -7262,7 +8469,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 3,
@@ -7292,7 +8502,10 @@
        "sashi": "3",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 5,
@@ -7340,7 +8553,26 @@
        "flag": null
       }
      ],
-     "flagged": [],
+     "flagged": [
+      {
+       "car": 1,
+       "name": "田崎隼翔",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 2,
+       "name": "高橋聖太",
+       "type": "megumare",
+       "value": -3.0
+      },
+      {
+       "car": 4,
+       "name": "松丸裕紀",
+       "type": "megumare",
+       "value": -2.0
+      }
+     ],
      "target": false
     },
     {
@@ -7371,7 +8603,10 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 2,
@@ -7401,7 +8636,10 @@
        "sashi": "3",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 4,
@@ -7431,7 +8669,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 6,
@@ -7464,7 +8705,26 @@
        "flag": null
       }
      ],
-     "flagged": [],
+     "flagged": [
+      {
+       "car": 1,
+       "name": "田沼龍弥",
+       "type": "megumare",
+       "value": -4.0
+      },
+      {
+       "car": 3,
+       "name": "渡邉正人",
+       "type": "megumare",
+       "value": -4.0
+      },
+      {
+       "car": 5,
+       "name": "駒壽直人",
+       "type": "megumare",
+       "value": -5.0
+      }
+     ],
      "target": false
     }
    ]
@@ -7535,7 +8795,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 4,
@@ -7583,7 +8846,14 @@
        "flag": null
       }
      ],
-     "flagged": [],
+     "flagged": [
+      {
+       "car": 3,
+       "name": "五味田奈穂",
+       "type": "megumare",
+       "value": -2.5
+      }
+     ],
      "target": false
     },
     {
@@ -7614,7 +8884,10 @@
        "sashi": "7",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 2,
@@ -7629,7 +8902,10 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 3,
@@ -7659,7 +8935,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 5,
@@ -7689,7 +8968,10 @@
        "sashi": "0",
        "mark": "3",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 7,
@@ -7704,11 +8986,45 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "鈴木奈央",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 2,
+       "name": "加藤舞",
+       "type": "megumare",
+       "value": -3.5
+      },
+      {
+       "car": 4,
+       "name": "黒沢夢姫",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 6,
+       "name": "普久原美海",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 7,
+       "name": "川田ひな",
+       "type": "kakure",
+       "value": 2.5
+      }
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -7783,7 +9099,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 5,
@@ -7813,7 +9132,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 7,
@@ -7828,11 +9150,33 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 4,
+       "name": "菅田和宏",
+       "type": "megumare",
+       "value": -2.0
+      },
+      {
+       "car": 6,
+       "name": "中村美千隆",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 7,
+       "name": "池邉聖",
+       "type": "kakure",
+       "value": 5.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -7862,7 +9206,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 2,
@@ -7877,7 +9224,10 @@
        "sashi": "1",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 3,
@@ -7907,7 +9257,10 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 5,
@@ -7937,7 +9290,10 @@
        "sashi": "3",
        "mark": "1",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 6.0
+       }
       },
       {
        "car": 7,
@@ -7952,11 +9308,45 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "吉竹尚城",
+       "type": "megumare",
+       "value": -2.0
+      },
+      {
+       "car": 2,
+       "name": "藤岡徹也",
+       "type": "kakure",
+       "value": 2.0
+      },
+      {
+       "car": 4,
+       "name": "山信田学",
+       "type": "kakure",
+       "value": 2.5
+      },
+      {
+       "car": 6,
+       "name": "樋口絢土",
+       "type": "kakure",
+       "value": 6.0
+      },
+      {
+       "car": 7,
+       "name": "塚本勝士",
+       "type": "kakure",
+       "value": 2.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -8046,7 +9436,10 @@
        "sashi": "3",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 6,
@@ -8061,7 +9454,10 @@
        "sashi": "0",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 7,
@@ -8079,8 +9475,21 @@
        "flag": null
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 5,
+       "name": "小谷田公則",
+       "type": "megumare",
+       "value": -4.0
+      },
+      {
+       "car": 6,
+       "name": "奥谷広巳",
+       "type": "kakure",
+       "value": 2.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -8110,7 +9519,10 @@
        "sashi": "6",
        "mark": "5",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 2,
@@ -8140,7 +9552,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 4,
@@ -8200,11 +9615,33 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      {
+       "car": 1,
+       "name": "高橋雅之",
+       "type": "kakure",
+       "value": 3.0
+      },
+      {
+       "car": 3,
+       "name": "猪狩祐樹",
+       "type": "megumare",
+       "value": -2.0
+      },
+      {
+       "car": 7,
+       "name": "野村純宏",
+       "type": "megumare",
+       "value": -4.0
+      }
+     ],
+     "target": true
     },
     {
      "no": 7,
@@ -8279,7 +9716,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 5,
@@ -8309,7 +9749,10 @@
        "sashi": "1",
        "mark": "2",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 7,
@@ -8324,10 +9767,32 @@
        "sashi": "3",
        "mark": "0",
        "aiMark": null,
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       }
      ],
-     "flagged": [],
+     "flagged": [
+      {
+       "car": 4,
+       "name": "阿部架惟都",
+       "type": "megumare",
+       "value": -3.0
+      },
+      {
+       "car": 6,
+       "name": "猪俣康一",
+       "type": "megumare",
+       "value": -2.5
+      },
+      {
+       "car": 7,
+       "name": "宇賀神浩幸",
+       "type": "megumare",
+       "value": -2.0
+      }
+     ],
      "target": false
     }
    ]
