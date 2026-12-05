@@ -90,9 +90,10 @@ function raceCard(r) {
   } else {
     h += '<div class="block"><span class="lab">ウィンチケAI</span><span class="noflag">―（昼・夜の補完で入ります）</span></div>';
   }
-  if (r.flagged && r.flagged.length) {
-    h += '<div class="block"><span class="lab">フラグ</span>' + r.flagged.map(f =>
-      '<span class="chip ' + f.type + '">' + f.car + ' ' + esc(f.name) + ' ' + (f.type === 'kakure' ? '隠れ好調' : '恵まれ') + ' ' + (f.value > 0 ? '+' : '') + f.value + '</span>').join('') + '</div>';
+  const flaggedRiders = (r.riders || []).filter(x => x.flag);
+  if (flaggedRiders.length) {
+    h += '<div class="block"><span class="lab">フラグ</span>' + flaggedRiders.map(x =>
+      '<span class="chip ' + x.flag.type + '">' + x.car + ' ' + esc(x.name) + ' ' + (x.flag.type === 'kakure' ? '隠れ好調' : '恵まれ') + ' ' + (x.flag.value > 0 ? '+' : '') + x.flag.value + '</span>').join('') + '</div>';
   }
   if (r.riders && r.riders.length) {
     h += '<details><summary>出走表（選手一覧）を開く</summary><table class="riders"><thead><tr><th>車</th><th>選手名</th><th>級</th><th>AI</th><th>競走得点</th><th>S</th><th>B</th><th>逃</th><th>捲</th><th>差</th><th>マ</th><th>脚</th><th>フラグ</th></tr></thead><tbody>' +
