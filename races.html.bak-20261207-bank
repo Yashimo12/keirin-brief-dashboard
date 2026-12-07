@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本日のレース一覧（場別）― 競輪ブリーフ</title>
+<style>
+  :root { --bg:#0f1420; --card:#1a2233; --card2:#212b42; --line:#2e3a55; --text:#e8edf6; --muted:#9fb0cc; --accent:#ffb020; --good:#3ecf7a; --warn:#ff9d5c; --bad:#ff8080; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; background:var(--bg); color:var(--text); }
+  .wrap { max-width:1080px; margin:0 auto; padding:20px 16px 48px; }
+  header h1 { font-size:21px; margin:0 0 4px; }
+  header .sub { color:var(--muted); font-size:13px; }
+  a { color:var(--accent); }
+  nav { position:sticky; top:0; z-index:10; background:var(--bg); padding:10px 0 8px; display:flex; gap:8px; flex-wrap:wrap; border-bottom:1px solid var(--line); }
+  nav a { display:inline-block; padding:7px 14px; border-radius:999px; background:var(--card); border:1px solid var(--line); color:var(--text); text-decoration:none; font-size:14px; font-weight:600; }
+  nav a:hover { border-color:var(--accent); color:var(--accent); }
+  section { margin-top:26px; scroll-margin-top:64px; }
+  section h2 { font-size:18px; margin:0 0 4px; }
+  section .meta { color:var(--muted); font-size:12.5px; margin-bottom:10px; }
+  .rec { background:var(--card2); border:1px solid var(--accent); border-radius:12px; padding:12px 14px; margin-bottom:14px; }
+  .rec .rtitle { font-size:12px; color:var(--accent); font-weight:700; letter-spacing:.05em; margin-bottom:6px; }
+  .rec .item { font-size:13.5px; line-height:1.65; margin:6px 0; }
+  .rec .item span { color:var(--muted); }
+  .race { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:14px; }
+  .race .head { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:8px; }
+  .race .rno { font-size:17px; font-weight:800; }
+  .race .rname { font-size:14px; font-weight:600; }
+  .race .ptime { color:var(--muted); font-size:12.5px; }
+  .mark { display:inline-block; font-size:11.5px; font-weight:700; padding:2px 8px; border-radius:999px; white-space:nowrap; }
+  .m-hard { background:#14532d; color:#86efac; }
+  .m-rec { background:#57400a; color:var(--accent); }
+  .m-watch { background:var(--card2); color:var(--muted); border:1px solid var(--line); }
+  .m-split { background:#5b2121; color:var(--bad); }
+  .block { margin:7px 0; font-size:13px; line-height:1.6; }
+  .block .lab { display:inline-block; min-width:64px; font-size:11px; font-weight:700; color:var(--muted); letter-spacing:.04em; vertical-align:top; }
+  .block .memo { color:var(--muted); }
+  .chip { display:inline-block; font-size:12px; padding:2px 8px; margin:2px 4px 2px 0; border-radius:999px; white-space:nowrap; }
+  .kakure { background:#123524; color:var(--good); border:1px solid #2c5c40; }
+  .megumare { background:#3a2a12; color:var(--warn); border:1px solid #6b4d21; }
+  .target { background:#123524; color:var(--good); border:1px solid #2c5c40; }
+  table.riders { width:100%; border-collapse:collapse; margin-top:8px; }
+  table.riders th, table.riders td { padding:5px 6px; font-size:12.5px; text-align:left; border-bottom:1px solid var(--line); white-space:nowrap; }
+  table.riders th { color:var(--muted); font-weight:600; }
+  table.riders tr:last-child td { border-bottom:none; }
+  .car { display:inline-block; width:20px; height:20px; line-height:20px; text-align:center; border-radius:4px; font-weight:800; font-size:12px; color:#111; }
+  .c1 { background:#f5f5f5; } .c2 { background:#9aa3ad; color:#fff; } .c3 { background:#e5484d; color:#fff; }
+  .c4 { background:#3e63dd; color:#fff; } .c5 { background:#ffd60a; } .c6 { background:#30a46c; color:#fff; }
+  .c7 { background:#f76b15; color:#fff; } .c8 { background:#e93d82; color:#fff; } .c9 { background:#8e4ec6; color:#fff; }
+  .aim { font-size:14px; font-weight:700; }
+  .score { font-weight:700; }
+  details { margin-top:6px; }
+  summary { cursor:pointer; color:var(--accent); font-size:12.5px; font-weight:600; padding:4px 0; }
+  .noflag { color:var(--muted); font-size:12px; }
+  .foot { margin-top:32px; color:var(--muted); font-size:12px; line-height:1.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>本日のレース一覧（場別）</h1>
+    <div class="sub" id="asof"></div>
+    <div class="sub"><a href="index.html">← ダッシュボードに戻る</a></div>
+  </header>
+  <nav id="nav"></nav>
+  <div id="venues"></div>
+  <div class="foot">
+    マークはマルの予想（共有シート「競輪 予想一覧（共有用）」）の印です。★堅い＝本線が堅い読み、★おすすめ＝狙い目、注目＝様子見寄り、割れている＝見送り寄り。予想（本線・三連単・穴）も同じシートのマルの買い目です。<br>
+    ウィンチケAIはWINTICKET公式AI予想（◎○▲×）と自信度、ラインパワー、PRO傾向です。選手表のAI印も同じ公式AIの印で、競走得点・脚質・S/B・決まり手回数はKドリームスの出走表から取っています。<br>
+    フラグは有識者ピックアップの判定（前日の着順と上がりタイム順位の差）：隠れ好調＝着順以上に上がりが速い、恵まれ＝着順ほど上がりは突出していない（弱いという意味ではありません）。「狙えるレース」の印は、有識者の狙えるレースまとめ（42レース）に入っているレースです。フラグ選手が出るレースは全51レースあります。
+  </div>
+</div>
+<script>
+const markClass = m => m === '★堅い' ? 'm-hard' : m === '★おすすめ' ? 'm-rec' : m === '割れている' ? 'm-split' : 'm-watch';
+const esc = s => (s || '').replace(/</g, '&lt;');
+function raceCard(r) {
+  let h = '<div class="race"><div class="head"><span class="rno">' + r.no + 'R</span>' +
+    '<span class="ptime">発走 ' + r.postTime + '</span><span class="rname">' + esc(r.name) + '</span>' +
+    '<span class="mark ' + markClass(r.mark) + '">' + r.mark + '</span>' +
+    (r.target ? '<span class="chip target">狙えるレース</span>' : '') + '</div>';
+  if (r.line) h += '<div class="block"><span class="lab">並び予想</span>' + esc(r.line) + '</div>';
+  if (r.honsen) h += '<div class="block"><span class="lab">マル本線</span>' + esc(r.honsen) + '</div>';
+  if (r.sanrentan) h += '<div class="block"><span class="lab">三連単</span>' + esc(r.sanrentan) + (r.ana ? '　<span class="lab">穴</span>' + esc(r.ana) : '') + '</div>';
+  if (r.memo) h += '<div class="block"><span class="lab">メモ</span><span class="memo">' + esc(r.memo) + '</span></div>';
+  if (r.ai) {
+    h += '<div class="block"><span class="lab">ウィンチケAI</span>' + esc(r.ai) +
+      (r.aiConf ? ' <span class="chip megumare">自信度' + esc(r.aiConf) + '</span>' : '') +
+      (r.linePower ? '<br><span class="lab"></span><span class="memo">ラインパワー ' + esc(r.linePower) + '</span>' : '') +
+      (r.pro ? '<br><span class="lab"></span><span class="memo">PRO傾向 ' + esc(r.pro) + '</span>' : '') + '</div>';
+  } else {
+    h += '<div class="block"><span class="lab">ウィンチケAI</span><span class="noflag">―（昼・夜の補完で入ります）</span></div>';
+  }
+  const flaggedRiders = (r.riders || []).filter(x => x.flag);
+  if (flaggedRiders.length) {
+    h += '<div class="block"><span class="lab">フラグ</span>' + flaggedRiders.map(x =>
+      '<span class="chip ' + x.flag.type + '">' + x.car + ' ' + esc(x.name) + ' ' + (x.flag.type === 'kakure' ? '隠れ好調' : '恵まれ') + ' ' + (x.flag.value > 0 ? '+' : '') + x.flag.value + '</span>').join('') + '</div>';
+  }
+  if (r.riders && r.riders.length) {
+    h += '<details><summary>出走表（選手一覧）を開く</summary><table class="riders"><thead><tr><th>車</th><th>選手名</th><th>級</th><th>AI</th><th>競走得点</th><th>S</th><th>B</th><th>逃</th><th>捲</th><th>差</th><th>マ</th><th>脚</th><th>フラグ</th></tr></thead><tbody>' +
+      r.riders.map(x => '<tr><td><span class="car c' + x.car + '">' + x.car + '</span></td><td>' + esc(x.name) + '</td><td>' + esc(x.class) + '</td>' +
+        '<td class="aim">' + (x.aiMark || '') + '</td><td class="score">' + (x.score || '') + '</td><td>' + (x.s || '') + '</td><td>' + (x.b || '') + '</td>' +
+        '<td>' + (x.nige || '') + '</td><td>' + (x.makuri || '') + '</td><td>' + (x.sashi || '') + '</td><td>' + (x.mark || '') + '</td><td>' + esc(x.style || '') + '</td>' +
+        '<td>' + (x.flag ? '<span class="chip ' + x.flag.type + '">' + (x.flag.type === 'kakure' ? '隠れ好調' : '恵まれ') + ' ' + (x.flag.value > 0 ? '+' : '') + x.flag.value + '</span>' : '') + '</td></tr>').join('') +
+      '</tbody></table></details>';
+  }
+  return h + '</div>';
+}
+fetch('data/venues.json').then(r => r.json()).then(d => {
+  document.getElementById('asof').textContent = d.date + '／場名ボタンで各開催へ移動できます';
+  document.getElementById('nav').innerHTML = d.venues.map(v =>
+    '<a href="#v-' + v.venue + '">' + v.venue + '</a>').join('');
+  document.getElementById('venues').innerHTML = d.venues.map(v =>
+    '<section id="v-' + v.venue + '"><h2>' + v.venue + '</h2>' +
+    '<div class="meta">' + v.slot + '／' + v.grade + '／' + v.day + '／1R発走 ' + v.firstPost + '／全' + v.races.length + 'レース</div>' +
+    '<div class="rec"><div class="rtitle">この場のおすすめレース（具体版より）</div>' +
+    v.recommended.map(r => '<div class="item"><b>' + r.race + ' ' + r.label + '</b><br><span>' + r.note + '</span></div>').join('') +
+    '</div>' +
+    v.races.map(raceCard).join('') +
+    '</section>').join('');
+}).catch(e => {
+  document.getElementById('asof').innerHTML = '<span style="color:#ff8080">データの読み込みに失敗しました</span>';
+});
+</script>
+</body>
+</html>
