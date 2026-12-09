@@ -191,11 +191,6 @@
       ],
       "hits": [
        {
-        "type": "本線2車複",
-        "combo": "1＝5",
-        "payout": null
-       },
-       {
         "type": "本線ワイド",
         "combo": "1＝5",
         "payout": 290
@@ -609,19 +604,9 @@
       ],
       "hits": [
        {
-        "type": "本線2車複",
-        "combo": "1＝4",
-        "payout": null
-       },
-       {
         "type": "本線ワイド",
         "combo": "1＝4",
         "payout": 150
-       },
-       {
-        "type": "本線2車複",
-        "combo": "4＝5",
-        "payout": null
        },
        {
         "type": "本線ワイド",
@@ -833,19 +818,9 @@
         "payout": 120
        },
        {
-        "type": "本線2車複",
-        "combo": "3＝7",
-        "payout": null
-       },
-       {
         "type": "本線ワイド",
         "combo": "3＝7",
         "payout": 200
-       },
-       {
-        "type": "本線2車複",
-        "combo": "1＝7",
-        "payout": null
        },
        {
         "type": "本線ワイド",
