@@ -56,6 +56,12 @@
   details { margin-top:6px; }
   summary { cursor:pointer; color:var(--accent); font-size:12.5px; font-weight:600; padding:4px 0; }
   .noflag { color:var(--muted); font-size:12px; }
+  .result { margin-top:8px; padding:8px 10px; background:var(--card2); border:1px solid var(--line); border-radius:8px; font-size:13px; line-height:1.7; }
+  .rbadge { display:inline-block; font-size:11.5px; font-weight:700; padding:2px 8px; border-radius:999px; margin-right:6px; }
+  .r-hit { background:#14532d; color:#86efac; }
+  .r-miss { background:var(--card); color:var(--muted); border:1px solid var(--line); }
+  .r-check { background:#57400a; color:var(--warn); }
+  .hitpay { color:var(--good); font-weight:700; }
   .foot { margin-top:32px; color:var(--muted); font-size:12px; line-height:1.7; }
 </style>
 </head>
@@ -69,7 +75,7 @@
   <nav id="nav"></nav>
   <div id="venues"></div>
   <div class="foot">
-    マークはマルの予想（共有シート「競輪 予想一覧（共有用）」）の印です。★堅い＝本線が堅い読み、★おすすめ＝狙い目、注目＝様子見寄り、割れている＝見送り寄り。予想（本線・三連単・穴）も同じシートのマルの買い目です。<br>
+    マークはマルの予想（共有シート「競輪 予想一覧（共有用）」）の印です。★堅い＝本線が堅い読み、★おすすめ＝狙い目、注目＝様子見寄り、割れている＝見送り寄り。予想（本線・三連単・穴）も同じシートのマルの買い目です。三連複は三連単・穴と同じ組み合わせを三連複の形で並べたものです。<br>結果はレース確定後に共有シートとKドリームスの払戻から同期し、的中した券種と配当を表示します。<br>
     ウィンチケAIはWINTICKET公式AI予想（◎○▲×）と自信度、ラインパワー、PRO傾向です。選手表のAI印も同じ公式AIの印で、競走得点・脚質・S/B・決まり手回数はKドリームスの出走表から取っています。<br>
     フラグは有識者ピックアップの判定（前日の着順と上がりタイム順位の差）：隠れ好調＝着順以上に上がりが速い、恵まれ＝着順ほど上がりは突出していない（弱いという意味ではありません）。「狙えるレース」の印は、有識者の狙えるレースまとめ（42レース）に入っているレースです。フラグ選手が出るレースは全51レースあります。
   </div>
@@ -77,6 +83,15 @@
 <script>
 const markClass = m => m === '★堅い' ? 'm-hard' : m === '★おすすめ' ? 'm-rec' : m === '割れている' ? 'm-split' : 'm-watch';
 const esc = s => (s || '').replace(/</g, '&lt;');
+function trios(s) {
+  if (!s) return '';
+  const seen = [], set = new Set();
+  s.split('、').forEach(c => {
+    const p = c.trim().split('-').map(Number).filter(n => !isNaN(n)).sort((a, b) => a - b);
+    if (p.length === 3) { const k = p.join('-'); if (!set.has(k)) { set.add(k); seen.push(k); } }
+  });
+  return seen.join('、');
+}
 function raceCard(r) {
   let h = '<div class="race"><div class="head"><span class="rno">' + r.no + 'R</span>' +
     '<span class="ptime">発走 ' + r.postTime + '</span><span class="rname">' + esc(r.name) + '</span>' +
@@ -85,6 +100,17 @@ function raceCard(r) {
   if (r.line) h += '<div class="block"><span class="lab">並び予想</span>' + esc(r.line) + '</div>';
   if (r.honsen) h += '<div class="block"><span class="lab">マル本線</span>' + esc(r.honsen) + '</div>';
   if (r.sanrentan) h += '<div class="block"><span class="lab">三連単</span>' + esc(r.sanrentan) + (r.ana ? '　<span class="lab">穴</span>' + esc(r.ana) : '') + '</div>';
+  const puku = trios(r.sanrentan), anaPuku = trios(r.ana);
+  if (puku) h += '<div class="block"><span class="lab">三連複</span>' + puku + (anaPuku ? '　<span class="lab">穴</span>' + anaPuku : '') + '</div>';
+  if (r.result) {
+    const z = r.result;
+    const badge = z.status === 'hit' ? '<span class="rbadge r-hit">的中</span>' : z.status === 'miss' ? '<span class="rbadge r-miss">ハズレ</span>' : '<span class="rbadge r-check">' + (z.status === 'cancelled' ? '中止' : '要確認') + '</span>';
+    let rh = '<div class="result">' + badge;
+    if (z.order && z.order.length) rh += '着順 ' + z.order.map(c => '<span class="car c' + c + '">' + c + '</span>').join(' ') + '（' + z.order.join('-') + '）';
+    if (z.hits && z.hits.length) rh += '<br>' + z.hits.map(x => esc(x.type) + ' ' + esc(x.combo) + (x.payout ? ' <span class="hitpay">¥' + Number(x.payout).toLocaleString() + '</span>' : '')).join('／');
+    if (z.note) rh += '<br><span class="memo">' + esc(z.note) + '</span>';
+    h += rh + '</div>';
+  }
   if (r.memo) h += '<div class="block"><span class="lab">メモ</span><span class="memo">' + esc(r.memo) + '</span></div>';
   if (r.ai) {
     h += '<div class="block"><span class="lab">ウィンチケAI</span>' + esc(r.ai) +

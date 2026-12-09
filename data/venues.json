@@ -181,7 +181,28 @@
        "riderMemo": null
       }
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "hit",
+      "order": [
+       1,
+       2,
+       5
+      ],
+      "hits": [
+       {
+        "type": "本線2車複",
+        "combo": "1＝5",
+        "payout": null
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝5",
+        "payout": 290
+       }
+      ],
+      "raw": "1着 1川西康彦、2着 2北川大成、3着 5吉良勝信｜三連単 1-2-5 ¥8,760｜2車単 1-2 ¥2,260｜マルの本線ワイド 1＝5 的中"
+     }
     },
     {
      "no": 2,
@@ -348,7 +369,28 @@
        "riderMemo": null
       }
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "hit",
+      "order": [
+       7,
+       1,
+       4
+      ],
+      "hits": [
+       {
+        "type": "本線2車複",
+        "combo": "1＝7",
+        "payout": 230
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝7",
+        "payout": 140
+       }
+      ],
+      "raw": "1着 7戸塚涼介、2着 1田村真広、3着 4山田武｜三連単 7-1-4 ¥590｜2車単 7-1 ¥330｜マルの本線 2車複・ワイド 1＝7 的中"
+     }
     },
     {
      "no": 3,
@@ -557,7 +599,68 @@
        "riderMemo": null
       }
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "hit",
+      "order": [
+       5,
+       1,
+       4
+      ],
+      "hits": [
+       {
+        "type": "本線2車複",
+        "combo": "1＝4",
+        "payout": null
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝4",
+        "payout": 150
+       },
+       {
+        "type": "本線2車複",
+        "combo": "4＝5",
+        "payout": null
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "4＝5",
+        "payout": 150
+       },
+       {
+        "type": "本線2車複",
+        "combo": "1＝5",
+        "payout": 120
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝5",
+        "payout": 100
+       },
+       {
+        "type": "三連複",
+        "combo": "1-4-5",
+        "payout": 190
+       },
+       {
+        "type": "三連複",
+        "combo": "1-4-5",
+        "payout": 190
+       },
+       {
+        "type": "三連複",
+        "combo": "1-4-5",
+        "payout": 190
+       },
+       {
+        "type": "三連複",
+        "combo": "1-4-5",
+        "payout": 190
+       }
+      ],
+      "raw": "1着 5池田勇人、2着 1邊見竜馬、3着 4小原周祐｜三連単 5-1-4 ¥900｜2車単 5-1 ¥380｜本線総取り"
+     }
     },
     {
      "no": 4,
@@ -710,7 +813,73 @@
        "riderMemo": null
       }
      ],
-     "target": false
+     "target": false,
+     "result": {
+      "status": "hit",
+      "order": [
+       1,
+       3,
+       7
+      ],
+      "hits": [
+       {
+        "type": "本線2車複",
+        "combo": "1＝3",
+        "payout": 150
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝3",
+        "payout": 120
+       },
+       {
+        "type": "本線2車複",
+        "combo": "3＝7",
+        "payout": null
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "3＝7",
+        "payout": 200
+       },
+       {
+        "type": "本線2車複",
+        "combo": "1＝7",
+        "payout": null
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝7",
+        "payout": 240
+       },
+       {
+        "type": "三連複",
+        "combo": "1-3-7",
+        "payout": 240
+       },
+       {
+        "type": "三連単",
+        "combo": "1-3-7",
+        "payout": 490
+       },
+       {
+        "type": "三連複",
+        "combo": "1-3-7",
+        "payout": 240
+       },
+       {
+        "type": "三連複",
+        "combo": "1-3-7",
+        "payout": 240
+       },
+       {
+        "type": "三連複",
+        "combo": "1-3-7",
+        "payout": 240
+       }
+      ],
+      "raw": "1着 1竹内翼、2着 3菅原裕太、3着 7本多哲也｜三連単 1-3-7 ¥490｜2車単 1-3 ¥220｜マルの三連単 1-3-7 的中、本線総取り"
+     }
     },
     {
      "no": 5,
@@ -905,7 +1074,17 @@
        "riderMemo": null
       }
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "miss",
+      "order": [
+       5,
+       2,
+       1
+      ],
+      "hits": [],
+      "raw": "1着 5小玉拓真、2着 2市本隆司、3着 1山崎翼｜三連単 5-2-1 ¥2,620｜2車単 5-2 ¥290｜マルはハズレ"
+     }
     },
     {
      "no": 6,
