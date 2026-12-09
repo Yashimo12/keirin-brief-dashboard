@@ -1182,7 +1182,17 @@
        "riderMemo": null
       }
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "miss",
+      "order": [
+       2,
+       5,
+       1
+      ],
+      "hits": [],
+      "raw": "1着 2戸田瑞姫、2着 5伊藤優里、3着 1高橋朋恵｜三連単 2-5-1 ¥18,790｜2車単 2-5 ¥2,660｜マルはハズレ"
+     }
     },
     {
      "no": 7,
@@ -1349,7 +1359,48 @@
        "riderMemo": null
       }
      ],
-     "target": false
+     "target": false,
+     "result": {
+      "status": "hit",
+      "order": [
+       1,
+       4,
+       2
+      ],
+      "hits": [
+       {
+        "type": "本線2車複",
+        "combo": "1＝4",
+        "payout": 170
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝4",
+        "payout": 100
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝2",
+        "payout": 170
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "2＝4",
+        "payout": 300
+       },
+       {
+        "type": "三連単",
+        "combo": "1-4-2",
+        "payout": 570
+       },
+       {
+        "type": "三連複",
+        "combo": "1-2-4",
+        "payout": 370
+       }
+      ],
+      "raw": "1着 1児玉碧衣、2着 4伊藤梨里花、3着 2野寺楓｜三連単 1-4-2 ¥570｜2車単 1-4 ¥170｜マルの三連単 1-4-2 的中、本線総取り"
+     }
     }
    ]
   },
@@ -1591,7 +1642,17 @@
        "riderMemo": null
       }
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "miss",
+      "order": [
+       5,
+       3,
+       6
+      ],
+      "hits": [],
+      "raw": "1着 5鈴木誠、2着 3川田真也、3着 6若林耕司｜三連単 5-3-6 ¥4,920｜2車単 5-3 ¥2,260｜マルはハズレ"
+     }
     },
     {
      "no": 2,
