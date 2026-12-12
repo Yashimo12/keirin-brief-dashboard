@@ -62,8 +62,7 @@
        "makuri": "5",
        "sashi": "4",
        "mark": "3",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -77,8 +76,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 3,
@@ -92,8 +90,7 @@
        "makuri": "4",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 4,
@@ -107,8 +104,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "5",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 5,
@@ -122,8 +118,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -137,8 +132,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -152,8 +146,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -186,8 +179,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "1",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 2,
@@ -201,8 +193,7 @@
        "makuri": "2",
        "sashi": "3",
        "mark": "3",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 3,
@@ -216,8 +207,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -231,8 +221,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 5,
@@ -246,8 +235,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -261,8 +249,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -276,8 +263,7 @@
        "makuri": "9",
        "sashi": "3",
        "mark": "3",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       }
      ],
      "flagged": [],
@@ -310,8 +296,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -325,8 +310,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "5",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 3,
@@ -340,8 +324,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 4,
@@ -355,8 +338,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -370,8 +352,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "5",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 6,
@@ -385,8 +366,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -400,8 +380,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -434,8 +413,7 @@
        "makuri": "2",
        "sashi": "6",
        "mark": "1",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 2,
@@ -449,8 +427,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -464,8 +441,7 @@
        "makuri": "3",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 4,
@@ -479,8 +455,7 @@
        "makuri": "5",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 5,
@@ -494,8 +469,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -509,8 +483,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -524,8 +497,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "2",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       }
      ],
      "flagged": [],
@@ -558,8 +530,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 2,
@@ -573,8 +544,7 @@
        "makuri": "4",
        "sashi": "4",
        "mark": "3",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 3,
@@ -588,8 +558,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -603,8 +572,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -618,8 +586,7 @@
        "makuri": "3",
        "sashi": "2",
        "mark": "2",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 6,
@@ -633,8 +600,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -648,8 +614,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "6",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       }
      ],
      "flagged": [],
@@ -682,8 +647,7 @@
        "makuri": "1",
        "sashi": "10",
        "mark": "3",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -697,8 +661,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 3,
@@ -712,8 +675,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -727,8 +689,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -742,8 +703,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 6,
@@ -757,8 +717,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -772,8 +731,7 @@
        "makuri": "5",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       }
      ],
      "flagged": [],
@@ -806,8 +764,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 2,
@@ -821,8 +778,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 3,
@@ -836,8 +792,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "7",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -851,8 +806,7 @@
        "makuri": "4",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 5,
@@ -866,8 +820,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -881,8 +834,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -896,8 +848,7 @@
        "makuri": "2",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       }
      ],
      "flagged": [],
@@ -976,8 +927,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 2,
@@ -992,7 +942,10 @@
        "sashi": "1",
        "mark": "3",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 3,
@@ -1007,7 +960,10 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 4,
@@ -1022,7 +978,10 @@
        "sashi": "3",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 5,
@@ -1037,7 +996,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 6,
@@ -1052,7 +1014,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 7,
@@ -1066,12 +1031,17 @@
        "makuri": "6",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -1100,8 +1070,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -1115,8 +1084,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -1131,7 +1099,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 4,
@@ -1146,7 +1117,10 @@
        "sashi": "3",
        "mark": "0",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       },
       {
        "car": 5,
@@ -1160,8 +1134,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "3",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 6,
@@ -1176,7 +1149,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 7,
@@ -1191,11 +1167,19 @@
        "sashi": "2",
        "mark": "5",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      3,
+      4,
+      6,
+      7
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -1225,7 +1209,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 2,
@@ -1240,7 +1227,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 3,
@@ -1255,7 +1245,10 @@
        "sashi": "5",
        "mark": "2",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.0
+       }
       },
       {
        "car": 4,
@@ -1270,7 +1263,10 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 5,
@@ -1284,8 +1280,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "2",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 6,
@@ -1299,8 +1294,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -1315,11 +1309,20 @@
        "sashi": "0",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      2,
+      3,
+      4,
+      7
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -1349,7 +1352,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 2,
@@ -1363,8 +1369,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 3,
@@ -1379,7 +1384,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 4,
@@ -1394,7 +1402,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 5,
@@ -1409,7 +1420,10 @@
        "sashi": "4",
        "mark": "2",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       },
       {
        "car": 6,
@@ -1423,8 +1437,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -1439,11 +1452,20 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      3,
+      4,
+      5,
+      7
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -1472,8 +1494,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 2,
@@ -1488,7 +1509,10 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 3,
@@ -1503,7 +1527,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 4,
@@ -1518,7 +1545,10 @@
        "sashi": "3",
        "mark": "3",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 5,
@@ -1533,7 +1563,10 @@
        "sashi": "0",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 6,
@@ -1547,8 +1580,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -1562,12 +1594,16 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -1596,8 +1632,7 @@
        "makuri": "3",
        "sashi": "4",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -1611,8 +1646,7 @@
        "makuri": "7",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 3,
@@ -1627,7 +1661,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 4,
@@ -1642,7 +1679,10 @@
        "sashi": "6",
        "mark": "0",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 5,
@@ -1657,7 +1697,10 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 6,
@@ -1672,7 +1715,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 7,
@@ -1687,11 +1733,20 @@
        "sashi": "4",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "target": true
     },
     {
      "no": 7,
@@ -1721,7 +1776,10 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 2,
@@ -1736,7 +1794,10 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 3,
@@ -1750,8 +1811,7 @@
        "makuri": "4",
        "sashi": "5",
        "mark": "2",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 4,
@@ -1766,7 +1826,10 @@
        "sashi": "3",
        "mark": "4",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 5,
@@ -1781,7 +1844,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 6,
@@ -1796,7 +1862,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 7,
@@ -1811,11 +1880,21 @@
        "sashi": "4",
        "mark": "4",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "target": true
     },
     {
      "no": 8,
@@ -1844,8 +1923,7 @@
        "makuri": "8",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -1860,7 +1938,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 3,
@@ -1875,7 +1956,10 @@
        "sashi": "5",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 4,
@@ -1889,8 +1973,7 @@
        "makuri": "5",
        "sashi": "3",
        "mark": "0",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 5,
@@ -1904,8 +1987,7 @@
        "makuri": "6",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 6,
@@ -1920,7 +2002,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 7,
@@ -1934,11 +2019,14 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "3",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       }
      ],
-     "flagged": [],
+     "flagged": [
+      2,
+      3,
+      6
+     ],
      "target": false
     },
     {
@@ -1968,8 +2056,7 @@
        "makuri": "2",
        "sashi": "2",
        "mark": "3",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 2,
@@ -1984,7 +2071,10 @@
        "sashi": "3",
        "mark": "3",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 3,
@@ -1999,7 +2089,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 4,
@@ -2014,7 +2107,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 5,
@@ -2028,8 +2124,7 @@
        "makuri": "3",
        "sashi": "4",
        "mark": "1",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 6,
@@ -2044,7 +2139,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 7,
@@ -2058,12 +2156,16 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "target": true
     },
     {
      "no": 10,
@@ -2093,7 +2195,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -6.0
+       }
       },
       {
        "car": 2,
@@ -2108,7 +2213,10 @@
        "sashi": "3",
        "mark": "1",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 3,
@@ -2122,8 +2230,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "4",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 4,
@@ -2137,8 +2244,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "4",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -2152,8 +2258,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 6,
@@ -2167,8 +2272,7 @@
        "makuri": "1",
        "sashi": "4",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -2183,11 +2287,18 @@
        "sashi": "6",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      2,
+      7
+     ],
+     "target": true
     },
     {
      "no": 11,
@@ -2216,8 +2327,7 @@
        "makuri": "8",
        "sashi": "4",
        "mark": "2",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -2232,7 +2342,10 @@
        "sashi": "7",
        "mark": "0",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 3,
@@ -2246,8 +2359,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "0",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 4,
@@ -2262,7 +2374,10 @@
        "sashi": "11",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 5,
@@ -2276,8 +2391,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -2292,7 +2406,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.5
+       }
       },
       {
        "car": 7,
@@ -2307,10 +2424,18 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       }
      ],
-     "flagged": [],
+     "flagged": [
+      2,
+      4,
+      6,
+      7
+     ],
      "target": false
     },
     {
@@ -2341,7 +2466,10 @@
        "sashi": "10",
        "mark": "2",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 2,
@@ -2356,7 +2484,10 @@
        "sashi": "6",
        "mark": "4",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 3,
@@ -2371,7 +2502,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 4,
@@ -2386,7 +2520,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 5,
@@ -2401,7 +2538,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 6,
@@ -2416,7 +2556,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 7,
@@ -2431,10 +2574,21 @@
        "sashi": "4",
        "mark": "6",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       }
      ],
-     "flagged": [],
+     "flagged": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
      "target": false
     }
    ]
@@ -2515,8 +2669,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -2531,7 +2684,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 3,
@@ -2546,7 +2702,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 4,
@@ -2560,8 +2719,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -2576,7 +2734,10 @@
        "sashi": "4",
        "mark": "0",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 6,
@@ -2591,7 +2752,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       },
       {
        "car": 7,
@@ -2605,8 +2769,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 8,
@@ -2620,8 +2783,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 9,
@@ -2636,11 +2798,20 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      2,
+      3,
+      5,
+      6,
+      9
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -2669,8 +2840,7 @@
        "makuri": "5",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -2685,7 +2855,10 @@
        "sashi": "1",
        "mark": "3",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 3,
@@ -2699,8 +2872,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 4,
@@ -2715,7 +2887,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 5,
@@ -2730,7 +2905,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 6,
@@ -2744,8 +2922,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -2760,7 +2937,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 8,
@@ -2775,7 +2955,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 6.0
+       }
       },
       {
        "car": 9,
@@ -2789,12 +2972,17 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -2823,8 +3011,7 @@
        "makuri": "1",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -2839,7 +3026,10 @@
        "sashi": "7",
        "mark": "2",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 3,
@@ -2853,8 +3043,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "4",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -2869,7 +3058,10 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 5,
@@ -2883,8 +3075,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 6,
@@ -2899,7 +3090,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 7,
@@ -2913,8 +3107,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "2",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 8,
@@ -2929,7 +3122,10 @@
        "sashi": "1",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 9,
@@ -2944,11 +3140,20 @@
        "sashi": "3",
        "mark": "4",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      2,
+      4,
+      6,
+      8,
+      9
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -2978,7 +3183,10 @@
        "sashi": "8",
        "mark": "2",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 2,
@@ -2993,7 +3201,10 @@
        "sashi": "13",
        "mark": "4",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.5
+       }
       },
       {
        "car": 3,
@@ -3008,7 +3219,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 4,
@@ -3023,7 +3237,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 5,
@@ -3038,7 +3255,10 @@
        "sashi": "4",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 6,
@@ -3053,7 +3273,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.5
+       }
       },
       {
        "car": 7,
@@ -3067,8 +3290,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "2",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 8,
@@ -3082,8 +3304,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 9,
@@ -3098,11 +3319,22 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -3131,8 +3363,7 @@
        "makuri": "0",
        "sashi": "9",
        "mark": "1",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -3146,8 +3377,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "4",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -3161,8 +3391,7 @@
        "makuri": "2",
        "sashi": "4",
        "mark": "1",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 4,
@@ -3177,7 +3406,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 5,
@@ -3192,7 +3424,10 @@
        "sashi": "2",
        "mark": "3",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 6,
@@ -3207,7 +3442,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 7,
@@ -3222,7 +3460,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 7.0
+       }
       },
       {
        "car": 8,
@@ -3236,8 +3477,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 9,
@@ -3252,11 +3492,20 @@
        "sashi": "1",
        "mark": "6",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -3286,7 +3535,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 2,
@@ -3301,7 +3553,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 3,
@@ -3316,7 +3571,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 4,
@@ -3330,8 +3588,7 @@
        "makuri": "7",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 5,
@@ -3346,7 +3603,10 @@
        "sashi": "4",
        "mark": "4",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 6,
@@ -3361,7 +3621,10 @@
        "sashi": "4",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.5
+       }
       },
       {
        "car": 7,
@@ -3376,7 +3639,10 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 8,
@@ -3391,7 +3657,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 9,
@@ -3406,11 +3675,23 @@
        "sashi": "3",
        "mark": "5",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "target": true
     },
     {
      "no": 7,
@@ -3440,7 +3721,10 @@
        "sashi": "5",
        "mark": "5",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 2,
@@ -3454,8 +3738,7 @@
        "makuri": "4",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 3,
@@ -3469,8 +3752,7 @@
        "makuri": "8",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 4,
@@ -3484,8 +3766,7 @@
        "makuri": "1",
        "sashi": "5",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -3499,8 +3780,7 @@
        "makuri": "0",
        "sashi": "8",
        "mark": "3",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 6,
@@ -3514,8 +3794,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -3530,7 +3809,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 8,
@@ -3544,8 +3826,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 9,
@@ -3560,11 +3841,18 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      7,
+      9
+     ],
+     "target": true
     },
     {
      "no": 8,
@@ -3594,7 +3882,10 @@
        "sashi": "5",
        "mark": "3",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 2,
@@ -3608,8 +3899,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -3624,7 +3914,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 4,
@@ -3639,7 +3932,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 5,
@@ -3654,7 +3950,10 @@
        "sashi": "4",
        "mark": "1",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       },
       {
        "car": 6,
@@ -3668,8 +3967,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -3683,8 +3981,7 @@
        "makuri": "3",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 8,
@@ -3698,8 +3995,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 9,
@@ -3713,12 +4009,16 @@
        "makuri": "9",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "target": true
     },
     {
      "no": 9,
@@ -3747,8 +4047,7 @@
        "makuri": "3",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -3762,8 +4061,7 @@
        "makuri": "4",
        "sashi": "3",
        "mark": "0",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 3,
@@ -3777,8 +4075,7 @@
        "makuri": "8",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 4,
@@ -3792,8 +4089,7 @@
        "makuri": "6",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -3807,8 +4103,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 6,
@@ -3822,8 +4117,7 @@
        "makuri": "5",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -3837,8 +4131,7 @@
        "makuri": "6",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 8,
@@ -3852,8 +4145,7 @@
        "makuri": "16",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 9,
@@ -3867,8 +4159,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       }
      ],
      "flagged": [],
@@ -3902,7 +4193,10 @@
        "sashi": "10",
        "mark": "4",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -6.5
+       }
       },
       {
        "car": 2,
@@ -3916,8 +4210,7 @@
        "makuri": "6",
        "sashi": "9",
        "mark": "0",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 3,
@@ -3932,7 +4225,10 @@
        "sashi": "4",
        "mark": "4",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 4,
@@ -3947,7 +4243,10 @@
        "sashi": "4",
        "mark": "6",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       },
       {
        "car": 5,
@@ -3962,7 +4261,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 6,
@@ -3976,8 +4278,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -3991,8 +4292,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "3",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 8,
@@ -4007,7 +4307,10 @@
        "sashi": "1",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.5
+       }
       },
       {
        "car": 9,
@@ -4021,12 +4324,17 @@
        "makuri": "3",
        "sashi": "5",
        "mark": "2",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      3,
+      4,
+      5,
+      8
+     ],
+     "target": true
     },
     {
      "no": 11,
@@ -4056,7 +4364,10 @@
        "sashi": "7",
        "mark": "4",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 2,
@@ -4070,8 +4381,7 @@
        "makuri": "3",
        "sashi": "9",
        "mark": "0",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 3,
@@ -4085,8 +4395,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -4100,8 +4409,7 @@
        "makuri": "5",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -4116,7 +4424,10 @@
        "sashi": "7",
        "mark": "4",
        "aiMark": "×",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -7.0
+       }
       },
       {
        "car": 6,
@@ -4131,7 +4442,10 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       },
       {
        "car": 7,
@@ -4145,8 +4459,7 @@
        "makuri": "3",
        "sashi": "4",
        "mark": "0",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 8,
@@ -4160,8 +4473,7 @@
        "makuri": "6",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 9,
@@ -4175,12 +4487,15 @@
        "makuri": "3",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      5,
+      6
+     ],
+     "target": true
     },
     {
      "no": 12,
@@ -4210,7 +4525,10 @@
        "sashi": "4",
        "mark": "3",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 2,
@@ -4225,7 +4543,10 @@
        "sashi": "7",
        "mark": "2",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.5
+       }
       },
       {
        "car": 3,
@@ -4240,7 +4561,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 4,
@@ -4254,8 +4578,7 @@
        "makuri": "6",
        "sashi": "2",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -4269,8 +4592,7 @@
        "makuri": "7",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 6,
@@ -4285,7 +4607,10 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 7,
@@ -4299,8 +4624,7 @@
        "makuri": "8",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 8,
@@ -4315,7 +4639,10 @@
        "sashi": "6",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 9,
@@ -4330,10 +4657,20 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       }
      ],
-     "flagged": [],
+     "flagged": [
+      1,
+      2,
+      3,
+      6,
+      8,
+      9
+     ],
      "target": false
     }
    ]
@@ -4404,8 +4741,7 @@
        "makuri": "1",
        "sashi": "4",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -4419,8 +4755,7 @@
        "makuri": "0",
        "sashi": "9",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -4434,8 +4769,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -4449,8 +4783,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -4464,8 +4797,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -4479,8 +4811,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -4494,8 +4825,7 @@
        "makuri": "6",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -4528,8 +4858,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -4543,8 +4872,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -4558,8 +4886,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -4573,8 +4900,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -4588,8 +4914,7 @@
        "makuri": "6",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -4603,8 +4928,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -4618,8 +4942,7 @@
        "makuri": "4",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -4652,8 +4975,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -4667,8 +4989,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -4682,8 +5003,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -4697,8 +5017,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -4712,8 +5031,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -4727,8 +5045,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -4742,8 +5059,7 @@
        "makuri": "4",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -4776,8 +5092,7 @@
        "makuri": "5",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -4791,8 +5106,7 @@
        "makuri": "1",
        "sashi": "7",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -4806,8 +5120,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -4821,8 +5134,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -4836,8 +5148,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -4851,8 +5162,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -4866,8 +5176,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -4900,8 +5209,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -4915,8 +5223,7 @@
        "makuri": "5",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -4930,8 +5237,7 @@
        "makuri": "7",
        "sashi": "5",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -4945,8 +5251,7 @@
        "makuri": "5",
        "sashi": "4",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -4960,8 +5265,7 @@
        "makuri": "0",
        "sashi": "9",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -4975,8 +5279,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "5",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -4990,8 +5293,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -5024,8 +5326,7 @@
        "makuri": "1",
        "sashi": "6",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -5039,8 +5340,7 @@
        "makuri": "5",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -5054,8 +5354,7 @@
        "makuri": "6",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -5069,8 +5368,7 @@
        "makuri": "7",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -5084,8 +5382,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -5099,8 +5396,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -5114,8 +5410,7 @@
        "makuri": "0",
        "sashi": "8",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -5148,8 +5443,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -5163,8 +5457,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -5178,8 +5471,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -5193,8 +5485,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -5208,8 +5499,7 @@
        "makuri": "4",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -5223,8 +5513,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -5238,8 +5527,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -5272,8 +5560,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -5287,8 +5574,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -5302,8 +5588,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -5317,8 +5602,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -5332,8 +5616,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -5347,8 +5630,7 @@
        "makuri": "2",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -5362,8 +5644,7 @@
        "makuri": "1",
        "sashi": "5",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -5396,8 +5677,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -5411,8 +5691,7 @@
        "makuri": "1",
        "sashi": "5",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -5426,8 +5705,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -5441,8 +5719,7 @@
        "makuri": "4",
        "sashi": "7",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -5456,8 +5733,7 @@
        "makuri": "3",
        "sashi": "3",
        "mark": "4",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -5471,8 +5747,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -5486,8 +5761,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "4",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -5520,8 +5794,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -5535,8 +5808,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -5550,8 +5822,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -5565,8 +5836,7 @@
        "makuri": "4",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -5580,8 +5850,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -5595,8 +5864,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -5610,8 +5878,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -5644,8 +5911,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -5659,8 +5925,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -5674,8 +5939,7 @@
        "makuri": "3",
        "sashi": "3",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -5689,8 +5953,7 @@
        "makuri": "8",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -5704,8 +5967,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -5719,8 +5981,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -5734,8 +5995,7 @@
        "makuri": "2",
        "sashi": "4",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -5768,8 +6028,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "5",
-       "aiMark": "○",
-       "flag": null
+       "aiMark": "○"
       },
       {
        "car": 2,
@@ -5783,8 +6042,7 @@
        "makuri": "4",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       },
       {
        "car": 3,
@@ -5798,8 +6056,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "3",
-       "aiMark": "▲",
-       "flag": null
+       "aiMark": "▲"
       },
       {
        "car": 4,
@@ -5813,8 +6070,7 @@
        "makuri": "6",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "◎",
-       "flag": null
+       "aiMark": "◎"
       },
       {
        "car": 5,
@@ -5828,8 +6084,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -5843,8 +6098,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -5858,8 +6112,7 @@
        "makuri": "0",
        "sashi": "8",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
      "flagged": [],
@@ -5923,8 +6176,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -5939,7 +6191,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 3,
@@ -5953,8 +6208,7 @@
        "makuri": "1",
        "sashi": "5",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -5969,7 +6223,10 @@
        "sashi": "3",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.0
+       }
       },
       {
        "car": 5,
@@ -5983,8 +6240,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -5999,7 +6255,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       },
       {
        "car": 7,
@@ -6013,12 +6272,15 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      2,
+      4,
+      6
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -6048,7 +6310,10 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 2,
@@ -6062,8 +6327,7 @@
        "makuri": "4",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -6077,8 +6341,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -6093,7 +6356,10 @@
        "sashi": "1",
        "mark": "3",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 5,
@@ -6107,8 +6373,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "4",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -6122,8 +6387,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -6138,11 +6402,18 @@
        "sashi": "4",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      4,
+      7
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -6172,7 +6443,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 2,
@@ -6187,7 +6461,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 3,
@@ -6202,7 +6479,10 @@
        "sashi": "1",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 4,
@@ -6217,7 +6497,10 @@
        "sashi": "1",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -6.0
+       }
       },
       {
        "car": 5,
@@ -6232,7 +6515,10 @@
        "sashi": "11",
        "mark": "6",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.0
+       }
       },
       {
        "car": 6,
@@ -6247,7 +6533,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 7,
@@ -6261,12 +6550,18 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "4",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "target": true
     },
     {
      "no": 4,
@@ -6295,8 +6590,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -6311,7 +6605,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 3,
@@ -6325,8 +6622,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -6341,7 +6637,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 5,
@@ -6356,7 +6655,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 6,
@@ -6371,11 +6673,19 @@
        "sashi": "1",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.5
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -6404,8 +6714,7 @@
        "makuri": "1",
        "sashi": "3",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -6419,8 +6728,7 @@
        "makuri": "3",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -6435,7 +6743,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.0
+       }
       },
       {
        "car": 4,
@@ -6449,8 +6760,7 @@
        "makuri": "3",
        "sashi": "4",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -6465,7 +6775,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 6,
@@ -6480,7 +6793,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 7,
@@ -6495,11 +6811,19 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      3,
+      5,
+      6,
+      7
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -6529,7 +6853,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.5
+       }
       },
       {
        "car": 2,
@@ -6543,8 +6870,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -6558,8 +6884,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -6573,8 +6898,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -6588,8 +6912,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -6604,7 +6927,10 @@
        "sashi": "1",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 7,
@@ -6618,12 +6944,14 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "4",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      6
+     ],
+     "target": true
     },
     {
      "no": 7,
@@ -6653,7 +6981,10 @@
        "sashi": "3",
        "mark": "6",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 2,
@@ -6667,8 +6998,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -6683,7 +7013,10 @@
        "sashi": "6",
        "mark": "3",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 4,
@@ -6698,7 +7031,10 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 5,
@@ -6712,8 +7048,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -6727,8 +7062,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -6743,11 +7077,19 @@
        "sashi": "3",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      3,
+      4,
+      7
+     ],
+     "target": true
     },
     {
      "no": 8,
@@ -6777,7 +7119,10 @@
        "sashi": "6",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 2,
@@ -6792,7 +7137,10 @@
        "sashi": "6",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 3,
@@ -6806,8 +7154,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -6821,8 +7168,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -6836,8 +7182,7 @@
        "makuri": "2",
        "sashi": "2",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -6852,7 +7197,10 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 7,
@@ -6867,11 +7215,19 @@
        "sashi": "2",
        "mark": "3",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      2,
+      6,
+      7
+     ],
+     "target": true
     },
     {
      "no": 9,
@@ -6901,7 +7257,10 @@
        "sashi": "5",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 2,
@@ -6916,7 +7275,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.5
+       }
       },
       {
        "car": 3,
@@ -6930,8 +7292,7 @@
        "makuri": "6",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -6945,8 +7306,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -6960,8 +7320,7 @@
        "makuri": "0",
        "sashi": "8",
        "mark": "4",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -6976,7 +7335,10 @@
        "sashi": "8",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 7,
@@ -6991,10 +7353,18 @@
        "sashi": "5",
        "mark": "5",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       }
      ],
-     "flagged": [],
+     "flagged": [
+      1,
+      2,
+      6,
+      7
+     ],
      "target": false
     },
     {
@@ -7025,7 +7395,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 2,
@@ -7040,7 +7413,10 @@
        "sashi": "2",
        "mark": "9",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 3,
@@ -7054,8 +7430,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -7070,7 +7445,10 @@
        "sashi": "3",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 5,
@@ -7085,7 +7463,10 @@
        "sashi": "3",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.0
+       }
       },
       {
        "car": 6,
@@ -7099,8 +7480,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -7114,11 +7494,15 @@
        "makuri": "3",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
+     "flagged": [
+      1,
+      2,
+      4,
+      5
+     ],
      "target": false
     },
     {
@@ -7149,7 +7533,10 @@
        "sashi": "4",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 2,
@@ -7164,7 +7551,10 @@
        "sashi": "9",
        "mark": "5",
        "aiMark": "▲",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 3,
@@ -7179,7 +7569,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "○",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 4,
@@ -7194,7 +7587,10 @@
        "sashi": "8",
        "mark": "4",
        "aiMark": "◎",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.5
+       }
       },
       {
        "car": 5,
@@ -7208,8 +7604,7 @@
        "makuri": "2",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -7224,7 +7619,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 7,
@@ -7238,11 +7636,16 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "3",
-       "aiMark": "×",
-       "flag": null
+       "aiMark": "×"
       }
      ],
-     "flagged": [],
+     "flagged": [
+      1,
+      2,
+      3,
+      4,
+      6
+     ],
      "target": false
     }
    ]
@@ -7303,8 +7706,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -7318,8 +7720,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -7333,8 +7734,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -7348,8 +7748,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -7364,7 +7763,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 6,
@@ -7378,8 +7780,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -7393,12 +7794,13 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      5
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -7428,7 +7830,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 2,
@@ -7442,8 +7847,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -7458,7 +7862,10 @@
        "sashi": "0",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 4,
@@ -7472,8 +7879,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -7487,8 +7893,7 @@
        "makuri": "3",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -7502,8 +7907,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -7517,12 +7921,14 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      3
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -7552,7 +7958,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 2,
@@ -7567,7 +7976,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 3,
@@ -7582,7 +7994,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 4,
@@ -7596,8 +8011,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -7611,8 +8025,7 @@
        "makuri": "1",
        "sashi": "6",
        "mark": "5",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -7626,8 +8039,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -7642,10 +8054,18 @@
        "sashi": "0",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       }
      ],
-     "flagged": [],
+     "flagged": [
+      1,
+      2,
+      3,
+      7
+     ],
      "target": false
     },
     {
@@ -7675,8 +8095,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -7691,7 +8110,10 @@
        "sashi": "1",
        "mark": "3",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 3,
@@ -7705,8 +8127,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "4",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -7721,7 +8142,10 @@
        "sashi": "3",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 5,
@@ -7735,8 +8159,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -7750,8 +8173,7 @@
        "makuri": "2",
        "sashi": "3",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -7766,11 +8188,18 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      2,
+      4,
+      7
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -7799,8 +8228,7 @@
        "makuri": "6",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -7814,8 +8242,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -7830,7 +8257,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 4,
@@ -7844,8 +8274,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -7859,8 +8288,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -7874,12 +8302,13 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      3
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -7908,8 +8337,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -7924,7 +8352,10 @@
        "sashi": "1",
        "mark": "5",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 3,
@@ -7938,8 +8369,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -7953,8 +8383,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -7968,8 +8397,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -7983,12 +8411,13 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      2
+     ],
+     "target": true
     },
     {
      "no": 7,
@@ -8018,7 +8447,10 @@
        "sashi": "5",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 2,
@@ -8032,8 +8464,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -8047,8 +8478,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -8063,7 +8493,10 @@
        "sashi": "5",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 5,
@@ -8078,7 +8511,10 @@
        "sashi": "3",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 6,
@@ -8093,7 +8529,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 7,
@@ -8107,12 +8546,16 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      4,
+      5,
+      6
+     ],
+     "target": true
     },
     {
      "no": 8,
@@ -8141,8 +8584,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -8156,8 +8598,7 @@
        "makuri": "0",
        "sashi": "11",
        "mark": "4",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -8171,8 +8612,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "5",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -8187,7 +8627,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 5,
@@ -8202,7 +8645,10 @@
        "sashi": "4",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 6,
@@ -8216,8 +8662,7 @@
        "makuri": "5",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -8231,11 +8676,13 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
+     "flagged": [
+      4,
+      5
+     ],
      "target": false
     },
     {
@@ -8265,8 +8712,7 @@
        "makuri": "1",
        "sashi": "8",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -8280,8 +8726,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -8296,7 +8741,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 4,
@@ -8311,7 +8759,10 @@
        "sashi": "7",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 5,
@@ -8325,8 +8776,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -8340,8 +8790,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -8355,12 +8804,14 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      3,
+      4
+     ],
+     "target": true
     }
    ]
   },
@@ -8431,7 +8882,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       },
       {
        "car": 2,
@@ -8445,8 +8899,7 @@
        "makuri": "1",
        "sashi": "4",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 3,
@@ -8460,8 +8913,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -8476,7 +8928,10 @@
        "sashi": "3",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.0
+       }
       },
       {
        "car": 5,
@@ -8490,8 +8945,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -8506,7 +8960,10 @@
        "sashi": "2",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 7,
@@ -8521,11 +8978,19 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      4,
+      6,
+      7
+     ],
+     "target": true
     },
     {
      "no": 2,
@@ -8555,7 +9020,10 @@
        "sashi": "6",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 2,
@@ -8570,7 +9038,10 @@
        "sashi": "1",
        "mark": "4",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 3,
@@ -8584,8 +9055,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -8600,7 +9070,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 5,
@@ -8615,7 +9088,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 6,
@@ -8629,8 +9105,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -8644,12 +9119,16 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "target": true
     },
     {
      "no": 3,
@@ -8679,7 +9158,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -5.5
+       }
       },
       {
        "car": 2,
@@ -8694,7 +9176,10 @@
        "sashi": "2",
        "mark": "10",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 3,
@@ -8709,7 +9194,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 4,
@@ -8723,8 +9211,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -8738,8 +9225,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -8754,7 +9240,10 @@
        "sashi": "1",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.5
+       }
       },
       {
        "car": 7,
@@ -8768,11 +9257,15 @@
        "makuri": "3",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
+     "flagged": [
+      1,
+      2,
+      3,
+      6
+     ],
      "target": false
     },
     {
@@ -8803,7 +9296,10 @@
        "sashi": "0",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 2,
@@ -8818,7 +9314,10 @@
        "sashi": "1",
        "mark": "9",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 3,
@@ -8832,8 +9331,7 @@
        "makuri": "3",
        "sashi": "2",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -8848,7 +9346,10 @@
        "sashi": "2",
        "mark": "5",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 5,
@@ -8862,8 +9363,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -8877,8 +9377,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "2",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -8892,12 +9391,15 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      2,
+      4
+     ],
+     "target": true
     },
     {
      "no": 5,
@@ -8926,8 +9428,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -8942,7 +9443,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 5.0
+       }
       },
       {
        "car": 3,
@@ -8956,8 +9460,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 4,
@@ -8972,7 +9475,10 @@
        "sashi": "3",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 5,
@@ -8987,7 +9493,10 @@
        "sashi": "3",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.0
+       }
       },
       {
        "car": 6,
@@ -9001,8 +9510,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -9016,12 +9524,15 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      2,
+      4,
+      5
+     ],
+     "target": true
     },
     {
      "no": 6,
@@ -9051,7 +9562,10 @@
        "sashi": "3",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.5
+       }
       },
       {
        "car": 2,
@@ -9066,7 +9580,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.5
+       }
       },
       {
        "car": 3,
@@ -9081,7 +9598,10 @@
        "sashi": "1",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       },
       {
        "car": 4,
@@ -9096,7 +9616,10 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 2.5
+       }
       },
       {
        "car": 5,
@@ -9110,8 +9633,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 6,
@@ -9125,8 +9647,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -9140,12 +9661,16 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "target": true
     },
     {
      "no": 7,
@@ -9174,8 +9699,7 @@
        "makuri": "13",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -9190,7 +9714,10 @@
        "sashi": "5",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       },
       {
        "car": 3,
@@ -9205,7 +9732,10 @@
        "sashi": "2",
        "mark": "5",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 4,
@@ -9219,8 +9749,7 @@
        "makuri": "1",
        "sashi": "8",
        "mark": "0",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 5,
@@ -9235,7 +9764,10 @@
        "sashi": "2",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.5
+       }
       },
       {
        "car": 6,
@@ -9249,8 +9781,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -9265,10 +9796,18 @@
        "sashi": "2",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.5
+       }
       }
      ],
-     "flagged": [],
+     "flagged": [
+      2,
+      3,
+      5,
+      7
+     ],
      "target": false
     },
     {
@@ -9299,7 +9838,10 @@
        "sashi": "5",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 2,
@@ -9314,7 +9856,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 3,
@@ -9329,7 +9874,10 @@
        "sashi": "4",
        "mark": "4",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 4.0
+       }
       },
       {
        "car": 4,
@@ -9344,7 +9892,10 @@
        "sashi": "1",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 5,
@@ -9359,7 +9910,10 @@
        "sashi": "4",
        "mark": "5",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -2.0
+       }
       },
       {
        "car": 6,
@@ -9374,7 +9928,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -4.0
+       }
       },
       {
        "car": 7,
@@ -9388,12 +9945,18 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "target": true
     },
     {
      "no": 9,
@@ -9422,8 +9985,7 @@
        "makuri": "3",
        "sashi": "9",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 2,
@@ -9438,7 +10000,10 @@
        "sashi": "5",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 3,
@@ -9453,7 +10018,10 @@
        "sashi": "0",
        "mark": "0",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -6.0
+       }
       },
       {
        "car": 4,
@@ -9468,7 +10036,10 @@
        "sashi": "0",
        "mark": "2",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 5,
@@ -9483,7 +10054,10 @@
        "sashi": "7",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "megumare",
+        "value": -3.0
+       }
       },
       {
        "car": 6,
@@ -9497,8 +10071,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "3",
-       "aiMark": "",
-       "flag": null
+       "aiMark": ""
       },
       {
        "car": 7,
@@ -9513,11 +10086,20 @@
        "sashi": "4",
        "mark": "1",
        "aiMark": "",
-       "flag": null
+       "flag": {
+        "type": "kakure",
+        "value": 3.0
+       }
       }
      ],
-     "flagged": [],
-     "target": false
+     "flagged": [
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "target": true
     }
    ]
   }
