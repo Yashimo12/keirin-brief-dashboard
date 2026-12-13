@@ -118,7 +118,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -132,7 +132,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -146,7 +146,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [],
@@ -248,7 +248,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -276,7 +276,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -290,7 +290,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -395,7 +395,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -423,7 +423,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -437,7 +437,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [],
@@ -500,7 +500,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 3,
@@ -542,7 +542,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -556,7 +556,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -647,7 +647,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -661,7 +661,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -689,7 +689,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -785,7 +785,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -799,7 +799,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -827,7 +827,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -912,7 +912,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "7",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -940,7 +940,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -954,7 +954,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -1037,7 +1037,7 @@
      "mark": "割れている",
      "ai": "◎7 田中 ○3 塚本 ▲1 山本 ×5 門脇",
      "aiConf": "★2",
-     "linePower": "",
+     "linePower": null,
      "pro": null,
      "line": "2鮒田／4中野／5門脇／6鳥生／7田中→3塚本→1山本",
      "honsen": "2車複・ワイド 7＝3、7＝2、3＝2",
@@ -1071,7 +1071,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "3",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -1107,7 +1107,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.5
@@ -1143,7 +1143,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -1216,7 +1216,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 2,
@@ -1230,7 +1230,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 3,
@@ -1294,7 +1294,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -1375,7 +1375,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -1461,7 +1461,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -1475,7 +1475,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 4.0
@@ -1518,7 +1518,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -1604,7 +1604,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -1618,7 +1618,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -1693,7 +1693,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -1729,7 +1729,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -1747,7 +1747,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -1799,7 +1799,7 @@
        "makuri": "3",
        "sashi": "4",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 2,
@@ -1881,7 +1881,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -1899,7 +1899,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -1992,7 +1992,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "4",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -2028,7 +2028,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -2046,7 +2046,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "4",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -4.0
@@ -2104,7 +2104,7 @@
        "makuri": "5",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -2122,7 +2122,7 @@
        "makuri": "1",
        "sashi": "5",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -5.0
@@ -2168,7 +2168,7 @@
        "makuri": "3",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -4.0
@@ -2237,7 +2237,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "3",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -2273,7 +2273,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -4.0
@@ -2305,7 +2305,7 @@
        "makuri": "2",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.5
@@ -2411,7 +2411,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "4",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -2439,7 +2439,7 @@
        "makuri": "1",
        "sashi": "4",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -2453,7 +2453,7 @@
        "makuri": "2",
        "sashi": "6",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -2540,7 +2540,7 @@
        "makuri": "0",
        "sashi": "11",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -2558,7 +2558,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -2572,7 +2572,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -4.5
@@ -2650,7 +2650,7 @@
        "makuri": "1",
        "sashi": "6",
        "mark": "4",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -4.0
@@ -2686,7 +2686,7 @@
        "makuri": "2",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -2722,7 +2722,7 @@
        "makuri": "4",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -2836,7 +2836,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 2,
@@ -2850,7 +2850,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -2886,7 +2886,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -2918,7 +2918,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 4.5
@@ -2950,7 +2950,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 9,
@@ -3031,7 +3031,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "3",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -3063,7 +3063,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -3099,7 +3099,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -3113,7 +3113,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -3131,7 +3131,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 6.0
@@ -3188,7 +3188,7 @@
        "makuri": "1",
        "sashi": "3",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 2,
@@ -3220,7 +3220,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "4",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -3234,7 +3234,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.5
@@ -3266,7 +3266,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.5
@@ -3298,7 +3298,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -5.0
@@ -3395,7 +3395,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -3413,7 +3413,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -3431,7 +3431,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -3449,7 +3449,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -4.5
@@ -3481,7 +3481,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 9,
@@ -3554,7 +3554,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "4",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 3,
@@ -3582,7 +3582,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -3618,7 +3618,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -3636,7 +3636,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 7.0
@@ -3654,7 +3654,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 9,
@@ -3729,7 +3729,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -3779,7 +3779,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "4",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -3797,7 +3797,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 5.5
@@ -3815,7 +3815,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 4.0
@@ -3833,7 +3833,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -3897,7 +3897,7 @@
        "makuri": "1",
        "sashi": "5",
        "mark": "5",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.5
@@ -3943,7 +3943,7 @@
        "makuri": "1",
        "sashi": "5",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -3971,7 +3971,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -3985,7 +3985,7 @@
        "makuri": "5",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -4003,7 +4003,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 9,
@@ -4076,7 +4076,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 3,
@@ -4108,7 +4108,7 @@
        "makuri": "4",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -4144,7 +4144,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -4158,7 +4158,7 @@
        "makuri": "3",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 8,
@@ -4172,7 +4172,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 9,
@@ -4204,7 +4204,7 @@
      "mark": "割れている",
      "ai": "◎9 福田 ○2 篠原 ▲5 鈴木 ×3 松本",
      "aiConf": "★0",
-     "linePower": "",
+     "linePower": null,
      "pro": null,
      "line": "1西原／2篠原／3松本／4田上→8近藤／5鈴木／6田崎／7坂井／9福田",
      "honsen": "2車複・ワイド 9＝3、9＝2、3＝2",
@@ -4224,7 +4224,7 @@
        "makuri": "3",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 2,
@@ -4266,7 +4266,7 @@
        "makuri": "6",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -4294,7 +4294,7 @@
        "makuri": "5",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -4308,7 +4308,7 @@
        "makuri": "6",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 8,
@@ -4322,7 +4322,7 @@
        "makuri": "16",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 9,
@@ -4401,7 +4401,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "4",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -4419,7 +4419,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "6",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 4.5
@@ -4437,7 +4437,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -4455,7 +4455,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -4483,7 +4483,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -4.5
@@ -4572,7 +4572,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -4586,7 +4586,7 @@
        "makuri": "5",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -4618,7 +4618,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 4.5
@@ -4650,7 +4650,7 @@
        "makuri": "6",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 9,
@@ -4664,7 +4664,7 @@
        "makuri": "3",
        "sashi": "3",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -4737,7 +4737,7 @@
        "makuri": "5",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -5.0
@@ -4755,7 +4755,7 @@
        "makuri": "6",
        "sashi": "2",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -4783,7 +4783,7 @@
        "makuri": "1",
        "sashi": "3",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -4815,7 +4815,7 @@
        "makuri": "1",
        "sashi": "6",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -4833,7 +4833,7 @@
        "makuri": "4",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -5.0
@@ -4896,10 +4896,10 @@
      "name": "Ａ級予選",
      "postTime": "15:54",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎7 前田 ○2 水谷 ▲4 重倉 ×1 山崎",
+     "aiConf": "★2",
+     "linePower": "7-1 = 37.4",
+     "pro": "てんぐり 27-27-45",
      "line": "4重倉→2水谷／5矢島／6坂木田→3佐藤／7前田→1山崎",
      "honsen": "2車複・ワイド 2＝7、2＝4、7＝4",
      "sanrentan": "2-7-4、7-2-4、2-4-7、7-4-2",
@@ -4918,7 +4918,7 @@
        "makuri": "1",
        "sashi": "4",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 2,
@@ -4932,7 +4932,7 @@
        "makuri": "0",
        "sashi": "9",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 3,
@@ -4946,7 +4946,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -4960,7 +4960,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 5,
@@ -4974,7 +4974,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -4988,7 +4988,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -5002,7 +5002,7 @@
        "makuri": "6",
        "sashi": "2",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "◎"
       }
      ],
      "flagged": [],
@@ -5013,10 +5013,10 @@
      "name": "Ａ級予選",
      "postTime": "16:17",
      "mark": "★おすすめ",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎5 土田 ○3 野間 ▲2 坂本 ×4 小谷田",
+     "aiConf": "★2",
+     "linePower": "5-3-4 = 53.9",
+     "pro": "てんぐり 1-36-3456",
      "line": "1藤原→6小谷／4小谷田／5土田→3野間／7丹波→2坂本",
      "honsen": "2車複・ワイド 5＝2、5＝7、2＝7",
      "sanrentan": "5-2-7、2-5-7、5-7-2、2-7-5",
@@ -5035,7 +5035,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 2,
@@ -5049,7 +5049,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 3,
@@ -5063,7 +5063,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 4,
@@ -5077,7 +5077,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 5,
@@ -5091,7 +5091,7 @@
        "makuri": "6",
        "sashi": "2",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 6,
@@ -5105,7 +5105,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -5119,7 +5119,7 @@
        "makuri": "4",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [],
@@ -5130,10 +5130,10 @@
      "name": "Ａ級予選",
      "postTime": "16:42",
      "mark": "★おすすめ",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎7 稲留 ○1 飯田 ▲2 田原 ×3 鈴木",
+     "aiConf": "★2",
+     "linePower": "7-1 = 55.8",
+     "pro": "てんぐり 3-267-2467",
      "line": "2田原→5外崎／4泉谷→3鈴木／6吉村／7稲留→1飯田",
      "honsen": "2車複・ワイド 7＝2、7＝1、2＝1",
      "sanrentan": "7-2-1、2-7-1、7-1-2、2-1-7",
@@ -5152,7 +5152,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 2,
@@ -5166,7 +5166,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 3,
@@ -5180,7 +5180,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 4,
@@ -5194,7 +5194,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -5208,7 +5208,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -5222,7 +5222,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -5236,7 +5236,7 @@
        "makuri": "4",
        "sashi": "2",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "◎"
       }
      ],
      "flagged": [],
@@ -5247,10 +5247,10 @@
      "name": "Ａ級予選",
      "postTime": "17:07",
      "mark": "★堅い",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎1 西森 ○5 田村 ▲7 山出 ×4 阿部",
+     "aiConf": "★3",
+     "linePower": "1-5-7-4 = 87.2",
+     "pro": "てんぐり 13-13-57",
      "line": "1西森→5田村／3池田／4阿部／6池邉→2櫻井／7山出",
      "honsen": "2車複・ワイド 1＝2、1＝5、2＝5",
      "sanrentan": "1-2-5、2-1-5、1-5-2、2-5-1",
@@ -5269,7 +5269,7 @@
        "makuri": "5",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -5283,7 +5283,7 @@
        "makuri": "1",
        "sashi": "7",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 3,
@@ -5297,7 +5297,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -5311,7 +5311,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 5,
@@ -5325,7 +5325,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 6,
@@ -5339,7 +5339,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -5353,7 +5353,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": "▲"
       }
      ],
      "flagged": [],
@@ -5364,10 +5364,10 @@
      "name": "Ａ級初日特選",
      "postTime": "17:31",
      "mark": "割れている",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎3 田中 ○5 筒井 ▲2 吉川 ×6 藤原",
+     "aiConf": "★0",
+     "linePower": "3-6 = 28.5",
+     "pro": "てんぐり 4-36-1367",
      "line": "1荒木→7江守／2吉川→5筒井／3田中→6藤原／4中村",
      "honsen": "2車複・ワイド 3＝5、3＝7、5＝7",
      "sanrentan": "3-5-7、5-3-7、3-7-5、5-7-3",
@@ -5386,7 +5386,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 2,
@@ -5400,7 +5400,7 @@
        "makuri": "5",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 3,
@@ -5414,7 +5414,7 @@
        "makuri": "7",
        "sashi": "5",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 4,
@@ -5428,7 +5428,7 @@
        "makuri": "5",
        "sashi": "4",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -5442,7 +5442,7 @@
        "makuri": "0",
        "sashi": "9",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 6,
@@ -5456,7 +5456,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "5",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 7,
@@ -5470,7 +5470,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [],
@@ -5481,10 +5481,10 @@
      "name": "Ｓ級予選",
      "postTime": "17:55",
      "mark": "★おすすめ",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎4 晝田 ○1 湊 ▲2 川上 ×7 中川",
+     "aiConf": "★2",
+     "linePower": "4-1-6 = 45.3",
+     "pro": "てんぐり 3-157-1257",
      "line": "2川上→7中川／3兼本→5小酒／4晝田→1湊／6蓮井",
      "honsen": "2車複・ワイド 4＝2、4＝1、2＝1",
      "sanrentan": "4-2-1、2-4-1、4-1-2、2-1-4",
@@ -5503,7 +5503,7 @@
        "makuri": "1",
        "sashi": "6",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 2,
@@ -5517,7 +5517,7 @@
        "makuri": "5",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 3,
@@ -5531,7 +5531,7 @@
        "makuri": "6",
        "sashi": "2",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -5545,7 +5545,7 @@
        "makuri": "7",
        "sashi": "0",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 5,
@@ -5559,7 +5559,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -5573,7 +5573,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -5587,7 +5587,7 @@
        "makuri": "0",
        "sashi": "8",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": "×"
       }
      ],
      "flagged": [],
@@ -5598,10 +5598,10 @@
      "name": "Ｓ級予選",
      "postTime": "18:19",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎3 内藤 ○5 坂本 ▲7 高久保 ×1 徳田",
+     "aiConf": "★1",
+     "linePower": "5-3 = 36.7",
+     "pro": "てんぐり 6-17-1357",
      "line": "1徳田→7高久保／4小川→2野崎／5坂本→3内藤／6荒川",
      "honsen": "2車複・ワイド 3＝5、3＝7、5＝7",
      "sanrentan": "3-5-7、5-3-7、3-7-5、5-7-3",
@@ -5620,7 +5620,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 2,
@@ -5634,7 +5634,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 3,
@@ -5648,7 +5648,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 4,
@@ -5662,7 +5662,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -5676,7 +5676,7 @@
        "makuri": "4",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 6,
@@ -5690,7 +5690,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -5704,7 +5704,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "▲"
       }
      ],
      "flagged": [],
@@ -5715,10 +5715,10 @@
      "name": "Ｓ級予選",
      "postTime": "18:43",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎7 松坂 ○1 長田 ▲4 甲斐 ×5 川口",
+     "aiConf": "★1",
+     "linePower": "1-7 = 61.0",
+     "pro": "てんぐり 7-1-356",
      "line": "1長田→7松坂／4甲斐→3大坪／5川口→2坂本／6早坂",
      "honsen": "2車複・ワイド 7＝1、7＝4、1＝4",
      "sanrentan": "7-1-4、1-7-4、7-4-1、1-4-7",
@@ -5737,7 +5737,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 2,
@@ -5751,7 +5751,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 3,
@@ -5765,7 +5765,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -5779,7 +5779,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 5,
@@ -5793,7 +5793,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 6,
@@ -5807,7 +5807,7 @@
        "makuri": "2",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -5821,7 +5821,7 @@
        "makuri": "1",
        "sashi": "5",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": "◎"
       }
      ],
      "flagged": [],
@@ -5832,10 +5832,10 @@
      "name": "Ｓ級予選",
      "postTime": "19:08",
      "mark": "★堅い",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎4 阿部 ○2 久島 ▲1 高橋 ×6 中園",
+     "aiConf": "★2",
+     "linePower": "4-2-6 = 70.3",
+     "pro": "てんぐり 1-47-2457",
      "line": "1高橋→7中田／3竹内→5小堺／4阿部→2久島／6中園",
      "honsen": "2車複・ワイド 4＝2、4＝1、2＝1",
      "sanrentan": "4-2-1、2-4-1、4-1-2、2-1-4",
@@ -5854,7 +5854,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 2,
@@ -5868,7 +5868,7 @@
        "makuri": "1",
        "sashi": "5",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 3,
@@ -5882,7 +5882,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -5896,7 +5896,7 @@
        "makuri": "4",
        "sashi": "7",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 5,
@@ -5910,7 +5910,7 @@
        "makuri": "3",
        "sashi": "3",
        "mark": "4",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -5924,7 +5924,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 7,
@@ -5938,7 +5938,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "4",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [],
@@ -5949,10 +5949,10 @@
      "name": "Ｓ級予選",
      "postTime": "19:34",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎4 東矢 ○1 香川 ▲7 鈴木 ×3 小林",
+     "aiConf": "★2",
+     "linePower": "4-1-5 = 65.7",
+     "pro": "てんぐり 4-1-357",
      "line": "4東矢→1香川→5山崎／6小松原→2八日市屋／7鈴木→3小林",
      "honsen": "2車複・ワイド 4＝1、4＝7、1＝7",
      "sanrentan": "4-1-7、1-4-7、4-7-1、1-7-4",
@@ -5971,7 +5971,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 2,
@@ -5985,7 +5985,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 3,
@@ -5999,7 +5999,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 4,
@@ -6013,7 +6013,7 @@
        "makuri": "4",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 5,
@@ -6027,7 +6027,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -6041,7 +6041,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -6055,7 +6055,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "▲"
       }
      ],
      "flagged": [],
@@ -6066,10 +6066,10 @@
      "name": "Ｓ級予選",
      "postTime": "20:01",
      "mark": "★堅い",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎7 中井 ○4 貴志 ▲1 栗山 ×3 伊東",
+     "aiConf": "★2",
+     "linePower": "4-7-1 = 64.3",
+     "pro": "てんぐり 3-46-14567",
      "line": "1栗山／3伊東→6小橋／4貴志→7中井／5熊崎→2大矢",
      "honsen": "2車複・ワイド 7＝4、7＝3、4＝3",
      "sanrentan": "7-4-3、4-7-3、7-3-4、4-3-7",
@@ -6088,7 +6088,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 2,
@@ -6102,7 +6102,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 3,
@@ -6116,7 +6116,7 @@
        "makuri": "3",
        "sashi": "3",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 4,
@@ -6130,7 +6130,7 @@
        "makuri": "8",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 5,
@@ -6144,7 +6144,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -6158,7 +6158,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -6172,7 +6172,7 @@
        "makuri": "2",
        "sashi": "4",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": "◎"
       }
      ],
      "flagged": [],
@@ -6186,7 +6186,7 @@
      "ai": "◎4 杉浦 ○1 和田 ▲3 簗田 ×2 谷口",
      "aiConf": "★0",
      "linePower": "4-6 = 25.7",
-     "pro": null,
+     "pro": "てんぐり 2-47-3457",
      "line": "2谷口→7東口／3簗田→1和田／4杉浦→6恩田／5園田",
      "honsen": "2車複・ワイド 3＝4、3＝1、4＝1",
      "sanrentan": "3-4-1、4-3-1、3-1-4、4-1-3",
@@ -6261,7 +6261,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -6275,7 +6275,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -6289,7 +6289,7 @@
        "makuri": "0",
        "sashi": "8",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [],
@@ -6331,10 +6331,10 @@
      "name": "Ａ級戦チ一般",
      "postTime": "16:09",
      "mark": "★おすすめ",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎7 原 ○3 細田 ▲1 真崎 ×5 高田",
+     "aiConf": "★3",
+     "linePower": "1-7-3-5 = 53.6",
+     "pro": "てんぐり 37-37-15",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 3＝5、3＝7、5＝7",
      "sanrentan": "3-5-7、5-3-7、3-7-5、5-7-3",
@@ -6353,7 +6353,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 2,
@@ -6367,7 +6367,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.5
@@ -6385,7 +6385,7 @@
        "makuri": "1",
        "sashi": "5",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 4,
@@ -6399,7 +6399,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 5.0
@@ -6417,7 +6417,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 6,
@@ -6431,7 +6431,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 4.5
@@ -6449,7 +6449,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": "◎"
       }
      ],
      "flagged": [
@@ -6464,10 +6464,10 @@
      "name": "Ａ級戦チ一般",
      "postTime": "16:32",
      "mark": "割れている",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎2 岡崎 ○5 光畑 ▲7 大薗 ×1 櫻井",
+     "aiConf": "★1",
+     "linePower": "2-5-6 = 38.4",
+     "pro": "てんぐり 3-24-1247",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 7＝2、7＝3、2＝3",
      "sanrentan": "7-2-3、2-7-3、7-3-2、2-3-7",
@@ -6486,7 +6486,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": "×",
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -6504,7 +6504,7 @@
        "makuri": "4",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 3,
@@ -6518,7 +6518,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -6532,7 +6532,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "3",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -6550,7 +6550,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "4",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 6,
@@ -6564,7 +6564,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -6578,7 +6578,7 @@
        "makuri": "1",
        "sashi": "4",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": "▲",
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -6597,10 +6597,10 @@
      "name": "Ａ級戦チ選抜",
      "postTime": "16:55",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎5 松永 ○4 飯田 ▲7 加藤 ×2 丸林",
+     "aiConf": "★3",
+     "linePower": "4-5-7-2 = 83.4",
+     "pro": "てんぐり 4-5-17",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 5＝4、5＝1、4＝1",
      "sanrentan": "5-4-1、4-5-1、5-1-4、4-1-5",
@@ -6619,7 +6619,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -5.0
@@ -6637,7 +6637,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": "×",
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -6655,7 +6655,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -6673,7 +6673,7 @@
        "makuri": "8",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": "○",
        "flag": {
         "type": "megumare",
         "value": -6.0
@@ -6691,7 +6691,7 @@
        "makuri": "0",
        "sashi": "11",
        "mark": "6",
-       "aiMark": "",
+       "aiMark": "◎",
        "flag": {
         "type": "kakure",
         "value": 5.0
@@ -6709,7 +6709,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -6727,7 +6727,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "4",
-       "aiMark": ""
+       "aiMark": "▲"
       }
      ],
      "flagged": [
@@ -6745,10 +6745,10 @@
      "name": "Ｌ級戦ガ一般",
      "postTime": "17:19",
      "mark": "割れている",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎4 梶原 ○1 浦部 ▲3 萩原 ×6 菅原",
+     "aiConf": "★1",
+     "linePower": null,
+     "pro": "てんぐり 6-1-234",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝4、1＝3、4＝3",
      "sanrentan": "1-4-3、4-1-3、1-3-4、4-3-1",
@@ -6767,7 +6767,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 2,
@@ -6781,7 +6781,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -6799,7 +6799,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 4,
@@ -6813,7 +6813,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": "◎",
        "flag": {
         "type": "kakure",
         "value": 3.5
@@ -6831,7 +6831,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -6849,7 +6849,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": "×",
        "flag": {
         "type": "kakure",
         "value": 5.5
@@ -6869,10 +6869,10 @@
      "name": "Ａ級戦特一般",
      "postTime": "17:43",
      "mark": "★おすすめ",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎1 佐藤 ○4 上遠野 ▲5 池部 ×2 高山",
+     "aiConf": "★2",
+     "linePower": "4-1 = 54.6",
+     "pro": "てんぐり 2-157-1457",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝4、1＝5、4＝5",
      "sanrentan": "1-4-5、4-1-5、1-5-4、4-5-1",
@@ -6891,7 +6891,7 @@
        "makuri": "1",
        "sashi": "3",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -6905,7 +6905,7 @@
        "makuri": "3",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 3,
@@ -6919,7 +6919,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 5.0
@@ -6937,7 +6937,7 @@
        "makuri": "3",
        "sashi": "4",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 5,
@@ -6951,7 +6951,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": "▲",
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -6969,7 +6969,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -6987,7 +6987,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -7007,10 +7007,10 @@
      "name": "Ａ級戦特一般",
      "postTime": "18:07",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎5 中村 ○1 小林 ▲2 成海 ×7 松坂",
+     "aiConf": "★2",
+     "linePower": "2-5-4 = 38.9",
+     "pro": "てんぐり 3-56-12456",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝5、1＝7、5＝7",
      "sanrentan": "1-5-7、5-1-7、1-7-5、5-7-1",
@@ -7029,7 +7029,7 @@
        "makuri": "3",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": "○",
        "flag": {
         "type": "kakure",
         "value": 5.5
@@ -7047,7 +7047,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 3,
@@ -7061,7 +7061,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -7075,7 +7075,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -7089,7 +7089,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 6,
@@ -7103,7 +7103,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -7121,7 +7121,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "4",
-       "aiMark": ""
+       "aiMark": "×"
       }
      ],
      "flagged": [
@@ -7135,10 +7135,10 @@
      "name": "Ａ級戦特",
      "postTime": "18:31",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎5 高井 ○1 原田 ▲3 西田 ×2 櫻井",
+     "aiConf": "★1",
+     "linePower": "5-2 = 31.8",
+     "pro": "てんぐり 6-123-1235",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 3＝5、3＝1、5＝1",
      "sanrentan": "3-5-1、5-3-1、3-1-5、5-1-3",
@@ -7157,7 +7157,7 @@
        "makuri": "2",
        "sashi": "3",
        "mark": "6",
-       "aiMark": "",
+       "aiMark": "○",
        "flag": {
         "type": "kakure",
         "value": 4.0
@@ -7175,7 +7175,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 3,
@@ -7189,7 +7189,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "3",
-       "aiMark": "",
+       "aiMark": "▲",
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -7207,7 +7207,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -7225,7 +7225,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 6,
@@ -7239,7 +7239,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -7253,7 +7253,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -7273,10 +7273,10 @@
      "name": "Ａ級戦特",
      "postTime": "18:55",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎2 川口 ○1 吉田 ▲4 阿部 ×6 戸伏",
+     "aiConf": "★1",
+     "linePower": "4-2-7 = 41.7",
+     "pro": "てんぐり 12-12-67",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝4、2＝4",
      "sanrentan": "1-2-4、2-1-4、1-4-2、2-4-1",
@@ -7295,7 +7295,7 @@
        "makuri": "2",
        "sashi": "6",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": "○",
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -7313,7 +7313,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": "◎",
        "flag": {
         "type": "kakure",
         "value": 3.5
@@ -7331,7 +7331,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -7345,7 +7345,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 5,
@@ -7359,7 +7359,7 @@
        "makuri": "2",
        "sashi": "2",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -7373,7 +7373,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": "×",
        "flag": {
         "type": "kakure",
         "value": 4.0
@@ -7391,7 +7391,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "3",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -7411,10 +7411,10 @@
      "name": "Ａ級戦チ決勝",
      "postTime": "19:21",
      "mark": "★おすすめ",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎7 中川 ○1 北村 ▲3 佐藤 ×5 藤野",
+     "aiConf": "★1",
+     "linePower": "1-7-5 = 51.5",
+     "pro": "てんぐり 37-37-15",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝7、1＝3、7＝3",
      "sanrentan": "1-7-3、7-1-3、1-3-7、7-3-1",
@@ -7433,7 +7433,7 @@
        "makuri": "6",
        "sashi": "5",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": "○",
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -7451,7 +7451,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -5.5
@@ -7469,7 +7469,7 @@
        "makuri": "6",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 4,
@@ -7483,7 +7483,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -7497,7 +7497,7 @@
        "makuri": "0",
        "sashi": "8",
        "mark": "4",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 6,
@@ -7511,7 +7511,7 @@
        "makuri": "0",
        "sashi": "8",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -7529,7 +7529,7 @@
        "makuri": "1",
        "sashi": "5",
        "mark": "5",
-       "aiMark": "",
+       "aiMark": "◎",
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -7549,10 +7549,10 @@
      "name": "Ｌ級戦ガ決勝",
      "postTime": "19:47",
      "mark": "★おすすめ",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎1 太田 ○7 鈴木 ▲5 岡本 ×2 元砂",
+     "aiConf": "★3",
+     "linePower": null,
+     "pro": "てんぐり 1-6-257",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝7、1＝5、7＝5",
      "sanrentan": "1-7-5、7-1-5、1-5-7、7-5-1",
@@ -7571,7 +7571,7 @@
        "makuri": "14",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": "◎",
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -7589,7 +7589,7 @@
        "makuri": "3",
        "sashi": "2",
        "mark": "9",
-       "aiMark": "",
+       "aiMark": "×",
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -7607,7 +7607,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -7621,7 +7621,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -7639,7 +7639,7 @@
        "makuri": "9",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": "▲",
        "flag": {
         "type": "megumare",
         "value": -5.0
@@ -7657,7 +7657,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -7671,7 +7671,7 @@
        "makuri": "3",
        "sashi": "3",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "○"
       }
      ],
      "flagged": [
@@ -7690,7 +7690,7 @@
      "ai": "◎4 松田 ○3 中村 ▲2 米嶋 ×7 土屋",
      "aiConf": "★2",
      "linePower": "3-4-7 = 51.5",
-     "pro": null,
+     "pro": "てんぐり 2-34-347",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 2＝3、2＝4、3＝4",
      "sanrentan": "2-3-4、3-2-4、2-4-3、3-4-2",
@@ -7709,7 +7709,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -7781,7 +7781,7 @@
        "makuri": "2",
        "sashi": "3",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -7795,7 +7795,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -4.0
@@ -7861,10 +7861,10 @@
      "name": "Ａ級戦チ一般",
      "postTime": "20:40",
      "mark": "★おすすめ",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎2 森 ○5 住村 ▲1 坂本 ×3 高尾",
+     "aiConf": "★1",
+     "linePower": "2-5-3 = 47.1",
+     "pro": "てんぐり 1-45-3456",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
      "sanrentan": "1-2-3、2-1-3、1-3-2、2-3-1",
@@ -7883,7 +7883,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 2,
@@ -7897,7 +7897,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 3,
@@ -7911,7 +7911,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 4,
@@ -7925,7 +7925,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -7939,7 +7939,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": "○",
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -7957,7 +7957,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -7971,7 +7971,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -7984,10 +7984,10 @@
      "name": "Ａ級戦チ一般",
      "postTime": "21:00",
      "mark": "割れている",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎1 伊藤 ○2 丸山 ▲3 工藤 ×5 佐藤",
+     "aiConf": "★2",
+     "linePower": "1-2-3 = 60.1",
+     "pro": "てんぐり 4-5-236",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
      "sanrentan": "1-2-3、2-1-3、1-3-2、2-3-1",
@@ -8006,7 +8006,7 @@
        "makuri": "4",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": "◎",
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -8024,7 +8024,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 3,
@@ -8038,7 +8038,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": "▲",
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -8056,7 +8056,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -8070,7 +8070,7 @@
        "makuri": "3",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 6,
@@ -8084,7 +8084,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -8098,7 +8098,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -8112,10 +8112,10 @@
      "name": "Ａ級戦チ準決",
      "postTime": "21:20",
      "mark": "★おすすめ",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎1 久保田 ○2 秋山 ▲3 山本 ×7 楠本",
+     "aiConf": "★1",
+     "linePower": "1-7 = 30.0",
+     "pro": "てんぐり 3-15-1257",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
      "sanrentan": "1-2-3、2-1-3、1-3-2、2-3-1",
@@ -8134,7 +8134,7 @@
        "makuri": "3",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": "◎",
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -8152,7 +8152,7 @@
        "makuri": "8",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": "○",
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -8170,7 +8170,7 @@
        "makuri": "6",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": "▲",
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -8188,7 +8188,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -8202,7 +8202,7 @@
        "makuri": "1",
        "sashi": "6",
        "mark": "5",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -8216,7 +8216,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -8230,7 +8230,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": "×",
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -8250,10 +8250,10 @@
      "name": "Ａ級戦チ準決",
      "postTime": "21:40",
      "mark": "★堅い",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎1 長川 ○2 菅藤 ▲6 三登 ×4 松本",
+     "aiConf": "★1",
+     "linePower": null,
+     "pro": "てんぐり 1-46-456",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
      "sanrentan": "1-2-3、2-1-3、1-3-2、2-3-1",
@@ -8272,7 +8272,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -8286,7 +8286,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "3",
-       "aiMark": "",
+       "aiMark": "○",
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -8304,7 +8304,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "4",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -8318,7 +8318,7 @@
        "makuri": "1",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": "×",
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -8336,7 +8336,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -8350,7 +8350,7 @@
        "makuri": "2",
        "sashi": "3",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 7,
@@ -8364,7 +8364,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -8383,10 +8383,10 @@
      "name": "Ａ級戦特一般",
      "postTime": "22:00",
      "mark": "★堅い",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎1 入江 ○4 白川 ▲3 加賀美 ×5 小林",
+     "aiConf": "★2",
+     "linePower": "1-4-5 = 61.6",
+     "pro": "てんぐり 6-1-全",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
      "sanrentan": "1-2-3、2-1-3、1-3-2、2-3-1",
@@ -8405,7 +8405,7 @@
        "makuri": "6",
        "sashi": "2",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -8419,7 +8419,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 3,
@@ -8433,7 +8433,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": "▲",
        "flag": {
         "type": "kakure",
         "value": 4.0
@@ -8451,7 +8451,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 5,
@@ -8465,7 +8465,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 6,
@@ -8479,7 +8479,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -8492,10 +8492,10 @@
      "name": "Ａ級戦特一般",
      "postTime": "22:20",
      "mark": "割れている",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎1 松田 ○2 小岩 ▲3 櫻木 ×4 飯尾",
+     "aiConf": "★3",
+     "linePower": "3-2 = 44.2",
+     "pro": "てんぐり 3-24-124",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
      "sanrentan": "1-2-3、2-1-3、1-3-2、2-3-1",
@@ -8514,7 +8514,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -8528,7 +8528,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "5",
-       "aiMark": "",
+       "aiMark": "○",
        "flag": {
         "type": "kakure",
         "value": 3.5
@@ -8546,7 +8546,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 4,
@@ -8560,7 +8560,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 5,
@@ -8574,7 +8574,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -8588,7 +8588,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -8601,10 +8601,10 @@
      "name": "Ａ級戦準決勝",
      "postTime": "22:40",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎1 相澤 ○2 吉田 ▲3 片山 ×4 江本",
+     "aiConf": "★2",
+     "linePower": "2-1-3 = 65.6",
+     "pro": "てんぐり 15-15-23",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
      "sanrentan": "1-2-3、2-1-3、1-3-2、2-3-1",
@@ -8623,7 +8623,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": "◎",
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -8641,7 +8641,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 3,
@@ -8655,7 +8655,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 4,
@@ -8669,7 +8669,7 @@
        "makuri": "1",
        "sashi": "5",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": "×",
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -8687,7 +8687,7 @@
        "makuri": "3",
        "sashi": "3",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -8705,7 +8705,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -8723,7 +8723,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -8739,10 +8739,10 @@
      "name": "Ａ級戦準決勝",
      "postTime": "23:00",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎1 中村 ○2 杉山 ▲4 林 ×3 好永",
+     "aiConf": "★2",
+     "linePower": "4-1-3 = 39.8",
+     "pro": "てんぐり 25-25-137",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
      "sanrentan": "1-2-3、2-1-3、1-3-2、2-3-1",
@@ -8761,7 +8761,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -8775,7 +8775,7 @@
        "makuri": "0",
        "sashi": "11",
        "mark": "4",
-       "aiMark": ""
+       "aiMark": "○"
       },
       {
        "car": 3,
@@ -8789,7 +8789,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "5",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 4,
@@ -8803,7 +8803,7 @@
        "makuri": "3",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": "▲",
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -8821,7 +8821,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.5
@@ -8839,7 +8839,7 @@
        "makuri": "5",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -8853,7 +8853,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -8867,10 +8867,10 @@
      "name": "Ａ級戦準決勝",
      "postTime": "23:20",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
-     "pro": null,
+     "ai": "◎1 守谷 ○3 龍野 ▲2 加賀山 ×5 荒木",
+     "aiConf": "★3",
+     "linePower": "3-1 = 66.6",
+     "pro": "てんぐり 5-2-137",
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
      "sanrentan": "1-2-3、2-1-3、1-3-2、2-3-1",
@@ -8889,7 +8889,7 @@
        "makuri": "1",
        "sashi": "8",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": "◎"
       },
       {
        "car": 2,
@@ -8903,7 +8903,7 @@
        "makuri": "3",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": "▲"
       },
       {
        "car": 3,
@@ -8917,7 +8917,7 @@
        "makuri": "3",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": "○",
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -8935,7 +8935,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -8953,7 +8953,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": "×"
       },
       {
        "car": 6,
@@ -8967,7 +8967,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -8981,7 +8981,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -9036,9 +9036,9 @@
      "name": "チャレンジ一般",
      "postTime": "20:50",
      "mark": "割れている",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
+     "ai": null,
+     "aiConf": null,
+     "linePower": null,
      "pro": null,
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
@@ -9058,7 +9058,7 @@
        "makuri": "2",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 4.5
@@ -9076,7 +9076,7 @@
        "makuri": "1",
        "sashi": "4",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 3,
@@ -9090,7 +9090,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -9104,7 +9104,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 5.0
@@ -9122,7 +9122,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -9136,7 +9136,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -9154,7 +9154,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 4.0
@@ -9174,9 +9174,9 @@
      "name": "チャレンジ一般",
      "postTime": "21:10",
      "mark": "★おすすめ",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
+     "ai": null,
+     "aiConf": null,
+     "linePower": null,
      "pro": null,
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
@@ -9196,7 +9196,7 @@
        "makuri": "1",
        "sashi": "6",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -9214,7 +9214,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "4",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -9232,7 +9232,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -9246,7 +9246,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -9264,7 +9264,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.5
@@ -9282,7 +9282,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -9296,7 +9296,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -9312,9 +9312,9 @@
      "name": "チャレンジ準決勝",
      "postTime": "21:30",
      "mark": "★堅い",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
+     "ai": null,
+     "aiConf": null,
+     "linePower": null,
      "pro": null,
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
@@ -9334,7 +9334,7 @@
        "makuri": "2",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -5.5
@@ -9352,7 +9352,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "10",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.5
@@ -9370,7 +9370,7 @@
        "makuri": "6",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.5
@@ -9388,7 +9388,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -9402,7 +9402,7 @@
        "makuri": "1",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -9416,7 +9416,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -4.5
@@ -9434,7 +9434,7 @@
        "makuri": "3",
        "sashi": "1",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -9450,9 +9450,9 @@
      "name": "チャレンジ準決勝",
      "postTime": "21:50",
      "mark": "★堅い",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
+     "ai": null,
+     "aiConf": null,
+     "linePower": null,
      "pro": null,
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
@@ -9472,7 +9472,7 @@
        "makuri": "8",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -4.0
@@ -9490,7 +9490,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "9",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -9508,7 +9508,7 @@
        "makuri": "3",
        "sashi": "2",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -9522,7 +9522,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "5",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -9540,7 +9540,7 @@
        "makuri": "0",
        "sashi": "6",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -9554,7 +9554,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "2",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -9568,7 +9568,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -9583,9 +9583,9 @@
      "name": "Ａ級特一般",
      "postTime": "22:10",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
+     "ai": null,
+     "aiConf": null,
+     "linePower": null,
      "pro": null,
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
@@ -9605,7 +9605,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 2,
@@ -9619,7 +9619,7 @@
        "makuri": "0",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 5.0
@@ -9637,7 +9637,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 4,
@@ -9651,7 +9651,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -9669,7 +9669,7 @@
        "makuri": "1",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.0
@@ -9687,7 +9687,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -9701,7 +9701,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -9716,9 +9716,9 @@
      "name": "Ａ級特一般",
      "postTime": "22:30",
      "mark": "注目",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
+     "ai": null,
+     "aiConf": null,
+     "linePower": null,
      "pro": null,
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
@@ -9738,7 +9738,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.5
@@ -9756,7 +9756,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 4.5
@@ -9774,7 +9774,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.0
@@ -9792,7 +9792,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 2.5
@@ -9810,7 +9810,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 6,
@@ -9824,7 +9824,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -9838,7 +9838,7 @@
        "makuri": "0",
        "sashi": "0",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -9854,9 +9854,9 @@
      "name": "Ａ級準決勝",
      "postTime": "22:50",
      "mark": "★堅い",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
+     "ai": null,
+     "aiConf": null,
+     "linePower": null,
      "pro": null,
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
@@ -9876,7 +9876,7 @@
        "makuri": "13",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 2,
@@ -9890,7 +9890,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -9908,7 +9908,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "5",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -9926,7 +9926,7 @@
        "makuri": "1",
        "sashi": "8",
        "mark": "0",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 5,
@@ -9940,7 +9940,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.5
@@ -9958,7 +9958,7 @@
        "makuri": "1",
        "sashi": "1",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -9972,7 +9972,7 @@
        "makuri": "0",
        "sashi": "2",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.5
@@ -9992,9 +9992,9 @@
      "name": "Ａ級準決勝",
      "postTime": "23:10",
      "mark": "★堅い",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
+     "ai": null,
+     "aiConf": null,
+     "linePower": null,
      "pro": null,
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
@@ -10014,7 +10014,7 @@
        "makuri": "3",
        "sashi": "5",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 4.0
@@ -10032,7 +10032,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -10050,7 +10050,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "4",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 4.0
@@ -10068,7 +10068,7 @@
        "makuri": "6",
        "sashi": "1",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -10086,7 +10086,7 @@
        "makuri": "0",
        "sashi": "4",
        "mark": "5",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -2.0
@@ -10104,7 +10104,7 @@
        "makuri": "4",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -4.0
@@ -10122,7 +10122,7 @@
        "makuri": "0",
        "sashi": "3",
        "mark": "1",
-       "aiMark": ""
+       "aiMark": null
       }
      ],
      "flagged": [
@@ -10140,9 +10140,9 @@
      "name": "Ａ級準決勝",
      "postTime": "23:30",
      "mark": "★堅い",
-     "ai": "",
-     "aiConf": "",
-     "linePower": "",
+     "ai": null,
+     "aiConf": null,
+     "linePower": null,
      "pro": null,
      "line": "単騎中心（ライン未確定）",
      "honsen": "2車複・ワイド 1＝2、1＝3、2＝3",
@@ -10162,7 +10162,7 @@
        "makuri": "3",
        "sashi": "9",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 2,
@@ -10176,7 +10176,7 @@
        "makuri": "0",
        "sashi": "5",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -10194,7 +10194,7 @@
        "makuri": "2",
        "sashi": "0",
        "mark": "0",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -6.0
@@ -10212,7 +10212,7 @@
        "makuri": "5",
        "sashi": "0",
        "mark": "2",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -10230,7 +10230,7 @@
        "makuri": "0",
        "sashi": "7",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "megumare",
         "value": -3.0
@@ -10248,7 +10248,7 @@
        "makuri": "1",
        "sashi": "2",
        "mark": "3",
-       "aiMark": ""
+       "aiMark": null
       },
       {
        "car": 7,
@@ -10262,7 +10262,7 @@
        "makuri": "1",
        "sashi": "4",
        "mark": "1",
-       "aiMark": "",
+       "aiMark": null,
        "flag": {
         "type": "kakure",
         "value": 3.0
