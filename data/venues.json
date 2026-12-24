@@ -1471,7 +1471,13 @@
       3,
       5
      ],
-     "target": false
+     "target": false,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 4,
@@ -1608,7 +1614,13 @@
       3,
       7
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 5,
@@ -1753,7 +1765,13 @@
       6,
       7
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 6,
@@ -1875,7 +1893,13 @@
       4,
       6
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 7,
@@ -2016,7 +2040,13 @@
       6,
       7
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 8,
@@ -2149,7 +2179,13 @@
       4,
       5
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 9,
@@ -2933,7 +2969,13 @@
       }
      ],
      "flagged": [],
-     "target": false
+     "target": false,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 3,
@@ -3078,7 +3120,13 @@
       6,
       7
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 4,
@@ -3211,7 +3259,13 @@
       4,
       7
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 5,
@@ -3344,7 +3398,13 @@
       1,
       4
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 6,
@@ -3481,7 +3541,13 @@
       4,
       6
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 7,
@@ -3630,7 +3696,13 @@
       6,
       7
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 8,
@@ -3775,7 +3847,13 @@
       4,
       7
      ],
-     "target": true
+     "target": true,
+     "result": {
+      "status": "cancelled",
+      "order": [],
+      "hits": [],
+      "raw": "レース中止（中止になりました・要確認）"
+     }
     },
     {
      "no": 9,
