@@ -8288,7 +8288,17 @@
       }
      ],
      "flagged": [],
-     "target": false
+     "target": false,
+     "result": {
+      "status": "miss",
+      "order": [
+       6,
+       1,
+       4
+      ],
+      "hits": [],
+      "raw": "1着 6表原周、2着 1吉田智哉、3着 4多田晃紀｜三連単 6-1-4 ¥11,910｜2車単 6-1 ¥2,610｜マルはハズレ"
+     }
     },
     {
      "no": 6,
@@ -8412,7 +8422,17 @@
       }
      ],
      "flagged": [],
-     "target": false
+     "target": false,
+     "result": {
+      "status": "miss",
+      "order": [
+       4,
+       1,
+       2
+      ],
+      "hits": [],
+      "raw": "1着 4池野健太、2着 1小川三士郎、3着 2坂本健太郎｜三連単 4-1-2 ¥18,720｜2車単 4-1 ¥4,030｜マルはハズレ"
+     }
     },
     {
      "no": 7,
@@ -8536,7 +8556,28 @@
       }
      ],
      "flagged": [],
-     "target": false
+     "target": false,
+     "result": {
+      "status": "hit",
+      "order": [
+       5,
+       1,
+       3
+      ],
+      "hits": [
+       {
+        "type": "本線2車複",
+        "combo": "1＝5",
+        "payout": null
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝5",
+        "payout": null
+       }
+      ],
+      "raw": "1着 5西村光太、2着 1小森貴大、3着 3佐方良行｜三連単 5-1-3 ¥1,560｜2車単 5-1 ¥240｜マルの本線 2車複・ワイド 1＝5 的中"
+     }
     },
     {
      "no": 8,
@@ -8660,7 +8701,43 @@
       }
      ],
      "flagged": [],
-     "target": false
+     "target": false,
+     "result": {
+      "status": "hit",
+      "order": [
+       1,
+       4,
+       3
+      ],
+      "hits": [
+       {
+        "type": "本線ワイド",
+        "combo": "3＝4",
+        "payout": null
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝3",
+        "payout": null
+       },
+       {
+        "type": "本線2車複",
+        "combo": "1＝4",
+        "payout": null
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝4",
+        "payout": null
+       },
+       {
+        "type": "三連複",
+        "combo": "1-3-4",
+        "payout": null
+       }
+      ],
+      "raw": "1着 1久島尚樹、2着 4立部楓真、3着 3長尾拳太｜三連単 1-4-3 ¥860｜2車単 1-4 ¥330｜本線総取り"
+     }
     },
     {
      "no": 9,
@@ -8784,7 +8861,28 @@
       }
      ],
      "flagged": [],
-     "target": false
+     "target": false,
+     "result": {
+      "status": "hit",
+      "order": [
+       5,
+       3,
+       6
+      ],
+      "hits": [
+       {
+        "type": "本線2車複",
+        "combo": "3＝5",
+        "payout": null
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "3＝5",
+        "payout": null
+       }
+      ],
+      "raw": "1着 5田中勇二、2着 3久田裕也、3着 6坂本修一｜三連単 5-3-6 ¥630｜2車単 5-3 ¥340｜マルの本線 2車複・ワイド 3＝5 的中"
+     }
     },
     {
      "no": 10,
@@ -8908,7 +9006,28 @@
       }
      ],
      "flagged": [],
-     "target": false
+     "target": false,
+     "result": {
+      "status": "hit",
+      "order": [
+       4,
+       5,
+       7
+      ],
+      "hits": [
+       {
+        "type": "本線2車複",
+        "combo": "4＝5",
+        "payout": null
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "4＝5",
+        "payout": null
+       }
+      ],
+      "raw": "1着 4吉本卓仁、2着 5青柳靖起、3着 7中原航大｜三連単 4-5-7 ¥7,650｜2車単 4-5 ¥250｜マルの本線 2車複・ワイド 4＝5 的中"
+     }
     },
     {
      "no": 11,
@@ -9032,7 +9151,48 @@
       }
      ],
      "flagged": [],
-     "target": false
+     "target": false,
+     "result": {
+      "status": "hit",
+      "order": [
+       4,
+       1,
+       3
+      ],
+      "hits": [
+       {
+        "type": "本線ワイド",
+        "combo": "3＝4",
+        "payout": null
+       },
+       {
+        "type": "本線2車複",
+        "combo": "1＝4",
+        "payout": null
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝4",
+        "payout": null
+       },
+       {
+        "type": "本線ワイド",
+        "combo": "1＝3",
+        "payout": null
+       },
+       {
+        "type": "三連単",
+        "combo": "4-1-3",
+        "payout": 360
+       },
+       {
+        "type": "三連複",
+        "combo": "1-3-4",
+        "payout": null
+       }
+      ],
+      "raw": "1着 4猿樂楓樹、2着 1大屋健司、3着 3藤井栄二｜三連単 4-1-3 ¥360｜2車単 4-1 ¥180｜マルの三連単 4-1-3 的中、本線総取り"
+     }
     },
     {
      "no": 12,
@@ -9156,7 +9316,17 @@
       }
      ],
      "flagged": [],
-     "target": false
+     "target": false,
+     "result": {
+      "status": "miss",
+      "order": [
+       7,
+       5,
+       1
+      ],
+      "hits": [],
+      "raw": "1着 7荒井崇博、2着 5中村圭志、3着 1伊藤颯馬｜三連単 7-5-1 ¥12,160｜2車単 7-5 ¥2,330｜マルはハズレ"
+     }
     }
    ]
   }
